@@ -178,7 +178,7 @@ cd ~/video_explainer && env -u ANTHROPIC_API_KEY .venv/bin/python -m src.cli ren
    3. Claude translates every entry into `text`, keeping each text short enough for its box (German and French run about a third longer than English).
    4. Write the translations into a new folder: `python3 scene_text.py apply ~/video_explainer/projects/fda-1-de/scenes ~/video_explainer/projects/fda-1-de/texts.json ~/video_explainer/projects/fda-1-de/scenes-translated`. The tool checks that every scene is still valid code, then the original `scenes` folder is replaced by `scenes-translated` only after a read-only check.
    5. Render the first minute and check that no text is cut off or overflows its box; shorten any translation that does not fit and apply again.
-   6. Render the rest overnight and save it as `wip-videos/<video>-scenes-<lang>.mp4`.
+   6. Render the rest overnight, merge the pieces and save the film as `wip-videos/<video>-pictures-<lang>.mp4`. `assemble_film.py` uses this file, in place of the English pictures, when it exists.
 
    **Check:** every translated scene shows its words in the language, no word is cut off, and the Spanish demo lines are unchanged.
 

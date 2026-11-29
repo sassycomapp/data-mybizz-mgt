@@ -13,7 +13,9 @@ Output:
     done-videos/<video>-<lang>.mp4
 
 English: the rendered scenes keep their own narration.
-Other languages: the tool first makes wip-videos/<video>-scenes-<lang>.mp4, the English scene pictures
+Other languages: if wip-videos/<video>-pictures-<lang>.mp4 exists (the film's scenes rendered with that
+language's on-screen text, see film-production.md step 9), its pictures are used; otherwise the English
+scene pictures. The tool first makes wip-videos/<video>-scenes-<lang>.mp4, the English scene pictures
 with that language's narration. Each scene's narration starts where the English scene's narration
 starts (times from ~/video_explainer/projects/<video>/storyboard/storyboard.json, by the same arithmetic
 as the render), at its recorded level, copied to both stereo channels. A scene too long for its place
@@ -99,6 +101,9 @@ def scene_slots(video, total):
 def language_scenes(video, lang):
     """Make wip-videos/<video>-scenes-<lang>.mp4: English scene pictures with the language's narration."""
     scenes_en = os.path.join(WIP, f"{video}-scenes-en.mp4")
+    translated = os.path.join(WIP, f"{video}-pictures-{lang}.mp4")
+    if os.path.exists(translated):          # scene pictures with the language's own on-screen text
+        scenes_en = translated
     if not os.path.exists(scenes_en):
         sys.exit(f"Missing: {scenes_en}")
     total = seconds(scenes_en)
