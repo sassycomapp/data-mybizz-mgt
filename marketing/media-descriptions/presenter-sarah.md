@@ -95,6 +95,8 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 52 | CS-1 | Intro clip, English | `cs-1-intro-en.mp4` |
 | 64 | FDA-1 | Intro clip, French | `fda-1-intro-fr.mp4` |
 | 65 | FDA-1 | Intro clip, German | `fda-1-intro-de.mp4` |
+| 66 | FDA-1 | Intro clip, Spanish | `fda-1-intro-es.mp4` |
+| 67 | FDA-1 | Intro clip, Italian | `fda-1-intro-it.mp4` |
 
 Every finished voice file is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-audios\` on the PC only, made as set out in `task-spec-sheets/narration-voices.md`.
 

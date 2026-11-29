@@ -84,3 +84,5 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 18 | SC-2 | Explainer outro, English | `sc-2-en.mp4` |
 | 25 | SC-2 | Explainer outro, French | `sc-2-fr.mp4` |
 | 26 | SC-2 | Explainer outro, German | `sc-2-de.mp4` |
+| 27 | SC-2 | Explainer outro, Spanish | `sc-2-es.mp4` |
+| 28 | SC-2 | Explainer outro, Italian | `sc-2-it.mp4` |
