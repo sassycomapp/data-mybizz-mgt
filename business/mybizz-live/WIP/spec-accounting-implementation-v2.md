@@ -1,7 +1,7 @@
 ---
 title: "spec-accounting-implementation"
 updated: "2026-11-30"
-doc-id: "mb-fc233815"
+doc-id: "mb-07b63bcf"
 ---
 # Mybizz — Accounting Implementation Specification
 
@@ -51,7 +51,7 @@ Set and changed by the client on the Settings page:
 | `rate_source` | Endpoint | Quote | Fetch |
 |---|---|---|---|
 | `ecb_daily` | `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml` | Units of each currency per 1 EUR | Daily after 16:00 CET |
-| `hmrc_monthly` | `https://www.trade-tariff.service.gov.uk/api/v2/exchange_rates/files/monthly_xml_{YYYY}-{M}.xml` | Units of each currency per 1 GBP, for one calendar month | Monthly, after the penultimate Thursday, for the following month |
+| `hmrc_monthly` | `https://www.trade-tariff.service.gov.uk/exchange_rates/view/files/monthly_xml_{YYYY}-{M}.xml` (month without a leading zero) | Units of each currency per 1 GBP, for one calendar month | Monthly, after the penultimate Thursday, for the following month |
 | `boc_daily` | Bank of Canada Valet API, `https://www.bankofcanada.ca/valet/observations/FX{CCY}CAD/json` | CAD per 1 unit of each currency | Daily after 16:30 ET |
 
 ### 4.2 Storage
