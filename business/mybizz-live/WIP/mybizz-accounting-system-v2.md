@@ -1,6 +1,7 @@
 ---
 title: "mybizz-accounting-system-v2"
-updated: "2026-11-26"
+updated: "2026-11-30"
+doc-id: "mb-03d5e569"
 ---
 # Mybizz Accounting System — Concept and Technical Plan
 
