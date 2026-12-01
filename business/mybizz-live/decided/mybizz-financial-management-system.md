@@ -1,5 +1,4 @@
 ---
-
 title: "mybizz-financial-management-system"
 doc-id: "mb-02e57f1e"
 updated: "2026-12-01"
@@ -51,6 +50,7 @@ updated: "2026-12-01"
    - **Offline Payments & Terms:** `App4` supports manual offline settlements (`bank_transfer`, `cheque`) and commercial payment terms (e.g., Net 30 on invoice), all reported to Stripe Tax via `POST /v1/tax/transactions/create_from_calculation` to preserve unified threshold monitoring.
      
      - How do manual offline settlements enter the client's financial books in the client instance?
+       - Authorized staff (`Owner` or `Manager`) open the issued invoice in the `App4` dashboard and click **Record Offline Payment**, entering the payment method (`bank_transfer` or `cheque`), settlement date, reference, and actual `system_currency` amount received into the bank account. `payment_service` writes the `payments` row, calculates any realised FX gain/loss, updates invoice status (`paid` or `partially_paid`), and calls `POST /v1/tax/transactions/create_from_calculation` on Stripe Tax.
 
 4. **Client Onboarding Lock-In (Immutable Settings):**
    
@@ -62,11 +62,12 @@ updated: "2026-12-01"
    
    - **Connected Stripe Account:** `Client` connects its own Stripe account with `settlement_currency == system_currency`, activates Stripe Tax, enters existing tax registrations in Stripe, and activates **Stripe Tax Complete**.
      
-     - This is an onboarding process
-   
-   - **EU Statutory Notification:** Onboarding notifies EU `Clients` where national tax authority registration of ECB reference-rate usage is required (*EU VAT Directive 2006/112/EC, Art. 91(2)*).
-     
-     - What is the client to do with this notification? If Stripe Tax Complete handles tax management?
+     - This is an onboarding process  
+       - Confirmed. Connecting the Stripe account (`settlement_currency == system_currency`), activating Stripe Tax, entering existing tax registrations, and subscribing to Stripe Tax Complete are enforced as mandatory onboarding steps before exiting onboarding.
+- **EU Statutory Notification:** Onboarding notifies EU `Clients` where national tax authority registration of ECB reference-rate usage is required (*EU VAT Directive 2006/112/EC, Art. 91(2)*).
+  
+  - What is the client to do with this notification? If Stripe Tax Complete handles tax management?
+    - Under *EU VAT Directive 2006/112/EC, Art. 91(2)*, certain EU member states legally require the **taxable entity itself** (the `Client`, not its software vendor or tax processor) to notify its local tax authority before using European Central Bank (ECB) reference rates for VAT currency conversion on invoices. Stripe Tax Complete calculates and files VAT returns, whereas electing ECB FX rates for invoicing is a statutory taxpayer election—so `App4` displays a one-time onboarding notice instructing EU `Clients` to submit that notification to their national tax office if required by their member state.
 
 ## 3. Currency Standards, Catalog Pricing & Checkout Mechanics
 
@@ -111,6 +112,7 @@ updated: "2026-12-01"
    - `App2` passes exact localized `unit_amount`, `currency`, and Stripe `tax_code` to Stripe Checkout (`tax_behavior: 'inclusive'` for UK/EU consumers; `tax_behavior: 'exclusive'` for all other buyers) with `automatic_tax: { enabled: true }`.
      
      - Confirm this because app2 is the dependency, app4 is the client instance, likely app4 passes exact localized information, etc. Confirmed this
+       - Confirmed: the executable server module lives inside `App2` (the Master-Template dependency), and runs at runtime inside the `App4` Client Instance using that `App4` instance's own Stripe credentials and catalog data to pass the exact localized `unit_amount`, `currency`, and `tax_code` to Stripe Checkout.
    
    - Stripe charges the `Customer` in the displayed localized currency and converts funds at capture into the `Client`'s `system_currency` settlement balance.
 
@@ -138,6 +140,10 @@ updated: "2026-12-01"
 
 Check this against current authoritative-schema, Schema will require adjustment. Do a broad search, authoritative-schema occurs in many places
 
+- Confirmed and already scheduled in `impact-analysis-and-re-alignment-plan-pdlf-system-and-mb-3-cs-app-1-post-step 22.md` §3 (`Step 17 — Authoritative Schema Delta`) and Phase 2 of the Master Implementation Plan.
+
+- impact-analysis-and-re-alignment-plan-pdlf-system-and-mb-3-cs-app-1-post-step 22.md
+  mybizz-financial-management-system.md
 1. **Common-to-Trade Isolation Rule (`project-library-global` / `App2`):**
    
    - All core financial tables reside in the common ledger layer of `App2` and hold **zero** foreign keys pointing to vertical trade tables (`Mybizz-CS` `bookings`, `service_orders`, `customer_packages`; `Mybizz-Shop` `shop_orders`, `carts`, `gift_cards`).
