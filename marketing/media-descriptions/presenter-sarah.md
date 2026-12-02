@@ -1,7 +1,7 @@
 ---
 title: "presenter-sarah"
 doc-id: "mb-68cbcf7b"
-updated: "2026-11-30"
+updated: "2026-12-02"
 ---
 # Media Description — Sarah, Presenter
 
@@ -93,6 +93,7 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 47 | FDA-4 | Intro clip, English | `fda-4-intro-en.mp4` |
 | 52 | CS-1 | Intro clip, English | `cs-1-intro-en.mp4` |
 | 59 | CS-2 | Intro clip, English | `cs-2-intro-en.mp4` |
+| 71 | CS-3 | Intro clip, English | `cs-3-intro-en.mp4` |
 | 64 | FDA-1 | Intro clip, French | `fda-1-intro-fr.mp4` |
 | 65 | FDA-1 | Intro clip, German | `fda-1-intro-de.mp4` |
 | 66 | FDA-1 | Intro clip, Spanish | `fda-1-intro-es.mp4` |
@@ -101,6 +102,9 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 87 | FDA-2 | Intro clip, German | `fda-2-intro-de.mp4` |
 | 88 | FDA-2 | Intro clip, Spanish | `fda-2-intro-es.mp4` |
 | 89 | FDA-2 | Intro clip, Italian | `fda-2-intro-it.mp4` |
+| 106 | FDA-3 | Intro clip, French | `fda-3-intro-fr.mp4` |
+| 107 | FDA-3 | Intro clip, German | `fda-3-intro-de.mp4` |
+| 108 | FDA-3 | Intro clip, Spanish | `fda-3-intro-es.mp4` |
 
 Every finished voice file is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-audios\` on the PC only, made as set out in `task-spec-sheets/narration-voices.md`.
 
