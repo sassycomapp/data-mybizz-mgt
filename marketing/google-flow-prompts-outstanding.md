@@ -257,6 +257,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Germ
 
 - Presenter: Sarah. File: `cs-1-intro-es.mp4`. Words: 18.
 
+#### DONE
+
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Spanish with natural Spanish pronunciation, calmly and clearly: "Una web, una app de reservas, un CRM, email marketing, facturación. Cinco facturas, y ninguna herramienta se entiende.". No text on screen.
 ```
@@ -264,6 +266,7 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Span
 ### Task 147: CS-1 intro, Italian
 
 - Presenter: Sarah. File: `cs-1-intro-it.mp4`. Words: 16.
+- Done
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Italian with natural Italian pronunciation, calmly and clearly: "Un sito, un'app di prenotazione, un CRM, l'email marketing, la fatturazione. Cinque conti, e nessuno comunica.". No text on screen.
@@ -275,6 +278,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Ital
 
 - Presenter: Sarah. File: `cs-2-intro-fr.mp4`. Words: 18.
 
+#### Done
+
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in French with natural French pronunciation, calmly and clearly: "Sur une plateforme de réservation, les rendez-vous semblent à vous. Mais à qui sont vraiment ces clients ?". No text on screen.
 ```
@@ -282,6 +287,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Fren
 ### Task 164: CS-2 intro, German
 
 - Presenter: Sarah. File: `cs-2-intro-de.mp4`. Words: 16.
+
+#### DONE
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in German with natural German pronunciation, calmly and clearly: "Auf einem Buchungsportal fühlen sich die Buchungen wie Ihre an. Aber wem gehören diese Kunden wirklich?". No text on screen.

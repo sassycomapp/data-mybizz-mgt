@@ -15,7 +15,7 @@ back into the single sign the voice knows before speaking, and reports how many 
 --say speaks one text to one file instead of a script (shared clips), for example:
   ~/tools/kokoro/.venv/bin/python narrate.py --lang de --voice de_DE-kerstin-low --speed 0.85 --say "Hallo." --out sc-3-de.wav
 
-Run from WSL with Kokoro's Python (task-spec-sheets/narration-voices.md):
+Run from WSL with Kokoro's Python (marketing/film-production/film-production-config.md):
   ~/tools/kokoro/.venv/bin/python narrate.py --lang en --voice bf_lily fda-1 fda-2
 """
 import argparse

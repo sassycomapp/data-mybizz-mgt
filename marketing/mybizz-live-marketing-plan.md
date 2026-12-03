@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-marketing-plan"
 doc-id: "mb-64967da9"
-updated: "2026-11-20"
+updated: "2026-12-03"
 ---
 # Mybizz-Live — Marketing Plan
 
@@ -68,8 +68,8 @@ Months count from **Month 1**, the first operating month in `mybizz-live-budget.
 | **Email** | The Mybizz list (section 9) | One email every two weeks, plus launch emails |
 | **mybizz.live** | The Mybizz website; until it is live, the holding page with the sign-up form | Where every channel sends people (section 9) |
 
-- Every channel uses the handle `mybizzlive`, the name Mybizz and the smiling M disc as profile image; the LinkedIn company page carries the company name, Mybizz-Live. Account details are on [[[data-mybizz-mgt:marketing/task-spec-sheets/social-accounts]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/social-accounts.md). Mybizz's corporate colour is set in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 13.
-- Each YouTube video and Short carries its five language tracks as uploaded audio tracks (YouTube's multi-language audio), with a translated title and description for each language. YouTube's automatic dubbing is switched off, so every language uses the Mybizz presenter voices.
+- Every channel uses the handle `mybizzlive`, the name Mybizz and the smiling M disc as profile image; the LinkedIn company page carries the company name, Mybizz-Live. Account details are in [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md). Mybizz's corporate colour is set in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 13.
+- Each language film is its own YouTube video, with its title, description and tags in that language, and each language has its own playlist. Each Short is published in the language of its film. YouTube's automatic dubbing and multi-language audio are not used, so every language uses the Mybizz presenter voices.
 
 ---
 
@@ -119,7 +119,7 @@ Every video belongs to exactly one category.
 | CS-5 | Set up once, then run your business | Shows website, booking, payments, CRM, email and invoicing working together | Owners worn out by setting up and connecting tools | Yes |
 | CS-6 | Ask your business | Shows the owner asking Mybizz CS questions by voice and hearing the answers | Owners who run their business from their phone | Yes |
 
-Each video is produced as the tasks on the **Video Plan** sheet of `marketing-plan.xlsx`, one row per task in workflow order: script, English narration, animated scenes, intro clip, English assembly, translations, narrations and intro clips per language, language tracks, Shorts, and upload.
+Each video is produced as the tasks on the **Video Plan** sheet of `marketing-plan.xlsx`, one row per task in workflow order: script, English narration, animated scenes, intro clip, English assembly, translations, narrations and intro clips per language, on-screen text per language, language films, Shorts, and upload.
 
 A video that shows no app screens is made during Preparation. A video that shows app screens is made once those screens are final.
 
@@ -131,7 +131,7 @@ A video that shows no app screens is made during Preparation. A video that shows
 | **Brian** | A man aged 40 to 50, smart-casual business dress, mild UK accent, the technical presenter | Explainer and help videos |
 
 - **One base image each.** Each presenter has one base image made in Google Flow. Every Google Flow clip of that presenter starts from the base image as its first frame ("Frames to Video"), with the same written description.
-- **Two matched voices each.** Each presenter has one Google Flow voice, used whenever the presenter speaks on camera, and one narration voice per language, chosen by ear as the closest match to the Google Flow voice and used for all narration (`task-spec-sheets/narration-voices.md`). Both voices stay fixed for the life of the presenter.
+- **Two matched voices each.** Each presenter has one Google Flow voice, used whenever the presenter speaks on camera, and one narration voice per language, chosen by ear as the closest match to the Google Flow voice and used for all narration ([[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md), section 5). Both voices stay fixed for the life of the presenter.
 - **Mid-video narration** in long-form videos may use the presenter's Google Flow voice on camera.
 - **AI disclosure.** Both presenters are AI. Every video description states that the presenter is AI-generated, and YouTube's altered or synthetic content setting is switched on for every upload.
 - **Presenter library.** The base images are kept in `marketing/brand-assets/presenters/`. Every finished clip is kept in `marketing/brand-assets/done-videos/`, named by its video ID and language (for example `sc-1-en.mp4`), and reused (section 6.4). Video files stay on the PC only and are never stored in GitHub.
@@ -154,9 +154,9 @@ A video that shows no app screens is made during Preparation. A video that shows
 
 | Category | Pictures | Voice | Put together with |
 |---|---|---|---|
-| 1. Marketing: long form | video_explainer animated scenes; Sarah's intro, mid-video and outro clips from Google Flow | Sarah's voices; five language tracks | FFmpeg (`assemble_film.py`) |
-| 2. Marketing: short form | Cut from long-form and explainer videos by video_explainer's Shorts step. A feature clip is a 15-second Remotion animation of one released feature: the feature's real screen, an animated cursor clicking the feature, and its result | Sarah's voices; five language tracks. A feature clip carries on-screen text instead, one version per language | video_explainer |
-| 3. Explainer | video_explainer animated scenes built from the approved product documents; Brian's intro and outro clips | Brian's voices; five language tracks | FFmpeg (`assemble_film.py`) |
+| 1. Marketing: long form | video_explainer animated scenes; Sarah's intro, mid-video and outro clips from Google Flow | Sarah's voices; one finished film per language | FFmpeg (`assemble_film.py`) |
+| 2. Marketing: short form | Cut from long-form and explainer videos by video_explainer's Shorts step. A feature clip is a 15-second Remotion animation of one released feature: the feature's real screen, an animated cursor clicking the feature, and its result | Sarah's voices, in the language of the film it is cut from. A feature clip carries on-screen text instead, one version per language | video_explainer |
+| 3. Explainer | video_explainer animated scenes built from the approved product documents; Brian's intro and outro clips | Brian's voices; one finished film per language | FFmpeg (`assemble_film.py`) |
 | 4. Help | Playwright records the real app performing the task, once per language with the app's screens in that language | Brian's narration voice; one version per language | FFmpeg, as a batch job |
 | 5. Sales: teardown | OBS Studio records the prospect's own website | Sarah's narration voice, in the prospect's language | OBS Studio records the screen while the narration plays; OpenShot adds the intro and outro |
 
@@ -166,8 +166,8 @@ A video that shows no app screens is made during Preparation. A video that shows
 3. video_explainer builds and renders the scenes from the script, using the narration as its imported voiceover.
 4. The presenter clips come from the library, or a new intro is made in Google Flow.
 5. FFmpeg joins intro, main part and outro, through `marketing/tools/assemble_film.py`.
-6. The four other language narrations are made from the translated script, and FFmpeg produces one audio track per language.
-7. The video is uploaded once to YouTube, with all five language tracks.
+6. Each other language is built as its own language film: the narration is made from the translated script, the on-screen text is translated and rendered, and FFmpeg joins that language's intro clip, scenes and outro clip. The method is in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md), process P6.
+7. Each language film is uploaded to YouTube as its own video, in its own language playlist.
 
 ### 6.6 Video rules
 
@@ -201,7 +201,7 @@ A video that shows no app screens is made during Preparation. A video that shows
 - **Google Flow credits.** About 160 presenter clips are needed for the full set of Mybizz FDA and Mybizz CS intros and outros. English clips are made first, then the other languages.
 - **Claude usage.** video_explainer uses the same Claude allowance as other Claude work, so videos are built in batches at quiet times.
 - **One tool per job.** No second tool is added for a job a listed tool already does.
-- **Set-up records.** How each tool is installed, signed in and set up is on its task spec sheet: [[[data-mybizz-mgt:marketing/task-spec-sheets/video-tools]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/video-tools.md), [[[data-mybizz-mgt:marketing/task-spec-sheets/narration-voices]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/narration-voices.md) and [[[data-mybizz-mgt:marketing/task-spec-sheets/emailoctopus]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/emailoctopus.md).
+- **Set-up records.** How each tool is installed and configured is in [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md); how films are made is in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md); the social media accounts are in [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md); the email list tool is on [[[data-mybizz-mgt:marketing/task-spec-sheets/emailoctopus]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/emailoctopus.md).
 
 ---
 

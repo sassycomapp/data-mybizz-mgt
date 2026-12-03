@@ -72,7 +72,7 @@ The base image is never regenerated once clips are made from it.
 | Voice | Where | Description |
 |---|---|---|
 | Google Flow voice (task 12) | A custom voice saved on the Sarah character in the Google Flow project "Mybizz Presenters" | A composed woman around 40 with a smooth, resonant mid-range voice, crisp UK English diction, and a welcoming tone. Assured, concise, and helpful, guiding viewers through software features with steady confidence and zero hype. |
-| Narration voice (task 15) | Kokoro, on David's PC; voice **bf_lily** (British English) | Other languages: French `ff_siwis`, Spanish `ef_dora`, Italian `if_sara` (Kokoro); German `de_DE-kerstin-low` (Piper). Full method: `task-spec-sheets/narration-voices.md` |
+| Narration voice (task 15) | Kokoro, on David's PC; voice **bf_lily** (British English) | Other languages: French `ff_siwis`, Spanish `ef_dora`, Italian `if_sara` (Kokoro); German `de_DE-kerstin-low` (Piper). Full method: [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md), process P3 |
 
 The Sarah character in Google Flow carries the base image and the Google Flow voice together, so every clip of Sarah is made from the Sarah character.
 
@@ -113,8 +113,12 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 78 | CS-4 | Intro clip, English | `cs-4-intro-en.mp4` |
 | 144 | CS-1 | Intro clip, French | `cs-1-intro-fr.mp4` |
 | 145 | CS-1 | Intro clip, German | `cs-1-intro-de.mp4` |
+| 146 | CS-1 | Intro clip, Spanish | `cs-1-intro-es.mp4` |
+| 147 | CS-1 | Intro clip, Italian | `cs-1-intro-it.mp4` |
+| 163 | CS-2 | Intro clip, French | `cs-2-intro-fr.mp4` |
+| 164 | CS-2 | Intro clip, German | `cs-2-intro-de.mp4` |
 
-Every finished voice file is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-audios\` on the PC only, made as set out in `task-spec-sheets/narration-voices.md`.
+Every finished voice file is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-audios\` on the PC only, made as set out in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md), process P3.
 
 | Tasks | Video | Voice file | Files |
 |---|---|---|---|

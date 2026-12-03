@@ -3,17 +3,20 @@ title: "current-critical-tasks-and-system-setup"
 doc-id: "mb-5e252f8d"
 updated: "2026-12-03"
 ---
+
+
+---
+
 # Current Critical Tasks & System Setup
 
 ## Current Critical Tasks (In Order of Priority)
 
-1. **Confirm Claude Code setup and access** to all repos, WSL/CLI, and GBrain *(Critical 1st setup task)*
-2. **Bring marketing material generation under effective management** *(Small but important task — update now and maintain regularly before critical tasks commence)*
-3. **Finance system implementation and realignment** — from start to finish *(100% critical implementation task with top urgency)*
-4. **Assess, organize, and execute all pre-PDLF Step 23 tasks** *(Critical implementation task — second in priority only to financial system implementation)*
-5. **Consolidate and organize all to-do tasks from everywhere** *(Critical implementation task — 3rd priority; fold in PDLF tasks)*
+DONE 1. **Confirm Claude Code setup and access** to all repos, WSL/CLI, and GBrain *(Critical 1st setup task)*
 
----
+2. **Bring marketing material generation under effective management** *(Small but important task — update now and maintain regularly before critical tasks commence)*
+   3. **Finance system implementation and realignment** — from start to finish *(100% critical implementation task with top urgency)*
+   4. **Assess, organize, and execute all pre-PDLF Step 23 tasks** *(Critical implementation task — second in priority only to financial system implementation)*
+   5. **Consolidate and organize all to-do tasks from everywhere** *(Critical implementation task — 3rd priority; fold in PDLF tasks)* 
 
 ## Developer's Duties
 

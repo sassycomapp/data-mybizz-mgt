@@ -1,7 +1,7 @@
 ---
 title: "chrome-gemini-side-panel"
 doc-id: "mb-ce631a17"
-updated: "2026-11-30"
+updated: "2026-12-03"
 ---
 # Chrome Gemini Side Panel
 

@@ -1,5 +1,7 @@
 ---
 title: "presenter-brian"
+doc-id: "mb-24ec898c"
+updated: "2026-12-03"
 ---
 # Media Description — Brian, Presenter
 
@@ -71,7 +73,7 @@ The base image is never regenerated once clips are made from it.
 | Voice | Where | Description |
 |---|---|---|
 | Google Flow voice (task 13) | A custom voice saved on the Brian character in the Google Flow project "Mybizz Presenters" | A strong, masculine British man in his late 30s with a crisp, resonant baritone voice and a clean, refined UK accent. Confident, direct, and engaging, delivering sharp marketing lines with steady authority and zero fluff. |
-| Narration voice (task 16) | Kokoro, on David's PC; voice **bm_daniel** (British English) | Other languages: French `fr_FR-tom-medium`, German `de_DE-thorsten-medium` (Piper); Spanish `em_alex`, Italian `im_nicola` (Kokoro). Full method: `task-spec-sheets/narration-voices.md` |
+| Narration voice (task 16) | Kokoro, on David's PC; voice **bm_daniel** (British English) | Other languages: French `fr_FR-tom-medium`, German `de_DE-thorsten-medium` (Piper); Spanish `em_alex`, Italian `im_nicola` (Kokoro). Full method: [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md), process P3 |
 
 The Brian character in Google Flow carries the base image and the Google Flow voice together, so every clip of Brian is made from the Brian character.
 
