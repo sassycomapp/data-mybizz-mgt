@@ -1,26 +1,33 @@
 ---
 title: "task-spec-sheet"
-description: Create or update a task spec sheet for a marketing or business task
-argument-hint: <task name> [task number in marketing-plan.xlsx]
+description: Create or update a documentation suite (explainer, config, reference, learnings) for a marketing or business subject
+argument-hint: <subject>
 doc-id: "mb-6ead75e7"
-updated: "2026-11-30"
+updated: "2026-12-04"
 ---
-# Task spec sheet
+# Documentation suite
 
-Task: $ARGUMENTS
+Subject: $ARGUMENTS
 
-## Location
-- Marketing: `/mnt/c/data-mybizz-mgt/marketing/task-spec-sheets/<task-name>.md` (lowercase kebab-case).
-- Check first whether a sheet already exists. Update the existing sheet; never create a duplicate.
+## Rule
+- Facts are filed by kind, never by task. Every fact has one home; other documents link to that home.
+- Check first whether a suite or document for this subject already exists. Update it; never create a duplicate.
 
-## Required content
-- Front matter: `title`.
-- Header: Tasks (Video Plan task numbers), Owner (who runs, who writes), Depends on, Tools.
-- 1. Result — what exists when done; table of items and values (paths, accounts, settings).
-- 2. How It Works — what, how, why, with reasons.
-- 3. Set-Up — numbered steps, each labelled WSL terminal / browser / OpenCode, full commands starting with `cd`.
-- 4. Record — specifications, paths, credentials, decisions, progress.
-- States only what is. No history. Zero-cost tools only.
+## Kinds of document
+- **explainer**: what the subject is, how it works, why it is built this way, what has to happen.
+- **config**: the current state: what is installed or set up, where, which version, which settings.
+- **reference**: the procedures, step by step, with full commands starting with `cd`, each labelled WSL terminal / browser / OpenCode, each with what counts as success.
+- **learnings**: faults met, each with the rule that follows.
+- A small subject needs only the kinds it has facts for. A large subject gets a folder in `marketing/` with documents named `<subject>-explainer.md`, `-config.md`, `-reference.md`, `-learnings.md`.
+
+## Never in these documents
+- Task status or progress: that is recorded only on the Video Plan sheet of `marketing-plan.xlsx`.
+- Passwords, keys or recovery codes: those are kept only in David's password manager.
+- History, "changed from", open questions, or the words "we", "our", "you".
+
+## Location and format
+- Marketing: `/mnt/c/data-mybizz-mgt/marketing/<subject>/`, lowercase kebab-case names. Front matter `title` only; the commit hook adds `doc-id` and `updated`. Links are written `[[name]]`.
+- Zero-cost tools only.
 
 ## Finish
 - Show the approval table (file, path, new or replaces). Write only on approval.
