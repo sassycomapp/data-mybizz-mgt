@@ -1,7 +1,7 @@
 ---
 title: "system-adjustments-task-list"
 doc-id: "mb-4c7e19a2"
-updated: "2026-11-25"
+updated: "2026-12-03"
 ---
 # System Adjustments — Task List
 
@@ -31,6 +31,9 @@ The checklist of the system adjustments David approved on 2026-11-25: currency, 
 - Security: minimum permissions. A connector is added only when a need is agreed with David.
 
 ## 2. Currency (all Mybizz apps)
+
+***[SEE: "C:\dev\project-library-global\docs-platform\financial-system"
+This financial system is a newly designed system and only partially implemented if at all. It covers: 2. Currency (all Mybizz apps) - This section of this document]***
 
 - **System currency:** one per client, set at onboarding, fixed once confirmed; the currency of the books, reports and tax returns.
 - **Prices:** the client prices every product and service in the system currency.
