@@ -1,7 +1,7 @@
 ---
 title: "google-flow-prompts-outstanding"
 doc-id: "mb-4f2a6e77"
-updated: "2026-12-02"
+updated: "2026-12-03"
 ---
 
 # Google Flow Prompts: Outstanding Clips, in Order of Production
@@ -169,6 +169,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, calmly 
 
 - Presenter: Sarah. File: `fda-3-intro-it.mp4`. Words: 17.
 
+#### ! DONE
+
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Italian with natural Italian pronunciation, calmly and clearly: "Una casella e-mail, un link di prenotazione, un foglio di calcolo e promemoria. Quattro compiti, tutti tuoi.". No text on screen.
 ```
@@ -176,6 +178,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Ital
 ### Task 125: FDA-4 intro, French
 
 - Presenter: Sarah. File: `fda-4-intro-fr.mp4`. Words: 18.
+
+#### ! DONE
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in French with natural French pronunciation, calmly and clearly: "Votre liste de clients est votre bien le plus précieux. Où est-elle, et qui a la clé ?". No text on screen.
@@ -187,6 +191,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Fren
 
 - Presenter: Sarah. File: `fda-4-intro-de.mp4`. Words: 15.
 
+#### ! DONE
+
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in German with natural German pronunciation, calmly and clearly: "Ihre Kundenliste ist Ihr wertvollstes Gut. Wo wird sie aufbewahrt, und wer hat den Schlüssel?". No text on screen.
 ```
@@ -194,6 +200,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Germ
 ### Task 127: FDA-4 intro, Spanish
 
 - Presenter: Sarah. File: `fda-4-intro-es.mp4`. Words: 17.
+
+#### ! DONE
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Spanish with natural Spanish pronunciation, calmly and clearly: "Tu lista de clientes es tu activo más valioso. ¿Dónde se guarda, y quién tiene la llave?". No text on screen.
