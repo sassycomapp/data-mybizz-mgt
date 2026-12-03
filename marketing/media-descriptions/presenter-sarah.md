@@ -1,7 +1,7 @@
 ---
 title: "presenter-sarah"
 doc-id: "mb-68cbcf7b"
-updated: "2026-12-02"
+updated: "2026-12-03"
 ---
 # Media Description — Sarah, Presenter
 
@@ -105,6 +105,14 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 106 | FDA-3 | Intro clip, French | `fda-3-intro-fr.mp4` |
 | 107 | FDA-3 | Intro clip, German | `fda-3-intro-de.mp4` |
 | 108 | FDA-3 | Intro clip, Spanish | `fda-3-intro-es.mp4` |
+| 109 | FDA-3 | Intro clip, Italian | `fda-3-intro-it.mp4` |
+| 125 | FDA-4 | Intro clip, French | `fda-4-intro-fr.mp4` |
+| 126 | FDA-4 | Intro clip, German | `fda-4-intro-de.mp4` |
+| 127 | FDA-4 | Intro clip, Spanish | `fda-4-intro-es.mp4` |
+| 128 | FDA-4 | Intro clip, Italian | `fda-4-intro-it.mp4` |
+| 78 | CS-4 | Intro clip, English | `cs-4-intro-en.mp4` |
+| 144 | CS-1 | Intro clip, French | `cs-1-intro-fr.mp4` |
+| 145 | CS-1 | Intro clip, German | `cs-1-intro-de.mp4` |
 
 Every finished voice file is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-audios\` on the PC only, made as set out in `task-spec-sheets/narration-voices.md`.
 
