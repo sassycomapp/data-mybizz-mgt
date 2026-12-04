@@ -11,8 +11,8 @@ Product facts (features, prices, markets) live in each product's concept documen
 
 | Product | Concept | Brand profile |
 |---|---|---|
-| Mybizz FDA | [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) | [[[mb-1-fda-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/brand-profile.md) |
-| Mybizz CS | [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md) | [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) |
+| Mybizz FDA | [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) | [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) |
+| Mybizz CS | [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md) | [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) |
 
 ---
 
@@ -68,7 +68,7 @@ Months count from **Month 1**, the first operating month in `mybizz-live-budget.
 | **Email** | The Mybizz list (section 9) | One email every two weeks, plus launch emails |
 | **mybizz.live** | The Mybizz website; until it is live, the holding page with the sign-up form | Where every channel sends people (section 9) |
 
-- Every channel uses the handle `mybizzlive`, the name Mybizz and the smiling M disc as profile image; the LinkedIn company page carries the company name, Mybizz-Live. Account details are in [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md). Mybizz's corporate colour is set in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 13.
+- Every channel uses the handle `mybizzlive`, the name Mybizz and the smiling M disc as profile image; the LinkedIn company page carries the company name, Mybizz-Live. Account details are in [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md). Mybizz's corporate colour is set in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) section 13.
 - Each language film is its own YouTube video, with its title, description and tags in that language, and each language has its own playlist. Each Short is published in the language of its film. YouTube's automatic dubbing and multi-language audio are not used, so every language uses the Mybizz presenter voices.
 
 ---
@@ -91,7 +91,7 @@ Every video belongs to exactly one category.
 
 | Category | Mybizz FDA | Mybizz CS |
 |---|---|---|
-| 1. Marketing: long form | 6 (listed below) | 7 (listed below), drawn from the supporting messages in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 11 |
+| 1. Marketing: long form | 6 (listed below) | 7 (listed below), drawn from the supporting messages in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) section 2.6 |
 | 2. Marketing: short form | About 40: three cut from each long-form and explainer video, plus single tips, plus one feature clip per released feature | About 45, made the same way |
 | 3. Explainer | 7: one overview, plus one per feature group (front desk, channels, customers and bookings, numbers, data and team, ease of use) | About 9: one overview, plus one per group of feature sections |
 | 4. Help | One per task the client performs: about 50 | One per task in the user flows (UF-01 to UF-46): about 140 |
@@ -323,7 +323,7 @@ A content angle that brings no subscribers, enquiries or replies for eight weeks
 
 - Mybizz CS runs the same timeline (section 4), counted from the Mybizz CS launch month.
 - Mybizz FDA clients receive the Mybizz CS launch email first.
-- Mybizz CS marketing videos follow the Mybizz CS key messages in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 11.
+- Mybizz CS marketing videos follow the Mybizz CS key messages in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) section 2.6.
 - The Mybizz CS demo apps are the "try it" route for Mybizz CS.
 
 ### 12.1 Growth by client count

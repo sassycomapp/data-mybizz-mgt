@@ -129,12 +129,12 @@ This financial system is a newly designed system and only partially implemented 
 
 ## F. Project library, marketing and business
 
-19. Merge the Mybizz CS and Mybizz FDA brand profiles into one `data-mybizz-mgt/marketing/mybizz-brand-profile.md` with a section per product.
-20. Move the design sections of the brand profiles into each app's `DESIGN.md`; create `DESIGN.md` for Mybizz FDA.
-21. Move `mb-3-cs-project-library/docs-local/strategy/positioning-strategy.md` and `pricing-strategy.md` to `data-mybizz-mgt/business/mybizz-cs/`.
+19. Done: Merge the Mybizz CS and Mybizz FDA brand profiles into one `data-mybizz-mgt/marketing/mybizz-brand-profile.md` with a section per product.
+20. Done: Move the design sections of the brand profiles into each app's `DESIGN.md`; create `DESIGN.md` for Mybizz FDA.
+21. Done: Move `mb-3-cs-project-library/docs-local/strategy/positioning-strategy.md` and `pricing-strategy.md` to `data-mybizz-mgt/business/mybizz-cs/`.
 22. Check every concept document (`mb-3-cs-concept.md`, `mb-1-fda-concept.md`, `mb-4-ecom-concept.md`) for business or marketing content and move any found.
-23. G4.1 and G4.2: point the go-to-market link in `mb-3-cs-concept.md` to `marketing/mybizz-live-marketing-plan.md`; repair every link the moves break (the 11 files that link the brand profiles).
-24. G4.3: the brand statement becomes "One platform. One price. Your customers. Your data." in the brand profile.
+23. Done: G4.1 and G4.2: point the go-to-market link in `mb-3-cs-concept.md` to `marketing/mybizz-live-marketing-plan.md`; repair every link the moves break (the 11 files that link the brand profiles).
+24. Done: G4.3: the brand statement becomes "One platform. One price. Your customers. Your data." in the brand profile.
 25. Done: Delete `data-mybizz-mgt/marketing/mybizz-cs-marketing-plan.md`.
 
 ## G. PDLF records

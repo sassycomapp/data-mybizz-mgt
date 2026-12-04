@@ -310,6 +310,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Span
 
 - Presenter: Sarah. File: `cs-2-intro-it.mp4`. Words: 16.
 
+#### ! Done
+
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Italian with natural Italian pronunciation, calmly and clearly: "Su un portale di prenotazioni, le prenotazioni sembrano tue. Ma di chi sono davvero quei clienti?". No text on screen.
 ```
@@ -320,6 +322,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Ital
 
 - Presenter: Sarah. File: `cs-3-intro-fr.mp4`. Words: 17.
 
+#### ! DONE
+
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in French with natural French pronunciation, calmly and clearly: "Sur une plateforme, vous êtes une annonce parmi des centaines. On compare les prix, puis on passe.". No text on screen.
 ```
@@ -327,6 +331,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Fren
 ### Task 183: CS-3 intro, German
 
 - Presenter: Sarah. File: `cs-3-intro-de.mp4`. Words: 15.
+
+#### ! DONE
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in German with natural German pronunciation, calmly and clearly: "Auf einem Portal sind Sie ein Eintrag unter Hunderten. Kunden vergleichen Preise und scrollen weiter.". No text on screen.
@@ -337,6 +343,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Germ
 ### Task 184: CS-3 intro, Spanish
 
 - Presenter: Sarah. File: `cs-3-intro-es.mp4`. Words: 15.
+
+#### ! DONE
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Spanish with natural Spanish pronunciation, calmly and clearly: "En una plataforma, eres un anuncio entre cientos. Los clientes comparan precios y siguen bajando.". No text on screen.

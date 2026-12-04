@@ -1,6 +1,6 @@
 ---
 title: "mybizz-live-business-plan"
-updated: "2026-11-19"
+updated: "2026-12-04"
 doc-id: "mb-4f3aa19d"
 ---
 # Mybizz-Live — Business Plan
@@ -22,7 +22,7 @@ The company plan of Mybizz: the operator, how the business is funded, the compan
 
 ### The founder
 
-The founder's story is in [[[mb-1-fda-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/brand-profile.md) section 4.
+The founder's story is in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) section 3.4.
 
 ---
 
