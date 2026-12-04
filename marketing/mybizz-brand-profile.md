@@ -20,13 +20,15 @@ The brand of Mybizz and of each product: who Mybizz is, how each product speaks,
 | Products | Mybizz Front Desk Assistant (Mybizz FDA), Mybizz CS, Mybizz Shop |
 | Corporate colour | Professional Blue |
 
+**Domain.** The domain is the brand statement: *my business, live.* Online. Operational. Running. The .live TLD does functional work — it communicates that a business on Mybizz is active, present and open.
+
 **Look.** The logo is the word "Mybizz" in Roboto bold, in Professional Blue, with the smiling-M mark in white on a blue disc. The logo stays Professional Blue in every context. Every client palette is a client choice and never changes the logo. Presenters Sarah and Brian are labelled AI wherever they appear. The marketing plan is [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md).
 
 ---
 
 ## 2. Mybizz CS
 
-Facts: [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md). Design: [[[mb-3-cs-project-library:docs-local/design]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/DESIGN.md). Target customer and positioning: `business/mybizz-cs/mybizz-cs-positioning-strategy.md`.
+Facts: [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md). Design: [[[mb-3-cs-project-library:docs-local/design]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/DESIGN.md). Target customer and needs: the concept, section 4. Competition and the cost comparison: the concept, section 6.
 
 ### 2.1 Snapshot
 
@@ -219,6 +221,43 @@ The brand stresses ownership, simplicity, affordability, completeness and freedo
 ### 2.10 Look
 
 Mybizz CS uses Professional Blue as its default palette and Roboto as its type family. Every client chooses its own palette. Everything else about the look is in [[[mb-3-cs-project-library:docs-local/design]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/DESIGN.md).
+
+### 2.11 Position and value proposition
+
+**Source:** the concept, section 6, and the business requirements document.
+
+#### Position statement
+
+*Mybizz CS is the complete online business platform for consulting businesses and service businesses. One platform. One price. Your customers. Your data.*
+
+#### Core value proposition
+
+Mybizz CS replaces fragmented tools and technical setup with one integrated, affordable platform on which a service business operates professionally, takes payments, manages its clients and owns its data.
+
+#### Primary benefit
+
+Run the whole business from one platform.
+
+#### Supporting benefits
+
+- One setup instead of several tools
+- One predictable monthly price
+- No commission on bookings or payments
+- No per-team-member fee
+- No add-on charge for any core capability
+- Full ownership of customer data and backups
+- Month-to-month billing with no contract
+- Direct support from the founder
+- A professional website and booking experience without technical expertise
+
+#### Reasons to believe
+
+- The platform includes the website, booking, payments, CRM, email, invoicing, accounts, blog, analytics, AI and voice.
+- Each client's data is isolated in the client's own application instance and database.
+- Clients export their data and keep their backups in their own storage.
+- The monthly plan runs month to month, with no contract; the annual plan gives 12 months for the price of 10.
+- Support comes from the founder, with stated response targets.
+- Two demo apps let a prospective client explore the product before paying.
 
 ---
 

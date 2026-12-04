@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-11-30"
+updated: "2026-12-04"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -51,7 +51,7 @@ updated: "2026-11-30"
 - Handover checklist: `C:\data-mybizz-mgt\desktop\system-adjustments-task-list.md`. Finished items are prefixed "Done", never removed.
 - On a task list, do every task Claude can do now in one batch, presented together.
 - Long reviews: keep one consolidated, numbered action list in dependency order, each step marked Claude or David. Return it every exchange. Never drop an item.
-- Every task's specifications, paths, credentials, actions, decisions and progress go on its task spec sheet.
+- Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Video Plan sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\credentials\credentials.md` (private, in `.gitignore`, excluded from the Google Drive upload); passwords live only in the password manager.
 - Cross-project changes always cover mb-3-cs, mb-1-fda and mb-4-ecom.
 
 ## 5. Reply style
@@ -65,7 +65,7 @@ updated: "2026-11-30"
 - Instructions sit exactly where they are carried out, top to bottom.
 - Money in GBP only. Never mix currencies.
 - `[SQUARE BRACKETS / CAPS]` = special emphasis, must be followed. "perhaps" = a suggestion to comment on, not an instruction.
-- Do not discuss South African obligations. Mybizz-Live Ltd is a UK company paying UK taxes and does not deal with South Africa even though David is in South Africa.
+- Never discuss tax or legal obligations of any country except the United Kingdom. Mybizz-Live Ltd is a UK company paying UK taxes. Never state where David lives or works in any document.
 
 ## 6. Commands and steps
 
@@ -132,7 +132,7 @@ updated: "2026-11-30"
 | Repo / folder          | Path                                                                                             | Holds                                                                                                                                                                                                    |
 | ---------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | data-mybizz-mgt        | `C:\data-mybizz-mgt`                                                                             | business/ (mybizz-live, mybizz-cs, mybizz-fda), marketing/, desktop/ task lists                                                                                                                          |
-| marketing              | `C:\data-mybizz-mgt\marketing`                                                                   | `mybizz-live-marketing-plan.md`, `marketing-plan.xlsx` (Video Plan sheet), scripts/, task-spec-sheets/, media-descriptions/, brand-assets/ (done-audios, done-videos, wip-videos), holding-page/, tools/ |
+| marketing              | `C:\data-mybizz-mgt\marketing`                                                                   | `mybizz-live-marketing-plan.md`, `mybizz-brand-profile.md`, `marketing-plan.xlsx` (Video Plan sheet), scripts/, film-production/, social-media/, web-and-email/, media-descriptions/, brand-assets/ (done-audios, done-videos, wip-videos), holding-page/, tools/ |
 | pdlf                   | `C:\pdlf`                                                                                        | PDLF app factory; `pdlf-library` (docs-local, policy-local, wip, explainer docs); baseline tag `pdlf-baseline-2026-11-13`                                                                                |
 | project-library-global | `C:\dev\project-library-global`                                                                  | specs, ADRs, standards for all apps; `anvil-docs`, `test-suite` (GBrain source `default`)                                                                                                                |
 | project-template       | `C:\dev\project-template`                                                                        | scaffold copied for every project (not a repo on GitHub)                                                                                                                                                 |
@@ -154,6 +154,7 @@ updated: "2026-11-30"
 - Anvil: `project-library-global/anvil-docs`, Anvil agent references (GBrain source `anvil-agent-references-code`, isolated).
 - PDLF operation: `C:\pdlf\pdlf-library\docs-local\pdlf-user-manual.md`; PDLF explainer in `pdlf-library\pdlf-explainer-docs`.
 - Each project: `{slug}-config.md`, reference (= `AGENTS.md`), `{slug}-explainer.md`, README.
-- Film pipeline: `marketing\task-spec-sheets\film-production.md`, `video-tools.md`, `narration-voices.md`.
-- Cloudflare: `marketing\task-spec-sheets\cloudflare.md`. Email: `email-setup.md`.
+- Film pipeline: `marketing\film-production\film-production-explainer.md` (process map P1 to P10), then `-reference.md`, `-config.md`, `-learnings.md`. Social media: `marketing\social-media\social-media-explainer.md` and one folder per channel.
+- Cloudflare, email, newsletter, holding page: `marketing\web-and-email\web-and-email-config.md` and `-reference.md`.
+- Account sign-in details: `C:\data-mybizz-mgt\credentials\credentials.md`.
 - GBrain (WSL CLI `gbrain`) searches everything; one search should cover all sources.

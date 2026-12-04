@@ -1,7 +1,7 @@
 ---
 title: "social-media-config"
 doc-id: "mb-6f585d24"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 # Social Media — Configuration
 
@@ -59,7 +59,7 @@ Every account has 2-step verification.
 | TikTok | Email and authentication app |
 | LinkedIn | David's profile, by authentication app |
 
-Each account is recorded on the Accounts sheet of `marketing-plan.xlsx`: address, sign-in email, 2-step verification and date created. Passwords are never written there or in any document.
+Each account is recorded on the Accounts sheet of `marketing-plan.xlsx`: address and date created. Sign-in details, 2-step verification and passwords are in the private `credentials` folder, which is excluded from Git and from the Google Drive upload.
 
 ## 5. AI labels
 

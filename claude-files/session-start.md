@@ -5,7 +5,7 @@ description: Load the full working context before any reply in a new session
 argument-hint: [project or topic, e.g. mb-3-cs, marketing, pdlf]
 
 doc-id: "mb-9b800795"
-updated: "2026-11-30"
+updated: "2026-12-04"
 ---
 
 # Session start
@@ -22,7 +22,7 @@ Topic: $ARGUMENTS
    - `pdlf-todo.md` (locate it under `/mnt/c/pdlf`) "[[[pdlf:pdlf-library/docs-local/pdlf-todo]]](C:/pdlf/pdlf-library/docs-local/pdlf-todo.md)"
 4. For the topic, read the relevant repos in full scope, not a few files:
    - App: `/mnt/c/dev/dev-{slug}/{slug}-project-library` (config, reference, explainer, README, docs-local, adr, spec, policy), plus `/mnt/c/dev/project-library-global`.
-   - Marketing: `/mnt/c/data-mybizz-mgt/marketing` (plan, `marketing-plan.xlsx`, task-spec-sheets).
+   - Marketing: `/mnt/c/data-mybizz-mgt/marketing` (plan, `marketing-plan.xlsx`, and the film-production, social-media and web-and-email folders).
    - PDLF: `/mnt/c/pdlf` and `pdlf-library/docs-local/pdlf-user-manual.md`.
 5. Run read-only `git status` and `git log -5 --oneline` in each repo touched. Write nothing.
 6. Reply in this format only:

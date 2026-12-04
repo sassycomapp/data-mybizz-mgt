@@ -210,7 +210,7 @@ A video that shows no app screens is made during Preparation. A video that shows
 - **Google Flow credits.** About 160 presenter clips are needed for the full set of Mybizz FDA and Mybizz CS intros and outros. English clips are made first, then the other languages.
 - **Claude usage.** video_explainer uses the same Claude allowance as other Claude work, so videos are built in batches at quiet times.
 - **One tool per job.** No second tool is added for a job a listed tool already does.
-- **Set-up records.** How each tool is installed and configured is in [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md); how films are made is in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md); the social media accounts are in [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md); the email list tool is on [[[data-mybizz-mgt:marketing/task-spec-sheets/emailoctopus]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/emailoctopus.md).
+- **Set-up records.** How each tool is installed and configured is in [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md); how films are made is in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md); the social media accounts are in [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md); the email addresses, the email list tool and the holding page are in [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-config]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-config.md).
 
 ---
 
@@ -272,7 +272,7 @@ The teardown tracker is a spreadsheet in this folder, `teardown-tracker.xlsx`, w
 
 - Every page is in all five languages.
 - Every channel links to mybizz.live.
-- **Until the website is live,** mybizz.live is a holding page: the Mybizz logo, the brand statement, "Launching soon", the email sign-up form and a privacy notice ([[[data-mybizz-mgt:marketing/task-spec-sheets/holding-page]]](C:/data-mybizz-mgt/marketing/task-spec-sheets/holding-page.md)).
+- **Until the website is live,** mybizz.live is a holding page: the Mybizz logo, the brand statement, "Launching soon", the email sign-up form and a privacy notice (described in [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-config]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-config.md), section 6).
 
 ### 9.2 The email list
 

@@ -1,7 +1,7 @@
 ---
 title: "linkedin-config"
 doc-id: "mb-ce3a45e0"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 # LinkedIn — Configuration
 
@@ -25,4 +25,4 @@ The state of the Mybizz-Live LinkedIn Page and the personal profile that adminis
 
 ## David's personal profile
 
-The profile carries the minimum: name, photo, the YouTube banner, a headline beginning "Founder, Mybizz", location Knysna, Western Cape, South Africa, website `mybizz.live` (type Company), one Experience entry (Founder, Mybizz-Live, self-employed, remote, March 2025 to present) and the About text. The Experience entry links to the Mybizz-Live Page, so the Page logo shows beside the role. Skills, interests and instant messaging stay empty.
+The profile carries the minimum: name, photo, the YouTube banner, a headline beginning "Founder, Mybizz", website `mybizz.live` (type Company), one Experience entry (Founder, Mybizz-Live, self-employed, remote, March 2025 to present) and the About text. The Experience entry links to the Mybizz-Live Page, so the Page logo shows beside the role. Skills, interests and instant messaging stay empty.
