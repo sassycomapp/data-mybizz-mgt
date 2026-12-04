@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-marketing-plan"
 doc-id: "mb-64967da9"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 # Mybizz-Live — Marketing Plan
 
@@ -91,7 +91,7 @@ Every video belongs to exactly one category.
 
 | Category | Mybizz FDA | Mybizz CS |
 |---|---|---|
-| 1. Marketing: long form | 6 (listed below) | 6 (listed below), drawn from the supporting messages in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 11 |
+| 1. Marketing: long form | 6 (listed below) | 7 (listed below), drawn from the supporting messages in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 11 |
 | 2. Marketing: short form | About 40: three cut from each long-form and explainer video, plus single tips, plus one feature clip per released feature | About 45, made the same way |
 | 3. Explainer | 7: one overview, plus one per feature group (front desk, channels, customers and bookings, numbers, data and team, ease of use) | About 9: one overview, plus one per group of feature sections |
 | 4. Help | One per task the client performs: about 50 | One per task in the user flows (UF-01 to UF-46): about 140 |
@@ -118,6 +118,15 @@ Every video belongs to exactly one category.
 | CS-4 | What separate tools really cost | Sets the monthly cost of separate tools against one Mybizz CS price | Owners counting their monthly software bills | No |
 | CS-5 | Set up once, then run your business | Shows website, booking, payments, CRM, email and invoicing working together | Owners worn out by setting up and connecting tools | Yes |
 | CS-6 | Ask your business | Shows the owner asking Mybizz CS questions by voice and hearing the answers | Owners who run their business from their phone | Yes |
+| CS-7 | Refer a customer, earn credit | Shows an annual client earning credit towards its renewal for each new annual client it refers (the facts are in [[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md), section Referral credit) | Annual clients and prospects weighing the annual plan | No |
+
+**Referral credit videos (Mybizz-Live)**
+
+Each product that takes part in the referral credit has its own video (CS-7 for Mybizz CS). The Mybizz-Live videos tell the same story from the Mybizz-Live side, for every product that takes part, and suit LinkedIn and the other brand channels.
+
+| # | Name | Purpose | Aimed at | Shows app screens |
+|---|---|---|---|---|
+| RC-1 | Referral credit: the Mybizz-Live offer | Shows how a client who refers another business earns credit, from the Mybizz-Live side (Mybizz CS first; further RC videos follow for each product that joins) | Business owners and professional networks who recommend software to others | No |
 
 Each video is produced as the tasks on the **Video Plan** sheet of `marketing-plan.xlsx`, one row per task in workflow order: script, English narration, animated scenes, intro clip, English assembly, translations, narrations and intro clips per language, on-screen text per language, language films, Shorts, and upload.
 
@@ -310,12 +319,26 @@ A content angle that brings no subscribers, enquiries or replies for eight weeks
 
 ---
 
-## 12. Mybizz CS Launch Sequence
+## 12. Mybizz CS Launch Sequence and Growth
 
 - Mybizz CS runs the same timeline (section 4), counted from the Mybizz CS launch month.
 - Mybizz FDA clients receive the Mybizz CS launch email first.
 - Mybizz CS marketing videos follow the Mybizz CS key messages in [[[mb-3-cs-project-library:docs-local/brand-profile]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/brand-profile.md) section 11.
 - The Mybizz CS demo apps are the "try it" route for Mybizz CS.
+
+### 12.1 Growth by client count
+
+Mybizz CS launches with no marketing budget. Marketing is founder-led and personal, built on honest proof rather than paid reach, and starts in the United Kingdom.
+
+| Phase | Clients | Aim | Work |
+|---|---|---|---|
+| 1. First clients | 1 to 10 | Proof: ten real businesses using the product and willing to say so | Personal network and warm referrals first. Direct outreach by one-to-one messages that say what Mybizz CS is and ask the business to be a founding client. LinkedIn posts from the Mybizz-Live page. Local United Kingdom business communities and professional associations. Founding clients' feedback arrives through the Help channel. No paid advertising and no bulk email. |
+| 2. Proven platform | 11 to 50 | Systematic outreach using real evidence | One or two case studies, with each client's permission. Weekly LinkedIn content. Search content for high-intent searches such as booking software for a named profession. The referral credit ([[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md), section Referral credit; videos CS-7 and RC-1). Comparison content (CS-1 and CS-4). Industry outreach as a member of the professional associations and communities of the target industries, never as a sponsor. |
+| 3. Full capacity | 51 to 100 | Paid acquisition supported by organic proof | Advertising as set in section 11.2. Retargeting of mybizz.live visitors who did not sign up. About 20 small creators who speak to consulting and service business owners. Partnership outreach to accountants, business coaches and web designers who serve the same businesses and can refer. |
+
+### 12.2 Markets beyond the United Kingdom
+
+Clients in the other markets named in the Mybizz CS concept document are won through content and search: a consulting or service business owner searching for a complete booking and website platform finds Mybizz CS. Search content is written in the five languages of section 2.
 
 ---
 

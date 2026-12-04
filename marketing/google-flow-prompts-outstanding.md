@@ -1,7 +1,7 @@
 ---
 title: "google-flow-prompts-outstanding"
 doc-id: "mb-4f2a6e77"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 # Google Flow Prompts: Outstanding Clips, in Order of Production
@@ -299,6 +299,8 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in Germ
 ### Task 165: CS-2 intro, Spanish
 
 - Presenter: Sarah. File: `cs-2-intro-es.mp4`. Words: 16.
+
+#### ! DONE
 
 ```
 Sarah smiles at the camera and takes a short breath, then speaks warmly, in Spanish with natural Spanish pronunciation, calmly and clearly: "En una plataforma de reservas, las citas parecen tuyas. Pero ¿de quién son realmente esos clientes?". No text on screen.

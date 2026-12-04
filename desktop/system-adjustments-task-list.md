@@ -1,7 +1,7 @@
 ---
 title: "system-adjustments-task-list"
 doc-id: "mb-4c7e19a2"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 # System Adjustments — Task List
 
@@ -135,7 +135,7 @@ This financial system is a newly designed system and only partially implemented 
 22. Check every concept document (`mb-3-cs-concept.md`, `mb-1-fda-concept.md`, `mb-4-ecom-concept.md`) for business or marketing content and move any found.
 23. G4.1 and G4.2: point the go-to-market link in `mb-3-cs-concept.md` to `marketing/mybizz-live-marketing-plan.md`; repair every link the moves break (the 11 files that link the brand profiles).
 24. G4.3: the brand statement becomes "One platform. One price. Your customers. Your data." in the brand profile.
-25. Delete `data-mybizz-mgt/marketing/mybizz-cs-marketing-plan.md`.
+25. Done: Delete `data-mybizz-mgt/marketing/mybizz-cs-marketing-plan.md`.
 
 ## G. PDLF records
 
