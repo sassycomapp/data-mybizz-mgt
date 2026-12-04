@@ -1,14 +1,16 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk-it"
+doc-id: "mb-c02a3d6d"
+updated: "2026-12-04"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (Italian)
 
 **Task:** 98 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
-**Video:** FDA-3, long-form marketing, landscape, Italian language track
+**Video:** FDA-3, long-form marketing, landscape, Italian language film
 **Source:** `fda-3-separate-tools-against-one-front-desk.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)
 **Form of address:** *tu*; brand terms as written in `brand-assets/profile-texts.md` ("la tua reception IA")
-**Pictures:** the English film's pictures; the "On screen" notes stay in English because every language track shares them
+**Pictures:** the English film's pictures, re-rendered with the on-screen text translated into this language (process 6.1 in `film-production-reference.md`)
 
 ---
 
@@ -121,4 +123,4 @@ SC-1 in Italian, the standard marketing outro (`shared-clip-scripts.md`).
 
 - The facts are those of the English script, and its facts-to-check list applies unchanged.
 - Prices are spoken in pounds, written out in words so the narration voice reads them correctly, because the shared pictures show pound figures.
-- Each scene's Italian narration should run close to the English scene's length, because the language track plays over the English film's pictures.
+- Each scene's Italian narration is checked against the natural limit for this language in syllables per second (`film-production-reference.md`, process 6.2); a scene above the limit is shortened.

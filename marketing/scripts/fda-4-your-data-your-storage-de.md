@@ -1,14 +1,16 @@
 ---
 title: "fda-4-your-data-your-storage-de"
+doc-id: "mb-ae2f21e2"
+updated: "2026-12-04"
 ---
 # Script — FDA-4 Your Data, Your Storage (German)
 
 **Task:** 115 in `marketing-plan.xlsx` (Video Plan sheet): Translated script DE
-**Video:** FDA-4, long-form marketing, landscape, German language track
+**Video:** FDA-4, long-form marketing, landscape, German language film
 **Source:** `fda-4-your-data-your-storage.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her German narration voice, de_DE-kerstin-low)
 **Form of address:** *Sie*; brand terms as written in `brand-assets/profile-texts.md` ("Ihr KI-Empfang")
-**Pictures:** the English film's pictures; the "On screen" notes stay in English because every language track shares them
+**Pictures:** the English film's pictures, re-rendered with the on-screen text translated into this language (process 6.1 in `film-production-reference.md`)
 
 ---
 
@@ -129,4 +131,4 @@ SC-1 in German, the standard marketing outro (`shared-clip-scripts.md`).
 ## Facts to check before the final render
 
 - The facts are those of the English script, and its facts-to-check list applies unchanged.
-- Each scene's German narration should run close to the English scene's length, because the language track plays over the English film's pictures.
+- Each scene's German narration is checked against the natural limit for this language in syllables per second (`film-production-reference.md`, process 6.2); a scene above the limit is shortened.

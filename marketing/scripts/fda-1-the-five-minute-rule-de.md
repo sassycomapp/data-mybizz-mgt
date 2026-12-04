@@ -1,14 +1,16 @@
 ---
 title: "fda-1-the-five-minute-rule-de"
+doc-id: "mb-5ec1ca9e"
+updated: "2026-12-04"
 ---
 # Script — FDA-1 The Five-Minute Rule (German)
 
 **Task:** 55 in `marketing-plan.xlsx` (Video Plan sheet): Translated script DE
-**Video:** FDA-1, long-form marketing, landscape, German language track
+**Video:** FDA-1, long-form marketing, landscape, German language film
 **Source:** `fda-1-the-five-minute-rule.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her German narration voice, de_DE-kerstin-low)
 **Form of address:** *Sie*; brand terms as written in `brand-assets/profile-texts.md` ("Ihr KI-Empfang")
-**Pictures:** the English film's pictures; the "On screen" notes stay in English because every language track shares them
+**Pictures:** the English film's pictures, re-rendered with the on-screen text translated into this language (process 6.1 in `film-production-reference.md`)
 
 ---
 
@@ -122,4 +124,4 @@ SC-1 in German, the standard marketing outro (`shared-clip-scripts.md`).
 
 - The facts are those of the English script: channels named are email, website form, webchat and text messages; no statistics about response times.
 - Scene 11 names French and Spanish customers, because a German-speaking viewer's own language is German; the pictures still show French, German and Spanish.
-- Each scene's German narration should run close to the English scene's length, because the language track plays over the English film's pictures.
+- Each scene's German narration is checked against the natural limit for this language in syllables per second (`film-production-reference.md`, process 6.2); a scene above the limit is shortened.

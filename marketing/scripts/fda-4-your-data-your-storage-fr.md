@@ -1,14 +1,16 @@
 ---
 title: "fda-4-your-data-your-storage-fr"
+doc-id: "mb-1b75be4c"
+updated: "2026-12-04"
 ---
 # Script — FDA-4 Your Data, Your Storage (French)
 
 **Task:** 114 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
-**Video:** FDA-4, long-form marketing, landscape, French language track
+**Video:** FDA-4, long-form marketing, landscape, French language film
 **Source:** `fda-4-your-data-your-storage.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)
 **Form of address:** *vous*; brand terms as written in `brand-assets/profile-texts.md` ("votre accueil IA")
-**Pictures:** the English film's pictures; the "On screen" notes stay in English because every language track shares them
+**Pictures:** the English film's pictures, re-rendered with the on-screen text translated into this language (process 6.1 in `film-production-reference.md`)
 
 ---
 
@@ -129,4 +131,4 @@ SC-1 in French, the standard marketing outro (`shared-clip-scripts.md`).
 ## Facts to check before the final render
 
 - The facts are those of the English script, and its facts-to-check list applies unchanged.
-- Each scene's French narration should run close to the English scene's length, because the language track plays over the English film's pictures.
+- Each scene's French narration is checked against the natural limit for this language in syllables per second (`film-production-reference.md`, process 6.2); a scene above the limit is shortened.

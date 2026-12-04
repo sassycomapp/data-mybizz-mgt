@@ -1,14 +1,16 @@
 ---
 title: "cs-4-what-separate-tools-really-cost-es"
+doc-id: "mb-8abe02a0"
+updated: "2026-12-04"
 ---
 # Script — CS-4 What Separate Tools Really Cost (Spanish)
 
 **Task:** 191 in `marketing-plan.xlsx` (Video Plan sheet): Translated script ES
-**Video:** CS-4, long-form marketing, landscape, Spanish language track
+**Video:** CS-4, long-form marketing, landscape, Spanish language film
 **Source:** `cs-4-what-separate-tools-really-cost.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Spanish narration voice, ef_dora)
 **Form of address:** *tú*; brand terms as written in `brand-assets/profile-texts.md` (the SC-1 brand statement)
-**Pictures:** the English film's pictures; the "On screen" notes stay in English because every language track shares them
+**Pictures:** the English film's pictures, re-rendered with the on-screen text translated into this language (process 6.1 in `film-production-reference.md`)
 
 ---
 
@@ -128,4 +130,4 @@ SC-1 in Spanish, the standard marketing outro (`shared-clip-scripts.md`).
 
 - The facts are those of the English script, and its facts-to-check list applies unchanged.
 - Prices are spoken in pounds, written out in words so the narration voice reads them correctly, because the shared pictures show pound figures.
-- Each scene's Spanish narration should run close to the English scene's length, because the language track plays over the English film's pictures.
+- Each scene's Spanish narration is checked against the natural limit for this language in syllables per second (`film-production-reference.md`, process 6.2); a scene above the limit is shortened.

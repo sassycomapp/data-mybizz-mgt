@@ -1,14 +1,16 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk-fr"
+doc-id: "mb-ce381c25"
+updated: "2026-12-04"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (French)
 
 **Task:** 95 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
-**Video:** FDA-3, long-form marketing, landscape, French language track
+**Video:** FDA-3, long-form marketing, landscape, French language film
 **Source:** `fda-3-separate-tools-against-one-front-desk.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)
 **Form of address:** *vous*; brand terms as written in `brand-assets/profile-texts.md` ("votre accueil IA")
-**Pictures:** the English film's pictures; the "On screen" notes stay in English because every language track shares them
+**Pictures:** the English film's pictures, re-rendered with the on-screen text translated into this language (process 6.1 in `film-production-reference.md`)
 
 ---
 
@@ -121,4 +123,4 @@ SC-1 in French, the standard marketing outro (`shared-clip-scripts.md`).
 
 - The facts are those of the English script, and its facts-to-check list applies unchanged.
 - Prices are spoken in pounds, written out in words so the narration voice reads them correctly, because the shared pictures show pound figures.
-- Each scene's French narration should run close to the English scene's length, because the language track plays over the English film's pictures.
+- Each scene's French narration is checked against the natural limit for this language in syllables per second (`film-production-reference.md`, process 6.2); a scene above the limit is shortened.
