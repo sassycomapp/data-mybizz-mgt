@@ -1,11 +1,11 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk-fr"
 doc-id: "mb-ce381c25"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (French)
 
-**Task:** 95 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
+**Task:** Translated script FR in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-3, long-form marketing, landscape, French language film
 **Source:** `fda-3-separate-tools-against-one-front-desk.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)

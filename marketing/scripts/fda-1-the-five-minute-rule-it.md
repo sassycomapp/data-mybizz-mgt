@@ -1,11 +1,11 @@
 ---
 title: "fda-1-the-five-minute-rule-it"
 doc-id: "mb-6096ae43"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-1 The Five-Minute Rule (Italian)
 
-**Task:** 57 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
+**Task:** Translated script IT in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-1, long-form marketing, landscape, Italian language film
 **Source:** `fda-1-the-five-minute-rule.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)

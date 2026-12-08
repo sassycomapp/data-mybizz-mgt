@@ -1,4 +1,4 @@
-"""Join a film's intro clip, rendered scenes and outro clip into the finished film, in one language.
+"""Join a film's intro clip, rendered scenes and outro clip into the film without subtitles, in one language.
 
 Run from WSL:
     cd /mnt/c/data-mybizz-mgt/marketing/tools && python3 assemble_film.py fda-1
@@ -10,7 +10,8 @@ Inputs (all in marketing/brand-assets):
     done-audios/<video>-<lang>-sNN.wav     scene narration in French, German, Spanish or Italian
     done-videos/<outro>-<lang>.mp4         shared outro clip (sc-1 marketing, sc-2 explainer), used as made
 Output:
-    done-videos/<video>-<lang>.mp4
+    wip-videos/<video>-<lang>-unsubtitled.mp4   the film without subtitles; the Shorts are made from it,
+                                                 and subtitles.py burn then writes done-videos/<video>-<lang>.mp4
 
 English: the rendered scenes keep their own narration.
 Other languages: if wip-videos/<video>-pictures-<lang>.mp4 exists (the film's scenes rendered with that
@@ -155,10 +156,10 @@ def main():
     ap.add_argument("video", help="video ID, e.g. fda-1")
     ap.add_argument("--lang", default="en", choices=["en", "fr", "de", "es", "it"])
     ap.add_argument("--outro", default="sc-1", help="sc-1 for marketing films, sc-2 for explainers")
-    ap.add_argument("--force", action="store_true", help="replace a finished film that already exists")
+    ap.add_argument("--force", action="store_true", help="replace a film without subtitles that already exists")
     a = ap.parse_args()
 
-    out = os.path.join(DONE, f"{a.video}-{a.lang}.mp4")
+    out = os.path.join(WIP, f"{a.video}-{a.lang}-unsubtitled.mp4")
     if os.path.exists(out) and not a.force:
         sys.exit(f"{out} already exists; add --force to replace it")
     intro = os.path.join(DONE, f"{a.video}-intro-{a.lang}.mp4")

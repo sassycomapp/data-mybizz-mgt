@@ -1,11 +1,11 @@
 ---
 title: "fda-1-the-five-minute-rule-de"
 doc-id: "mb-5ec1ca9e"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-1 The Five-Minute Rule (German)
 
-**Task:** 55 in `marketing-plan.xlsx` (Video Plan sheet): Translated script DE
+**Task:** Translated script DE in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-1, long-form marketing, landscape, German language film
 **Source:** `fda-1-the-five-minute-rule.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her German narration voice, de_DE-kerstin-low)

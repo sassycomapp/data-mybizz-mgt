@@ -1,7 +1,7 @@
 ---
 title: "system-adjustments-task-list"
 doc-id: "mb-4c7e19a2"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # System Adjustments — Task List
 
@@ -26,7 +26,7 @@ The checklist of the system adjustments David approved on 2026-11-25: currency, 
 - Mybizz CS and Mybizz Shop are platforms. Mybizz FDA is a tool, a subset of either platform; Mybizz CS has FDA built in and Mybizz Shop will likely have it too.
 - Architecture, design principles, marketing plans and materials and business plans are kept as common as possible across all apps.
 - A project library holds only what is canonical to building that application. Marketing lives in `C:\data-mybizz-mgt\marketing`; business planning and documentation in `C:\data-mybizz-mgt\business`; both cover every app and may hold a subfolder per app. Documents still in a project library that belong to marketing or business are moved to their homes as the work proceeds.
-- `marketing/mybizz-live-marketing-plan.md` is the one marketing plan for every product. Product material is kept per product in `marketing-plan.xlsx` (Video Plan sheet) and `marketing/scripts/`.
+- `marketing/mybizz-live-marketing-plan.md` is the one marketing plan for every product. Product material is kept per product in `marketing-plan.xlsx` (Roll sheet) and `marketing/scripts/`.
 - Division of work: Claude is lead engineer, designer and architect and does every document and schema change, including `anvil.yaml` through the `anvil-yaml` skill (OpenCode build mode or WSL). David does only the Resolve step in anvil.works and decides intent.
 - Security: minimum permissions. A connector is added only when a need is agreed with David.
 

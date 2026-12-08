@@ -1,11 +1,11 @@
 ---
 title: "cs-3-a-business-not-a-listing-fr"
 doc-id: "mb-f0adcefd"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-3 A Business, Not a Listing (French)
 
-**Task:** 171 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
+**Task:** Translated script FR in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-3, long-form marketing, landscape, French language film
 **Source:** `cs-3-a-business-not-a-listing.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)

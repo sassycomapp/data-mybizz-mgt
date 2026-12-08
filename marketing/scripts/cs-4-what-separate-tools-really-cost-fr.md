@@ -1,11 +1,11 @@
 ---
 title: "cs-4-what-separate-tools-really-cost-fr"
 doc-id: "mb-260d1e16"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-4 What Separate Tools Really Cost (French)
 
-**Task:** 189 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
+**Task:** Translated script FR in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-4, long-form marketing, landscape, French language film
 **Source:** `cs-4-what-separate-tools-really-cost.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)

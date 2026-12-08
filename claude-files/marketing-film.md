@@ -3,7 +3,7 @@ title: "marketing-film"
 description: Give the narration-to-finished-film step list for one video
 argument-hint: <video code, e.g. fda-2>
 doc-id: "mb-430259fb"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Marketing film
 
@@ -13,7 +13,7 @@ Video: $ARGUMENTS
 1. `/mnt/c/data-mybizz-mgt/marketing/film-production/film-production-explainer.md` (the process map P1 to P10) and `film-production-reference.md` (the procedures, by process number).
 2. `/mnt/c/data-mybizz-mgt/marketing/film-production/film-production-config.md` (tools, paths, voices, patches) and `film-production-learnings.md`.
 3. The video's English script in `marketing/scripts/`.
-4. `marketing-plan.xlsx` Video Plan: this video's task rows and status.
+4. `marketing-plan.xlsx` Roll sheet: this video's column and its task status.
 5. Check what already exists (read-only): `brand-assets/done-audios`, `wip-videos`, `done-videos`, `~/video_explainer/projects/$ARGUMENTS`.
 
 ## Rules
@@ -27,4 +27,4 @@ Video: $ARGUMENTS
 ## Output
 - **State:** what exists, what is missing (max 5 bullets).
 - **Steps:** complete numbered list, each step naming its process number (for example P5.7), each labelled WSL terminal / OpenShot / back to Claude, full commands starting with `cd`, one command per step, with what counts as success.
-- **Plan update:** the Video Plan rows to set to Done or WIP.
+- **Plan update:** the Roll sheet cells to set to Done or WIP.

@@ -1,11 +1,11 @@
 ---
 title: "cs-1-six-tools-one-platform-it"
 doc-id: "mb-d10149ba"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-1 Six Tools, One Platform (Italian)
 
-**Task:** 136 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
+**Task:** Translated script IT in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-1, long-form marketing, landscape, Italian language film
 **Source:** `cs-1-six-tools-one-platform.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)

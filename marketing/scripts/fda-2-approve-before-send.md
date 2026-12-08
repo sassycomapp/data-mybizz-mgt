@@ -1,9 +1,11 @@
 ---
 title: "fda-2-approve-before-send"
+doc-id: "mb-36138d9b"
+updated: "2026-12-08"
 ---
 # Script — FDA-2 Approve Before Send
 
-**Task:** 11 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-2, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners wary of AI speaking for them

@@ -1,11 +1,11 @@
 ---
 title: "cs-3-a-business-not-a-listing-it"
 doc-id: "mb-7219a9be"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-3 A Business, Not a Listing (Italian)
 
-**Task:** 174 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
+**Task:** Translated script IT in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-3, long-form marketing, landscape, Italian language film
 **Source:** `cs-3-a-business-not-a-listing.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)

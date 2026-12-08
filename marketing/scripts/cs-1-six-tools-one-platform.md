@@ -1,9 +1,11 @@
 ---
 title: "cs-1-six-tools-one-platform"
+doc-id: "mb-ab5d4c03"
+updated: "2026-12-08"
 ---
 # Script — CS-1 Six Tools, One Platform
 
-**Task:** 41 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-1, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners running their business across separate tools

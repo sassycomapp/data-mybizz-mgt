@@ -1,9 +1,11 @@
 ---
 title: "shared-clip-scripts"
+doc-id: "mb-86e1cdc8"
+updated: "2026-12-08"
 ---
 # Scripts — Shared Clips
 
-**Tasks:** 3, 7, 8, 9 and 10 in `marketing-plan.xlsx` (Video Plan sheet): scripts of SC-1 to SC-4 in English, French, German, Spanish and Italian
+**Tasks:** scripts of SC-1 to SC-4 in English, French, German, Spanish and Italian in `marketing-plan.xlsx` (Roll sheet)
 **Used by:** the outro clips (SC-1, SC-2) and the teardown voice clips (SC-3, SC-4)
 **Source:** marketing plan sections 6.4 and 8.2
 

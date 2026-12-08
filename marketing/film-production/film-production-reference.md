@@ -1,7 +1,7 @@
 ---
 title: "film-production-reference"
 doc-id: "mb-3224c307"
-updated: "2026-12-03"
+updated: "2026-12-08"
 ---
 # Film Production — Reference
 
@@ -13,7 +13,7 @@ Every procedure for making a Mybizz film, by process number. The process map is 
 - Every video_explainer command starts with `env -u ANTHROPIC_API_KEY`.
 - `fda-1` stands for the film's video code in every example. `de` stands for the language code.
 - A step that already has its result is skipped by the tools, so a stopped run starts again with the same command.
-- Status of each task is recorded only on the Video Plan sheet.
+- Status of each task is recorded only on the Roll sheet.
 
 ---
 
@@ -106,7 +106,7 @@ Sarah smiles at the camera and takes a short breath, then speaks warmly, in <lan
 
 5. Watch the clip. The lips match the words, the voice speaks the whole line, no text appears on screen, and the face and hands show no faults.
 6. Save the clip as `done-videos/<video>-intro-<lang>.mp4`, or `done-videos/sc-N-<lang>.mp4` for a shared clip.
-7. Mark the task Done on the Video Plan sheet, and add the clip to the table of finished clips in the presenter's file in `marketing/media-descriptions/`.
+7. Mark the task Done on the Roll sheet, and add the clip to the table of finished clips in the presenter's file in `marketing/brand-assets/static-assets/`.
 
 **Length.** An 8-second clip carries at most about 18 words (about 2.5 words a second). A 6-second clip carries about 13. A line over the limit is checked for a clean ending, or shortened. Words shown on screen, such as `mybizz.live`, are added in assembly, not by Google Flow.
 
@@ -215,7 +215,7 @@ Save `projects/fda-1/output/final.mp4` as `brand-assets/wip-videos/<video>-scene
 
 ### 5.10 Assemble the English film
 
-`assemble_film.py` joins the intro clip `done-videos/<video>-intro-en.mp4`, the rendered scenes `wip-videos/<video>-scenes-en.mp4` and the outro clip `done-videos/sc-1-en.mp4`. Explainers add `--outro sc-2`. Every part is brought to 1920 × 1080 at 30 frames a second with 48 kHz stereo sound, so clips of different sizes and sound formats join cleanly. The film is saved as `done-videos/<video>-en.mp4`. An existing film is replaced only with `--force`; an approved film is renamed first, never overwritten.
+`assemble_film.py` joins the intro clip `done-videos/<video>-intro-en.mp4`, the rendered scenes `wip-videos/<video>-scenes-en.mp4` and the outro clip `done-videos/sc-1-en.mp4`. Explainers add `--outro sc-2`. Every part is brought to 1920 × 1080 at 30 frames a second with 48 kHz stereo sound, so clips of different sizes and sound formats join cleanly. The film is saved without subtitles as `wip-videos/<video>-en-unsubtitled.mp4`. The Shorts (P7) are made from this file before any subtitles exist, and process P11 then makes the subtitled film. An existing file is replaced only with `--force`; an approved file is renamed first, never overwritten.
 
 ```
 cd /mnt/c/data-mybizz-mgt/marketing/tools && python3 assemble_film.py fda-1
@@ -320,7 +320,7 @@ The limits are held in `assemble_film.py` (the `NATURAL` table), and this sectio
 
 ### 6.3 Assemble the language film
 
-`assemble_film.py <video> --lang <lang>` joins that language's intro clip `done-videos/<video>-intro-<lang>.mp4`, the language's scenes and that language's outro clip `done-videos/sc-1-<lang>.mp4` (explainers add `--outro sc-2`). The tool first makes `wip-videos/<video>-scenes-<lang>.mp4`: the pictures with the language's fitted narration. The pictures are `wip-videos/<video>-pictures-<lang>.mp4` when that file exists; otherwise the English scene pictures. Every part is brought to 1920 × 1080 at 30 frames a second with 48 kHz stereo sound. The film is saved as `done-videos/<video>-<lang>.mp4`. An existing film is replaced only with `--force`; an approved film is renamed first (for example `fda-1-de-english-pictures.mp4`).
+`assemble_film.py <video> --lang <lang>` joins that language's intro clip `done-videos/<video>-intro-<lang>.mp4`, the language's scenes and that language's outro clip `done-videos/sc-1-<lang>.mp4` (explainers add `--outro sc-2`). The tool first makes `wip-videos/<video>-scenes-<lang>.mp4`: the pictures with the language's fitted narration. The pictures are `wip-videos/<video>-pictures-<lang>.mp4` when that file exists; otherwise the English scene pictures. Every part is brought to 1920 × 1080 at 30 frames a second with 48 kHz stereo sound. The film is saved without subtitles as `wip-videos/<video>-<lang>-unsubtitled.mp4`. The Shorts (P7) are made from this file before any subtitles exist, and process P11 then makes the subtitled film. An existing file is replaced only with `--force`; an approved file is renamed first (for example `fda-1-de-english-pictures.mp4`).
 
 ```
 cd /mnt/c/data-mybizz-mgt/marketing/tools && python3 assemble_film.py fda-1 --lang de
@@ -332,7 +332,17 @@ cd /mnt/c/data-mybizz-mgt/marketing/tools && python3 assemble_film.py fda-1 --la
 
 ## P7. Shorts
 
-Rules and shapes are in [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md), sections 6.1, 6.5 and 6.6. David cuts three Shorts from each long-form film in OpenShot. Every Short is also rendered square (1080 × 1080). No procedure is recorded yet beyond the plan.
+Rules and shapes are in [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md), sections 6.1, 6.5 and 6.6.
+
+**Native portrait, never a crop.** Each Short is rendered in portrait by video_explainer's Shorts step, from the film's project. A Short is never a crop of the 16:9 film: a centre crop keeps only about a third of the width and cuts the scene graphics.
+
+**Order.** Shorts are made after the film is finished and before any subtitles exist, so the subtitles and the contact lockup are added last, to each Short, by process P11.
+
+**The engine.** The Shorts step of video_explainer has the commands `short script`, `short scenes`, `short voiceover`, `short storyboard` and `short timing`, and `render --short` renders the Short at 1080 × 1920 (the `1080p` Shorts preset) to `projects/<video>/short/<variant>/output/short-1080p.mp4`. Each film gives three Shorts, under 60 seconds each, and each Short is also made square (1080 × 1080) from the same project. A feature clip is a 15-second Remotion animation of one released feature.
+
+**Files.** Each Short is saved without subtitles in `wip-videos` as `<video>-short-N-<lang>-unsubtitled.mp4` (portrait) and `<video>-short-N-square-<lang>-unsubtitled.mp4` (square). The narration of the Short is saved as `wip-videos/<video>-short-N-<lang>.txt`, one paragraph a line, because the subtitles use that text (process 11.2).
+
+No procedure is recorded yet beyond the plan and the commands above.
 
 ## P8. Explainer, help and teardown videos
 
@@ -340,9 +350,117 @@ Rules and shapes are in [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]
 
 ## P9. Publishing
 
-Each language film is published as its own YouTube video, with title, description, tags and language in that language. The procedure is in [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-reference]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-reference.md) and the channel settings are in [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-config]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-config.md).
+Each language film is published as its own YouTube video, with title, description, tags and language in that language. The procedure is in [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-reference]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-reference.md) and the channel settings are in [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-config]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-config.md). Only the subtitled film from `done-videos` is published.
 
 ## P10. Records
 
-- The Video Plan sheet is the one record of task status, in the columns Status, Start and End.
+- The Roll sheet is the one record of task status, in each video's column.
 - Finished films are kept in `done-videos`, with master copies in `G:\My Drive\mybizz-videos\`, one folder per category.
+
+---
+
+## P11. Subtitles
+
+Every finished film and every Short carries burned-in subtitles in its own language and the Mybizz contact lockup (logo, wordmark, website and email). Subtitles and lockup are the last step of production: P11 runs after the film is finished (P5, P6) and after the Shorts are made (P7). A Short is never made from a film that already has subtitles, because the subtitles would be cropped at the sides, enlarged with the picture and re-encoded a second time. The film and each Short therefore have their own subtitle file, built for their own frame shape: `film` (1920 × 1080), `portrait` (1080 × 1920) or `square` (1080 × 1080).
+
+The subtitle text is the script word for word. No subtitle file is uploaded to any channel; each channel receives the MP4 only. The style and sizes are in [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md), section 7.
+
+**The tool.** `marketing/tools/subtitles.py` has two commands: `build` writes the subtitle file and `check` verifies it. It runs with video_explainer's Python, which holds Whisper. Whisper listens to the picture file that the subtitles are burned into and records when each word is spoken; the script words are matched to the spoken words and take their times. The method is the same for every language, format and presenter clip.
+
+**Inputs**, all in `wip-videos`:
+
+| Item | File |
+|---|---|
+| Film | `<video>-<lang>-unsubtitled.mp4` |
+| Short, portrait | `<video>-short-N-<lang>-unsubtitled.mp4` |
+| Short, square | `<video>-short-N-square-<lang>-unsubtitled.mp4` |
+
+### 11.1 Check the inputs
+
+Read-only. The file is listed with its size; a missing file stops the process.
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/brand-assets/wip-videos && ls -lh fda-1-de-unsubtitled.mp4
+```
+
+### 11.2 Build the subtitle file
+
+**Film.** Whisper listens once and saves the heard words next to the film (`<film>.words.json`), so a second build reads them without listening again. Listening takes about half the length of the film.
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py build fda-1 --lang de
+```
+
+The tool writes `wip-videos/fda-1-de.ass` and prints how many script words matched spoken words. A film with fewer than 90% matched prints a warning, and the narration is compared with the script before the subtitles are used.
+
+**Short, portrait.** The Short has its own narration, which is not word for word the film's script. Its text is the file `wip-videos/<video>-short-N-<lang>.txt`, given with `--text-file`, and `--name` names the subtitle file:
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py build fda-1 --lang de --format portrait --name fda-1-short-1 --text-file /mnt/c/data-mybizz-mgt/marketing/brand-assets/wip-videos/fda-1-short-1-de.txt
+```
+
+**Short, square.** The same text file, and the square picture:
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py build fda-1 --lang de --format square --name fda-1-short-1 --text-file /mnt/c/data-mybizz-mgt/marketing/brand-assets/wip-videos/fda-1-short-1-de.txt
+```
+
+The square file is written as `wip-videos/fda-1-short-1-square-de.ass`. `--partial` is for a Short whose spoken words are an unbroken part of the film's own script: no text file is needed, and only the script words that Whisper finds in the Short's sound are kept. An existing subtitle file is replaced only with `--force`.
+
+**What the tool does with the text:**
+
+- **One subtitle per sentence** of the script, in script order, with the text exactly as written. A sentence too long for the frame is split at a comma or at the middle, and each subtitle is broken into balanced lines. The line length for each frame shape is in section 7 of the config.
+- **Start and end times** come from the spoken words: the start is the first word of the subtitle, and the end is its last word plus 0.15 seconds, never later than the start of the next subtitle.
+- **Intro and outro clips** are part of the film's text. The outro text is the shared clip named in the script's Outro section (`shared-clip-scripts.md`), in the film's language.
+
+### 11.3 Check the subtitle file
+
+Read-only. The check passes when the picture size is the format's size, the subtitles are in order without overlap, and the text equals the script (for a Short, its text file; with `--partial`, one unbroken stretch of the script).
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py check fda-1 --lang de
+```
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py check fda-1 --lang de --format portrait --name fda-1-short-1 --text-file /mnt/c/data-mybizz-mgt/marketing/brand-assets/wip-videos/fda-1-short-1-de.txt
+```
+
+A failure is fixed by building the file again (with `--force`); a subtitle file is never edited by hand.
+
+### 11.4 Burn in the subtitles and the contact lockup
+
+`subtitles.py burn` runs one FFmpeg pass that overlays the contact lockup (config, section 8) and burns in the subtitles, so the picture is re-encoded once, at the quality in section 7 of the config. The audio is copied without change, so the narration keeps its recorded level. A picture in full colour range (as video_explainer renders) is converted to the normal video range first, so the lockup colours stay exact. The tool prints the FFmpeg command it runs. An existing finished file is replaced only with `--force`. `--no-lockup` burns in the subtitles only, for a video that must not carry the lockup.
+
+**Film.** The tool reads `wip-videos/fda-1-de-unsubtitled.mp4` and `wip-videos/fda-1-de.ass` and writes `done-videos/fda-1-de.mp4`:
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py burn fda-1 --lang de
+```
+
+**Short, portrait.** The tool reads `wip-videos/fda-1-short-1-de-unsubtitled.mp4` and `wip-videos/fda-1-short-1-de.ass` and writes `done-videos/fda-1-short-1-de.mp4`:
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py burn fda-1 --lang de --format portrait --name fda-1-short-1
+```
+
+**Short, square.** The tool reads and writes the `-square` file names:
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/tools && ~/video_explainer/.venv/bin/python subtitles.py burn fda-1 --lang de --format square --name fda-1-short-1
+```
+
+### 11.5 Check the output
+
+1. **Format.** Read-only:
+
+```
+cd /mnt/c/data-mybizz-mgt/marketing/brand-assets/done-videos && ffprobe -v error -show_entries stream=codec_name,width,height,sample_rate,channels -of compact fda-1-de.mp4
+```
+
+   The video is `h264`: 1920 × 1080 for a film, 1080 × 1920 for a portrait Short, 1080 × 1080 for a square Short. The audio is `aac`, 48000 Hz, 2 channels. These match the channel specifications in `marketing/distribution/standards/`.
+
+2. **Visual check.** The film or Short is played once. Each subtitle matches the words spoken, no subtitle covers on-screen text in the picture, and no subtitle is cut off at an edge. The contact lockup shows at the times in config section 8, covers no face and no on-screen text, and does not touch a subtitle. The square and portrait Shorts are each checked.
+
+3. **File size.** The file size is compared with the channel specification (about 45 MB for a film). A file far above that size is recorded in the learnings file, and the quality setting is reviewed.
+
+**Success:** the subtitled film or Short is in `done-videos`, the format check matches the channel specification, and the visual check passes.

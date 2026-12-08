@@ -1,9 +1,11 @@
 ---
 title: "cs-3-a-business-not-a-listing"
+doc-id: "mb-c3a6240c"
+updated: "2026-12-08"
 ---
 # Script — CS-3 A Business, Not a Listing
 
-**Task:** 48 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-3, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners listed on marketplaces among hundreds of others

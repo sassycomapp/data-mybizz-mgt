@@ -1,13 +1,12 @@
 ---
 title: "presenter-sarah"
 doc-id: "mb-68cbcf7b"
-updated: "2026-12-03"
+updated: "2026-12-08"
 ---
 # Media Description — Sarah, Presenter
 
-**Task:** 1 in `marketing-plan.xlsx` (Video Plan sheet)
 **Used by:** task 5 (Sarah base image), task 12 (Sarah's Google Flow voice) and every Google Flow clip of Sarah
-**Base image:** `marketing/brand-assets/presenters/sarah-base-image.jpg`
+**Base image:** `marketing/brand-assets/static-assets/sarah-base-image.jpg`
 **Source:** marketing plan section 6.3
 
 ---
@@ -57,7 +56,7 @@ The words "in <language> with natural <language> pronunciation" are left out of 
 
 ## 5. The base image
 
-`marketing/brand-assets/presenters/sarah-base-image.jpg` (2576 × 1438 pixels) is Sarah's base image. It passes every check:
+`marketing/brand-assets/static-assets/sarah-base-image.jpg` (2576 × 1438 pixels) is Sarah's base image. It passes every check:
 
 1. She looks about 40, warm and credible as a business owner's peer.
 2. Face, eyes and smile show no AI faults, and no hands are in frame.
@@ -117,6 +116,16 @@ Every finished clip is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-v
 | 147 | CS-1 | Intro clip, Italian | `cs-1-intro-it.mp4` |
 | 163 | CS-2 | Intro clip, French | `cs-2-intro-fr.mp4` |
 | 164 | CS-2 | Intro clip, German | `cs-2-intro-de.mp4` |
+| 165 | CS-2 | Intro clip, Spanish | `cs-2-intro-es.mp4` |
+| 166 | CS-2 | Intro clip, Italian | `cs-2-intro-it.mp4` |
+| 182 | CS-3 | Intro clip, French | `cs-3-intro-fr.mp4` |
+| 183 | CS-3 | Intro clip, German | `cs-3-intro-de.mp4` |
+| 184 | CS-3 | Intro clip, Spanish | `cs-3-intro-es.mp4` |
+| 185 | CS-3 | Intro clip, Italian | `cs-3-intro-it.mp4` |
+| 200 | CS-4 | Intro clip, French | `cs-4-intro-fr.mp4` |
+| 201 | CS-4 | Intro clip, German | `cs-4-intro-de.mp4` |
+| 202 | CS-4 | Intro clip, Spanish | `cs-4-intro-es.mp4` |
+| 203 | CS-4 | Intro clip, Italian | `cs-4-intro-it.mp4` |
 
 Every finished voice file is kept in `C:\data-mybizz-mgt\marketing\brand-assets\done-audios\` on the PC only, made as set out in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md), process P3.
 

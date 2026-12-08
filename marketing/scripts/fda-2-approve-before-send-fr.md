@@ -1,11 +1,11 @@
 ---
 title: "fda-2-approve-before-send-fr"
 doc-id: "mb-ea1bfdcb"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-2 Approve Before Send (French)
 
-**Task:** 73 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
+**Task:** Translated script FR in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-2, long-form marketing, landscape, French language film
 **Source:** `fda-2-approve-before-send.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)

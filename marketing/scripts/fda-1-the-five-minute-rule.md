@@ -1,9 +1,11 @@
 ---
 title: "fda-1-the-five-minute-rule"
+doc-id: "mb-826ba7a1"
+updated: "2026-12-08"
 ---
 # Script — FDA-1 The Five-Minute Rule
 
-**Task:** 4 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-1, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners of consulting and service businesses who answer enquiries late

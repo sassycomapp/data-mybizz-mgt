@@ -1,11 +1,11 @@
 ---
 title: "cs-2-your-customers-your-data-es"
 doc-id: "mb-b9655280"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-2 Your Customers, Your Data (Spanish)
 
-**Task:** 154 in `marketing-plan.xlsx` (Video Plan sheet): Translated script ES
+**Task:** Translated script ES in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-2, long-form marketing, landscape, Spanish language film
 **Source:** `cs-2-your-customers-your-data.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Spanish narration voice, ef_dora)

@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-explainer"
 doc-id: "mb-83e32e8f"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Web and Email — Explainer
 
@@ -9,13 +9,15 @@ How the Mybizz website address, the Mybizz email addresses and the Mybizz newsle
 
 ## What Mybizz has
 
-Mybizz has three working mybizz.live email addresses at no cost. Each address has its own folder in Thunderbird, holding the mail it receives and the mail sent from it.
+Mybizz has five working mybizz.live email addresses at no cost. Each address has its own folder in Thunderbird, holding the mail it receives and the mail sent from it.
 
 | Address | Use | Sends mail |
 |---|---|---|
 | `hello@mybizz.live` | The main business address: every Mybizz account, marketing, teardowns and general enquiries | Yes; the default sender |
 | `support@mybizz.live` | Client support, as named in the Mybizz FDA legal policies | Yes |
 | `abuse@mybizz.live` | Abuse reports, as named in the Mybizz FDA operations plan | No; receives only |
+| `david@mybizz.live` | David's named work address: the primary email of David's LinkedIn account | No; receives only |
+| `admin@mybizz.live` | Sign-ins for the administration of Mybizz services | No; receives only |
 
 Mail sent to any other mybizz.live address is refused.
 
@@ -23,8 +25,8 @@ Mail sent to any other mybizz.live address is refused.
 
 | Part | Service | What it does | Cost |
 |---|---|---|---|
-| Receiving | Cloudflare Email Routing | Takes mail sent to the three addresses and passes it to the Mybizz mailbox, `mybizzlive@gmail.com` | Free |
-| Mailbox | Gmail, `mybizzlive@gmail.com` | Stores the mail and sorts each address's mail into its own label: `hello`, `support`, `abuse` | Free |
+| Receiving | Cloudflare Email Routing | Takes mail sent to the five addresses and passes it to the Mybizz mailbox, `mybizzlive@gmail.com` | Free |
+| Mailbox | Gmail, `mybizzlive@gmail.com` | Stores the mail and sorts each address's mail into its own label: `hello`, `support`, `abuse`, `David`, `admin` | Free |
 | Sending | Brevo, free plan | Sends the outgoing mail of `hello@` and `support@`, signed for mybizz.live so it passes SPF, DKIM and DMARC (the three tests that prove a message really comes from mybizz.live) | Free up to 300 emails a day |
 | Reading and writing | Thunderbird | Shows each label as a folder, sends through Brevo, and files each sent message in the folder of the address it was sent from | Free |
 

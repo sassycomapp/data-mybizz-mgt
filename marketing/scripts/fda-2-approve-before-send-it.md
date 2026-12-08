@@ -1,11 +1,11 @@
 ---
 title: "fda-2-approve-before-send-it"
 doc-id: "mb-6b586480"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-2 Approve Before Send (Italian)
 
-**Task:** 76 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
+**Task:** Translated script IT in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-2, long-form marketing, landscape, Italian language film
 **Source:** `fda-2-approve-before-send.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)

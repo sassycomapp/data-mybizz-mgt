@@ -1,11 +1,11 @@
 ---
 title: "cs-2-your-customers-your-data-de"
 doc-id: "mb-690e0474"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-2 Your Customers, Your Data (German)
 
-**Task:** 153 in `marketing-plan.xlsx` (Video Plan sheet): Translated script DE
+**Task:** Translated script DE in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-2, long-form marketing, landscape, German language film
 **Source:** `cs-2-your-customers-your-data.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her German narration voice, de_DE-kerstin-low)

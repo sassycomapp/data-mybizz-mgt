@@ -1,9 +1,11 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk"
+doc-id: "mb-8d89e189"
+updated: "2026-12-08"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk
 
-**Task:** 14 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-3, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners paying for several tools

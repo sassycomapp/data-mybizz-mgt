@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-reference"
 doc-id: "mb-b08c360b"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Web and Email — Reference
 
@@ -60,7 +60,7 @@ When the Mybizz website is live on Anvil, `mybizz.live` and `www.mybizz.live` mo
 
 | # | Check | Success |
 |---|---|---|
-| E1 | From another email account, send a message to each of `hello@`, `support@` and `abuse@mybizz.live` | Each message arrives in its own folder in Thunderbird |
+| E1 | From another email account, send a message to each of `hello@`, `support@`, `abuse@`, `david@` and `admin@mybizz.live` | Each message arrives in its own folder in Thunderbird |
 | E2 | Send a message from `hello@mybizz.live` and from `support@mybizz.live` to another account, and reply to each from that account | Each message arrives from the right mybizz.live address, in the inbox, not in spam; each sent message and its reply sit in the matching folder |
 | E3 | In the other account (Gmail), open each message received from mybizz.live and choose **⋮ → Show original** | SPF, DKIM and DMARC each show **PASS** |
 | E4 | Send a message to `nobody@mybizz.live` | The message is refused and bounces back |

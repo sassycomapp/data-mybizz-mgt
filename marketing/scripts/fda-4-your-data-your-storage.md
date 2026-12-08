@@ -1,9 +1,11 @@
 ---
 title: "fda-4-your-data-your-storage"
+doc-id: "mb-4119c207"
+updated: "2026-12-08"
 ---
 # Script — FDA-4 Your Data, Your Storage
 
-**Task:** 20 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-4, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners worried about being locked in

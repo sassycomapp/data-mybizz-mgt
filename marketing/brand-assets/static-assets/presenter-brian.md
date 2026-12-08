@@ -1,13 +1,12 @@
 ---
 title: "presenter-brian"
 doc-id: "mb-24ec898c"
-updated: "2026-12-03"
+updated: "2026-12-08"
 ---
 # Media Description — Brian, Presenter
 
-**Task:** 2 in `marketing-plan.xlsx` (Video Plan sheet)
 **Used by:** task 6 (Brian base image), task 13 (Brian's Google Flow voice) and every Google Flow clip of Brian
-**Base image:** `marketing/brand-assets/presenters/brian-base-image.jpg`
+**Base image:** `marketing/brand-assets/static-assets/brian-base-image.jpg`
 **Source:** marketing plan section 6.3
 
 ---
@@ -58,7 +57,7 @@ The words "in <language> with natural <language> pronunciation" are left out of 
 
 ## 5. The base image
 
-`marketing/brand-assets/presenters/brian-base-image.jpg` (2752 × 1536 pixels) is Brian's base image. It passes every check:
+`marketing/brand-assets/static-assets/brian-base-image.jpg` (2752 × 1536 pixels) is Brian's base image. It passes every check:
 
 1. He looks about 45, calm and credible as a patient expert.
 2. Face, eyes, collar and smile show no AI faults, and no hands are in frame.

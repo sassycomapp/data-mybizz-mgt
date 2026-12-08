@@ -3,7 +3,7 @@ title: "task-spec-sheet"
 description: Create or update a documentation suite (explainer, config, reference, learnings) for a marketing or business subject
 argument-hint: <subject>
 doc-id: "mb-6ead75e7"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Documentation suite
 
@@ -21,7 +21,7 @@ Subject: $ARGUMENTS
 - A small subject needs only the kinds it has facts for. A large subject gets a folder in `marketing/` with documents named `<subject>-explainer.md`, `-config.md`, `-reference.md`, `-learnings.md`.
 
 ## Never in these documents
-- Task status or progress: that is recorded only on the Video Plan sheet of `marketing-plan.xlsx`.
+- Task status or progress: that is recorded only on the Roll sheet of `marketing-plan.xlsx`.
 - Passwords, keys or recovery codes: those are kept only in David's password manager.
 - History, "changed from", open questions, or the words "we", "our", "you".
 

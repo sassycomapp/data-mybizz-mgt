@@ -1,11 +1,11 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk-it"
 doc-id: "mb-c02a3d6d"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (Italian)
 
-**Task:** 98 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
+**Task:** Translated script IT in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-3, long-form marketing, landscape, Italian language film
 **Source:** `fda-3-separate-tools-against-one-front-desk.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)

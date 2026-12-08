@@ -1,9 +1,11 @@
 ---
 title: "cs-4-what-separate-tools-really-cost"
+doc-id: "mb-6f400fc2"
+updated: "2026-12-08"
 ---
 # Script — CS-4 What Separate Tools Really Cost
 
-**Task:** 53 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-4, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners counting their monthly software bills

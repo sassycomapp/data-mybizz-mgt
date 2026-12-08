@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Web and Email — Configuration
 
@@ -9,17 +9,19 @@ The current state of the Mybizz addresses, DNS records, email sending, newslette
 
 ## 1. Email addresses
 
-Mybizz has three working mybizz.live email addresses at no cost. Each address has its own folder in Thunderbird, holding the mail it receives and the mail sent from it.
+Mybizz has five working mybizz.live email addresses at no cost. Each address has its own folder in Thunderbird, holding the mail it receives and the mail sent from it.
 
 | Address | Use | Sends mail |
 |---|---|---|
 | `hello@mybizz.live` | The main business address: every Mybizz account, marketing, teardowns and general enquiries | Yes; the default sender |
 | `support@mybizz.live` | Client support, as named in the Mybizz FDA legal policies | Yes |
 | `abuse@mybizz.live` | Abuse reports, as named in the Mybizz FDA operations plan | No; receives only |
+| `david@mybizz.live` | David's named work address: the primary email of David's LinkedIn account | No; receives only |
+| `admin@mybizz.live` | Sign-ins for the administration of Mybizz services | No; receives only |
 
 Mail sent to any other mybizz.live address is refused.
 
-Every address is received through Cloudflare Email Routing into the Mybizz mailbox, where Gmail filters file each address's mail under its own label (`hello`, `support`, `abuse`). Brevo sends the outgoing mail of `hello@` and `support@`.
+Every address is received through Cloudflare Email Routing into the Mybizz mailbox, where Gmail filters file each address's mail under its own label (`hello`, `support`, `abuse`, `David`, `admin`). Brevo sends the outgoing mail of `hello@` and `support@`.
 
 ## 2. DNS records of mybizz.live
 
@@ -65,6 +67,8 @@ A DNS record is one line of the domain's address book: it tells the internet whe
 | Routing rule | `hello@mybizz.live` → Send to an email → `mybizzlive@gmail.com` (Active) |
 | Routing rule | `support@mybizz.live` → Send to an email → `mybizzlive@gmail.com` (Active) |
 | Routing rule | `abuse@mybizz.live` → Send to an email → `mybizzlive@gmail.com` (Active) |
+| Routing rule | `david@mybizz.live` → Send to an email → `mybizzlive@gmail.com` (Active) |
+| Routing rule | `admin@mybizz.live` → Send to an email → `mybizzlive@gmail.com` (Active) |
 | Catch-all | Disabled: mail to any other address is refused |
 
 ### 3.2 Pages (the holding page)
@@ -86,85 +90,85 @@ Cloudflare hides email addresses on Mybizz web pages from robots that collect ad
 
 ### 3.4 Not in use
 
-| Service | Status |
-|---|---|
-| Email Sending | Not used. Mybizz sends its own mail through Brevo. Email Sending is a paid Cloudflare service and stays unpurchased. |
-| Workers | None created |
-| R2 storage | No bucket in the account. R2's role in the Mybizz products is set out in [[[default:specifications-global/spec-client-instance-hosting\|Client Instance Hosting]]](C:/dev/project-library-global/specifications-global/spec-client-instance-hosting.md). |
+| Service       | Status                                                                                                                                                                                                                                                   |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Email Sending | Not used. Mybizz sends its own mail through Brevo. Email Sending is a paid Cloudflare service and stays unpurchased.                                                                                                                                     |
+| Workers       | None created                                                                                                                                                                                                                                             |
+| R2 storage    | No bucket in the account. R2's role in the Mybizz products is set out in [[[default:specifications-global/spec-client-instance-hosting\|Client Instance Hosting]]](C:/dev/project-library-global/specifications-global/spec-client-instance-hosting.md). |
 
 ## 4. Brevo and Thunderbird
 
 Brevo, free plan, carries Mybizz's own business mail only. Brevo is not part of any Mybizz product. The domain `mybizz.live` is authenticated in Brevo with DNS records 12 to 15. Brevo's two senders:
 
-| Sender | From name | Address |
-|---|---|---|
-| Default | Mybizz | `hello@mybizz.live` |
+| Sender  | From name      | Address               |
+| ------- | -------------- | --------------------- |
+| Default | Mybizz         | `hello@mybizz.live`   |
 | Support | Mybizz Support | `support@mybizz.live` |
 
 Thunderbird sends through Brevo with the SMTP key named `thunderbird`, stored in the password manager.
 
 **Outgoing server:**
 
-| Setting | Value |
-|---|---|
-| Description | Brevo |
-| Server Name | `smtp-relay.brevo.com` |
-| Port | `587` |
-| Connection security | STARTTLS |
-| Authentication method | Normal password |
-| User Name | The Brevo SMTP login, stored in the password manager |
+| Setting               | Value                                                |
+| --------------------- | ---------------------------------------------------- |
+| Description           | Brevo                                                |
+| Server Name           | `smtp-relay.brevo.com`                               |
+| Port                  | `587`                                                |
+| Connection security   | STARTTLS                                             |
+| Authentication method | Normal password                                      |
+| User Name             | The Brevo SMTP login, stored in the password manager |
 
 **Identities:**
 
-| Your Name | Email Address | Outgoing Server | Copies & Folders: Place a copy in |
-|---|---|---|---|
-| `David from Mybizz` | `hello@mybizz.live` | Brevo - smtp-relay.brevo.com | Other: **hello** on mybizzlive@gmail.com |
-| `Mybizz Support` | `support@mybizz.live` | Brevo - smtp-relay.brevo.com | Other: **support** on mybizzlive@gmail.com |
+| Your Name           | Email Address         | Outgoing Server              | Copies & Folders: Place a copy in          |
+| ------------------- | --------------------- | ---------------------------- | ------------------------------------------ |
+| `David from Mybizz` | `hello@mybizz.live`   | Brevo - smtp-relay.brevo.com | Other: **hello** on mybizzlive@gmail.com   |
+| `Mybizz Support`    | `support@mybizz.live` | Brevo - smtp-relay.brevo.com | Other: **support** on mybizzlive@gmail.com |
 
 The default identity is **David from Mybizz <hello@mybizz.live>**.
 
 **Signatures:**
 
-| Identity | Signature file (in `C:\data-mybizz-mgt\marketing\brand-assets\`) | Signer |
-|---|---|---|
-| David from Mybizz <hello@mybizz.live> | `signature-hello.html` | David |
-| Mybizz Support <support@mybizz.live> | `signature-support.html` | Mybizz Support |
+| Identity                              | Signature file (in `C:\data-mybizz-mgt\marketing\brand-assets\`) | Signer         |
+| ------------------------------------- | ---------------------------------------------------------------- | -------------- |
+| David from Mybizz <hello@mybizz.live> | `signature-hello.html`                                           | David          |
+| Mybizz Support <support@mybizz.live>  | `signature-support.html`                                         | Mybizz Support |
 
 Each signature has four lines: the signer's name in bold, a link to mybizz.live, the brand statement in Professional Blue at 16 pixels (two pixels larger than the rest), and the smiling M tile at 48 pixels. The sender's address is left out, because every email already shows it. Thunderbird places its standard `-- ` separator line above every signature. The tile comes from `mybizz-smile-mark-96.png` in the same folder; Thunderbird embeds it in each email, so it shows in every mail program without the reader allowing images from the internet. The signature carries a first name only: no surname, phone number or postal address. Teardowns and EmailOctopus emails do not use these signatures; teardowns are signed "Mybizz", and EmailOctopus adds its own footer.
 
 ## 5. EmailOctopus
 
-| Item | Value |
-|---|---|
-| Service | EmailOctopus, free plan |
-| Address | `https://emailoctopus.com` |
-| Signs in with | `hello@mybizz.live` and its password (password manager) |
-| Card or billing | None |
-| List | Mybizz |
-| Sending domain | `mybizz.live`, verified (DNS records 16 to 19, section 2) |
-| Sender address | `hello@mybizz.live`, verified |
-| Postal address in emails | Kept out |
-| 2-step verification | On, by authentication app |
-| Google sign-in | Not linked: one sign-in method only |
+| Item                     | Value                                                     |
+| ------------------------ | --------------------------------------------------------- |
+| Service                  | EmailOctopus, free plan                                   |
+| Address                  | `https://emailoctopus.com`                                |
+| Signs in with            | `hello@mybizz.live` and its password (password manager)   |
+| Card or billing          | None                                                      |
+| List                     | Mybizz                                                    |
+| Sending domain           | `mybizz.live`, verified (DNS records 16 to 19, section 2) |
+| Sender address           | `hello@mybizz.live`, verified                             |
+| Postal address in emails | Kept out                                                  |
+| 2-step verification      | On, by authentication app                                 |
+| Google sign-in           | Not linked: one sign-in method only                       |
 
 ### 5.1 Brand kit
 
-| Item | Value |
-|---|---|
-| Logo | `mybizz-smile-mark-disc-800.png` |
-| Primary colour | Professional Blue `#0200BD` |
+| Item             | Value                                                                                 |
+| ---------------- | ------------------------------------------------------------------------------------- |
+| Logo             | `mybizz-smile-mark-disc-800.png`                                                      |
+| Primary colour   | Professional Blue `#0200BD`                                                           |
 | Secondary colour | `#004FDA`, the secondary colour of the Professional Blue palette in `m3-custom-theme` |
-| Heading | Roboto, 24 px, bold |
-| Body text | Roboto, 16 px, regular |
+| Heading          | Roboto, 24 px, bold                                                                   |
+| Body text        | Roboto, 16 px, regular                                                                |
 
 **Social links:**
 
-| Platform | Link |
-|---|---|
-| YouTube | `https://www.youtube.com/@mybizzlive` |
-| Facebook | `https://www.facebook.com/mybizzlive` |
+| Platform  | Link                                   |
+| --------- | -------------------------------------- |
+| YouTube   | `https://www.youtube.com/@mybizzlive`  |
+| Facebook  | `https://www.facebook.com/mybizzlive`  |
 | Instagram | `https://www.instagram.com/mybizzlive` |
-| TikTok | `https://www.tiktok.com/@mybizzlive` |
+| TikTok    | `https://www.tiktok.com/@mybizzlive`   |
 
 LinkedIn is added once the Mybizz-Live company page exists.
 
@@ -175,28 +179,27 @@ LinkedIn is added once the Mybizz-Live company page exists.
 
 The holding page at mybizz.live carries an EmailOctopus sign-up form that adds subscribers to the **Mybizz** list.
 
-| Item | Value |
-|---|---|
-| Form type | Inline, template **Marie** |
-| Form ID | `059a6656-e679-11f1-80ee-21200a5a1eff` |
-| Heading | Be the first to know when Mybizz launches |
-| Text | Get an email the day Mybizz opens, then occasional news. Unsubscribe any time. |
-| Button | Notify me, Professional Blue `#0200BD`; form padding 6 px top, left and right |
+| Item             | Value                                                                                                         |
+| ---------------- | ------------------------------------------------------------------------------------------------------------- |
+| Form type        | Inline, template **Marie**                                                                                    |
+| Form ID          | `059a6656-e679-11f1-80ee-21200a5a1eff`                                                                        |
+| Heading          | Be the first to know when Mybizz launches                                                                     |
+| Text             | Get an email the day Mybizz opens, then occasional news. Unsubscribe any time.                                |
+| Button           | Notify me, Professional Blue `#0200BD`; form padding 6 px top, left and right                                 |
 | Consent checkbox | On: "I agree to receive emails from Mybizz about its launch, news and offers. I can unsubscribe at any time." |
-| Bot protection | Google reCAPTCHA, on; the holding page carries Google's required notice |
-| Success message | Thanks. Please check your inbox to confirm. |
+| Bot protection   | Google reCAPTCHA, on; the holding page carries Google's required notice                                       |
+| Success message  | Thanks. Please check your inbox to confirm.                                                                   |
 
 **Double opt-in** (list settings → Consent & customisation → Double opt-in): on. Every sign-up gets a confirmation email and joins the list only after clicking its button.
 
-| Confirmation email | Value |
-|---|---|
-| Sending from (name) | Mybizz |
-| Sending from (address) | `hello@mybizz.live` |
-| Subject | Please confirm your email for Mybizz |
-| Title | Confirm your email |
-| Button | Yes, keep me updated |
-| Colours | Background `#F7F7F7`; title and button `#0200BD` |
-
+| Confirmation email     | Value                                            |
+| ---------------------- | ------------------------------------------------ |
+| Sending from (name)    | Mybizz                                           |
+| Sending from (address) | `hello@mybizz.live`                              |
+| Subject                | Please confirm your email for Mybizz             |
+| Title                  | Confirm your email                               |
+| Button                 | Yes, keep me updated                             |
+| Colours                | Background `#F7F7F7`; title and button `#0200BD` |
 
 ## 6. Holding page
 

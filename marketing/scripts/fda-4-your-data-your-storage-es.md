@@ -1,11 +1,11 @@
 ---
 title: "fda-4-your-data-your-storage-es"
 doc-id: "mb-a872011c"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-4 Your Data, Your Storage (Spanish)
 
-**Task:** 116 in `marketing-plan.xlsx` (Video Plan sheet): Translated script ES
+**Task:** Translated script ES in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-4, long-form marketing, landscape, Spanish language film
 **Source:** `fda-4-your-data-your-storage.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Spanish narration voice, ef_dora)

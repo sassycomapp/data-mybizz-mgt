@@ -1,7 +1,7 @@
 ---
 title: "film-production-learnings"
 doc-id: "mb-0540b80b"
-updated: "2026-12-03"
+updated: "2026-12-08"
 ---
 # Film Production — Learnings
 
@@ -37,7 +37,12 @@ Faults met in making Mybizz films, and the rule that follows from each. The proc
 ## Working rules
 
 16. **A claim about a file or a render is checked before it is stated.** Run the check, then state what was seen.
-17. **Counts come from the Video Plan sheet.** Counts of clips and films are not kept from memory.
+17. **Counts come from the Roll sheet.** Counts of clips and films are not kept from memory.
 18. **Nothing is deleted or overwritten without a read-only check.** Work is renamed instead: `scenes-en`, `output-en-copy`, `fda-1-de-english-pictures.mp4`.
 19. **Scene drawing uses the Claude subscription.** It takes about one session per film. Renders, narration, assembly and `scene_text.py` use none.
 20. **Quality bar for a finished language film:** no leftover English on screen except brand names and the foreign-language demo lines; no cut-off text; lips match the voice; volume level equals the original; narration at a natural pace.
+21. **Subtitles on every finished film and Short.** Each subtitle matches the narration word for word, no subtitle covers on-screen text, and the audio is copied unchanged. The output is checked against the channel specifications in `marketing/distribution/standards/`. No subtitle file is uploaded to any channel, because every channel accepts the video file only.
+22. **Subtitles are burned in last, after the Shorts.** A subtitle burned into a film would be cropped at the sides, enlarged and re-encoded again in any Short made from it. Shorts are made first, from the picture without subtitles, and the film and each Short get their own subtitle file for their own frame shape (reference, process P11).
+23. **Roboto is installed before the first burn-in.** Without Roboto, the subtitle filter uses a wider fallback font, so lines look larger than planned. The font check is in config 4.2.
+24. **Full-range pictures are converted before the lockup is overlaid.** video_explainer renders in full colour range (`yuvj420p`), and the presenter clips are in the normal video range. Mixed in one pass, the lockup's white came out grey (235 instead of 255). `subtitles.py burn` converts the picture to the normal range first, and the lockup colours stay exact.
+25. **Shorts are rendered natively in portrait, never cropped from the film.** A frame of the finished film shows scene graphics across the whole width; a 9:16 centre crop keeps about a third of the width and would cut the phone and the company cards. video_explainer's Shorts step renders at 1080 × 1920 from the project.

@@ -1,11 +1,11 @@
 ---
 title: "cs-2-your-customers-your-data-it"
 doc-id: "mb-de754446"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-2 Your Customers, Your Data (Italian)
 
-**Task:** 155 in `marketing-plan.xlsx` (Video Plan sheet): Translated script IT
+**Task:** Translated script IT in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-2, long-form marketing, landscape, Italian language film
 **Source:** `cs-2-your-customers-your-data.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Italian narration voice, if_sara)

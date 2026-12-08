@@ -1,9 +1,11 @@
 ---
 title: "cs-2-your-customers-your-data"
+doc-id: "mb-0647be47"
+updated: "2026-12-08"
 ---
 # Script — CS-2 Your Customers, Your Data
 
-**Task:** 45 in `marketing-plan.xlsx` (Video Plan sheet): Script EN
+**Task:** Script EN in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-2, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners selling through marketplaces

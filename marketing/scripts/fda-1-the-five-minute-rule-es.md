@@ -1,11 +1,11 @@
 ---
 title: "fda-1-the-five-minute-rule-es"
 doc-id: "mb-bf0eaf67"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — FDA-1 The Five-Minute Rule (Spanish)
 
-**Task:** 56 in `marketing-plan.xlsx` (Video Plan sheet): Translated script ES
+**Task:** Translated script ES in `marketing-plan.xlsx` (Roll sheet)
 **Video:** FDA-1, long-form marketing, landscape, Spanish language film
 **Source:** `fda-1-the-five-minute-rule.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Spanish narration voice, ef_dora)

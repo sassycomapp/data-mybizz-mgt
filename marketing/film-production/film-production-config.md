@@ -1,7 +1,7 @@
 ---
 title: "film-production-config"
 doc-id: "mb-567b82db"
-updated: "2026-12-03"
+updated: "2026-12-08"
 ---
 # Film Production — Configuration
 
@@ -24,11 +24,12 @@ The current state of every tool, folder, voice and setting used to make Mybizz f
 | Repository (Windows) | `C:\data-mybizz-mgt` |
 | Repository (WSL) | `/mnt/c/data-mybizz-mgt` |
 | Marketing folder | `marketing/` |
-| Task list | `marketing/marketing-plan.xlsx`, sheet Video Plan |
+| Task list | `marketing/marketing-plan.xlsx`, sheet Roll |
 | Scripts, all languages | `marketing/scripts/<code>-<title>[-fr|-de|-es|-it].md`; shared clips in `shared-clip-scripts.md` |
-| Presenter descriptions | `marketing/media-descriptions/presenter-sarah.md`, `presenter-brian.md` |
-| Python tools | `marketing/tools/`: `prepare_film.py`, `build_films.py`, `narrate.py`, `scene_text.py`, `assemble_film.py` |
-| Presenter base images | `marketing/brand-assets/presenters/` |
+| Presenter descriptions | `marketing/brand-assets/static-assets/presenter-sarah.md`, `presenter-brian.md` |
+| Channel technical specifications | `marketing/distribution/standards/` |
+| Python tools | `marketing/tools/`: `prepare_film.py`, `build_films.py`, `narrate.py`, `scene_text.py`, `assemble_film.py`, `subtitles.py` (run with video_explainer's Python, `~/video_explainer/.venv/bin/python`, which holds Whisper), `make_lockup.py` (system Python, Pillow) |
+| Presenter base images | `marketing/brand-assets/static-assets/` |
 | Finished clips and films | `marketing/brand-assets/done-videos/` |
 | Voice files | `marketing/brand-assets/done-audios/` |
 | Work in progress | `marketing/brand-assets/wip-videos/` |
@@ -52,7 +53,14 @@ Video and audio files stay on David's PC and on the master-copy drive. Neither k
 | Shared clip file | `sc-N-<lang>.mp4` |
 | English scene pictures | `wip-videos/<video>-scenes-en.mp4` |
 | Language scene pictures | `wip-videos/<video>-pictures-<lang>.mp4` (translated on-screen text) and `wip-videos/<video>-scenes-<lang>.mp4` (those pictures with the language's narration) |
-| Finished film | `done-videos/<video>-<lang>.mp4` |
+| Film before subtitles | `wip-videos/<video>-<lang>-unsubtitled.mp4` (English too: `<video>-en-unsubtitled.mp4`) |
+| Short before subtitles | `wip-videos/<video>-short-N-<lang>-unsubtitled.mp4` (portrait) and `wip-videos/<video>-short-N-square-<lang>-unsubtitled.mp4` (square) |
+| Subtitle file | `wip-videos/<video>-<lang>.ass` (film); `wip-videos/<video>-short-N-<lang>.ass` (portrait Short); `wip-videos/<video>-short-N-square-<lang>.ass` (square Short) |
+| Short text | `wip-videos/<video>-short-N-<lang>.txt`, the Short's narration, one paragraph a line |
+| Words Whisper heard | `wip-videos/<picture file name without .mp4>.words.json`, saved next to the picture file |
+| Contact lockup | `marketing/brand-assets/mybizz-lockup-contact.png` (1000 × 479, made by `make_lockup.py`) |
+| Finished film | `done-videos/<video>-<lang>.mp4`, with subtitles and lockup |
+| Finished Short | `done-videos/<video>-short-N-<lang>.mp4` (portrait) and `done-videos/<video>-short-N-square-<lang>.mp4` (square), with subtitles and lockup |
 | Language codes | `en`, `fr`, `de`, `es`, `it` |
 
 ## 4. Tools
@@ -62,11 +70,11 @@ Every tool is free. None needs a card, a billing account or an API key of its ow
 | Tool | Where | Version | Purpose |
 |---|---|---|---|
 | Claude Code | WSL | 2.1.330 | Draws scenes for video_explainer |
-| FFmpeg | WSL | 6.1.1 (Ubuntu package 7:6.1.1-3ubuntu5) | Cuts, joins and converts audio and video |
+| FFmpeg | WSL | 6.1.1 (Ubuntu package 7:6.1.1-3ubuntu5) | Cuts, joins, converts and burns in subtitles |
 | video_explainer | WSL, `~/video_explainer` | Remotion 4.0.242 | Turns a script into animated scenes and renders the scenes |
 | Kokoro | WSL, `~/tools/kokoro` | Kokoro-82M (Apache 2.0) | English, French, Spanish and Italian narration |
-| Piper | WSL, `~/tools/kokoro` | `piper-tts` 1.8.0 | German narration, and Brian's French |
-| OpenShot | Windows | 4.1.1 | Hand edits, Shorts, teardown intro and outro |
+| Piper | WSL, `~/tools/kokoro` | `piper-tts` 1.8.0 | German narration |
+| OpenShot | Windows | 4.1.1 | Hand edits, teardown intro and outro |
 | OBS Studio | Windows | 33.0.3 | Records a prospect's website for teardowns |
 | Playwright | WSL, `~/help-videos` | 1.65.1, with Chromium | Records help videos from the real app |
 | Google Flow | Browser, Mybizz Google account | Omni 1.1 Flash | Presenter clips |
@@ -82,6 +90,8 @@ Every tool is free. None needs a card, a billing account or an API key of its ow
 
 - **Install:** `cd ~ && sudo apt update && sudo apt install -y ffmpeg`
 - **Check:** `cd ~ && ffmpeg -version | head -1` prints the version.
+- **Subtitle filter check:** `cd ~ && ffmpeg -hide_banner -filters | grep " subtitles "` prints one line naming the `subtitles` filter. The filter is present in version 6.1.1 (checked 2026-12-05). It draws subtitles with the libass library.
+- **Font:** the subtitle style in section 7 uses Roboto. Without Roboto, the subtitle filter uses a wider fallback font and the lines look larger than planned. **Install:** `cd ~ && sudo apt install -y fonts-roboto`. **Check:** `fc-list | grep -i roboto` lists the Roboto files. The font is installed before the first burn-in.
 
 ### 4.3 video_explainer
 
@@ -163,7 +173,7 @@ The message "FutureWarning: The `fitz` API is deprecated" appears at the start o
 | Item | Value |
 |---|---|
 | English, French, Spanish, Italian | Kokoro (Kokoro-82M, Apache 2.0), Python package `kokoro` |
-| German, and Brian's French | Piper (`piper-tts` 1.8.0) with Piper voice files |
+| German | Piper (`piper-tts` 1.8.0) with Piper voice files |
 | Installed in | `~/tools/kokoro` (Python environment `~/tools/kokoro/.venv`) |
 | Piper voice files | `~/tools/kokoro/piper-voices` |
 | Helper | `espeak-ng` (installed with `apt`); Kokoro needs the helper for French, Spanish and Italian |
@@ -244,14 +254,14 @@ Each presenter has one fixed narration voice per language, chosen by ear. The vo
 | Sarah | Italian | Kokoro | `i` | `if_sara` |
 | Sarah | German | Piper | — | `de_DE-kerstin-low` |
 | Brian | English (British) | Kokoro | `b` | `bm_daniel` |
-| Brian | French | Piper | — | `fr_FR-tom-medium` |
+| Brian | French | Kokoro | `f` | `ff_siwis` |
 | Brian | Spanish | Kokoro | `e` | `em_alex` |
 | Brian | Italian | Kokoro | `i` | `im_nicola` |
 | Brian | German | Piper | — | `de_DE-thorsten-medium` |
 
-Brian's French, Spanish, Italian and German voices are confirmed by ear before his first translated narration. Piper downloads `fr_FR-tom-medium` with `python -m piper.download_voices fr_FR-tom-medium`, run in `~/tools/kokoro/piper-voices`.
+Brian's French, Spanish, Italian and German voices are confirmed by ear before his first translated narration.
 
-**Voices on the PC at present:** Piper `de_DE-kerstin-low` and `de_DE-ramona-low` in `~/tools/kokoro/piper-voices`; Kokoro `bf_lily`, `bm_daniel`, `ef_dora`, `ff_siwis` and `if_sara` in the Hugging Face cache (`~/.cache/huggingface/hub/models--hexgrad--Kokoro-82M`). Brian's `em_alex`, `im_nicola`, `fr_FR-tom-medium` and `de_DE-thorsten-medium` are downloaded the first time each is used. Kokoro downloads from Hugging Face without an account or key, and the speech-recognition model for word timing (`faster-whisper-base`) is in the same cache.
+**Voices on the PC at present:** Piper `de_DE-kerstin-low` and `de_DE-ramona-low` in `~/tools/kokoro/piper-voices`; Kokoro `bf_lily`, `bm_daniel`, `ef_dora`, `ff_siwis` and `if_sara` in the Hugging Face cache (`~/.cache/huggingface/hub/models--hexgrad--Kokoro-82M`). Brian's `em_alex`, `im_nicola` and `de_DE-thorsten-medium` are downloaded the first time each is used. Kokoro downloads from Hugging Face without an account or key, and the speech-recognition model for word timing (`faster-whisper-base`) is in the same cache.
 
 ## 6. Pace settings
 
@@ -261,3 +271,58 @@ Brian's French, Spanish, Italian and German voices are confirmed by ear before h
 | French, German, Spanish, Italian | 1.0, the voice's own pace |
 
 Both are the defaults of `narrate.py`. For Piper, the tool turns the pace into a length scale of 1.0 divided by the pace. The reason for the two paces and the natural-pace check are in [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md), process 6.2.
+
+## 7. Subtitles
+
+Subtitles are burned into every finished film and Short (process P11). The style is set here once, and every subtitle file made by `subtitles.py` uses these values. The tool holds the same values in its `FORMATS` table, and this section states the same values. A change is made in both places.
+
+| Setting | Value |
+|---|---|
+| Subtitle format | Advanced SubStation (`.ass`), built by `marketing/tools/subtitles.py` |
+| Font | Roboto (the Mybizz brand font), regular weight; installed in WSL (`fonts-roboto`, 20 files found 2026-12-05); check in 4.2 |
+| Text | White, `&H00FFFFFF` |
+| Box behind the text | Professional Blue `#0200BD`, fully opaque, written `&H00BD0002` (ASS colours run blue, green, red), 6 pixels of padding, one box for each line |
+| Position | Bottom centre (alignment 2) |
+| Upload | None. No subtitle file is uploaded to any channel; no channel's automatic captions are used |
+
+**One style, three frame shapes.** The picture size written in the subtitle file is the size of the video it is burned into, so the text is never scaled.
+
+| Setting | Film (`film`) | Portrait Short (`portrait`) | Square Short (`square`) |
+|---|---|---|---|
+| Picture size | 1920 × 1080 | 1080 × 1920 | 1080 × 1080 |
+| Font size | 60 | 72 | 60 |
+| Side margin | 80 pixels | 60 pixels | 60 pixels |
+| Bottom margin | 60 pixels | 420 pixels, above the platform's buttons | 80 pixels |
+| Lines at most | 2 | 3 | 3 |
+| Characters a line at most | 53 | 24 | 29 |
+
+The characters a line are the usable width divided by 0.55 of the font size, a wide average that also holds for German.
+
+**Timing and encoding**
+
+| Setting | Value |
+|---|---|
+| Listening | Whisper (faster-whisper, model `base`, processor, 8-bit), from the Hugging Face cache; no network |
+| Listening time | about half the length of the film |
+| Subtitle end | last spoken word plus 0.15 seconds; shortest time on screen 0.4 seconds |
+| Burn-in quality | H.264, constant quality (CRF) 20, preset slow, 4:2:0 colour |
+| Burn-in time | about 1.5 seconds for each second of film (30 seconds of film took 45 seconds, 2026-12-05) |
+| Audio | Copied without change |
+
+## 8. Contact lockup
+
+Every finished film and Short carries the Mybizz contact lockup. The lockup is one artwork: the logo mark and the word "Mybizz" over `mybizz.live` and `hello@mybizz.live`, in white on a Professional Blue `#0200BD` rounded panel, the same blue as the subtitle boxes. The word "Mybizz" is never shown alone without the logo.
+
+| Setting | Value |
+|---|---|
+| Artwork | `marketing/brand-assets/mybizz-lockup-contact.png`, 1000 × 479, drawn from `mybizz-logo-white.png` and Roboto Bold by `marketing/tools/make_lockup.py` |
+| Added by | `subtitles.py burn`, in the same FFmpeg pass as the subtitles; `--no-lockup` leaves it out |
+| Drawn above | The picture, and below the subtitles |
+
+| Setting | Film (`film`) | Portrait Short (`portrait`) | Square Short (`square`) |
+|---|---|---|---|
+| Width | 450 pixels | 760 pixels | 400 pixels |
+| Position | Top right, 40 pixels from the top and right edges | Centred, 260 pixels from the top | Top right, 40 pixels from the top and right edges |
+| Shown | The first 4 seconds and the last 6 seconds | The last 3 seconds | The last 3 seconds |
+
+The film positions were checked on Sarah's intro and outro clips (2026-12-05): the top right corner is clear of her face and the bookshelf. Brian's clips are checked before the first explainer, and the first portrait Short is checked before the portrait position is fixed. The size and position values are held in the `LOCKUP_PLACE` table of `subtitles.py`, and this section states the same values. A change is made in both places.

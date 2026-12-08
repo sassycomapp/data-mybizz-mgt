@@ -1,11 +1,11 @@
 ---
 title: "cs-3-a-business-not-a-listing-es"
 doc-id: "mb-bae99b61"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-3 A Business, Not a Listing (Spanish)
 
-**Task:** 173 in `marketing-plan.xlsx` (Video Plan sheet): Translated script ES
+**Task:** Translated script ES in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-3, long-form marketing, landscape, Spanish language film
 **Source:** `cs-3-a-business-not-a-listing.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Spanish narration voice, ef_dora)

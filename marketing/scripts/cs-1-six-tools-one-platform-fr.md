@@ -1,11 +1,11 @@
 ---
 title: "cs-1-six-tools-one-platform-fr"
 doc-id: "mb-3766bc6a"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-1 Six Tools, One Platform (French)
 
-**Task:** 133 in `marketing-plan.xlsx` (Video Plan sheet): Translated script FR
+**Task:** Translated script FR in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-1, long-form marketing, landscape, French language film
 **Source:** `cs-1-six-tools-one-platform.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her French narration voice, ff_siwis)

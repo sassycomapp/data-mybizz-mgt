@@ -1,11 +1,11 @@
 ---
 title: "cs-4-what-separate-tools-really-cost-es"
 doc-id: "mb-8abe02a0"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-4 What Separate Tools Really Cost (Spanish)
 
-**Task:** 191 in `marketing-plan.xlsx` (Video Plan sheet): Translated script ES
+**Task:** Translated script ES in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-4, long-form marketing, landscape, Spanish language film
 **Source:** `cs-4-what-separate-tools-really-cost.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her Spanish narration voice, ef_dora)

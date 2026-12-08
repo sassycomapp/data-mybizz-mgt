@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-marketing-plan"
 doc-id: "mb-64967da9"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Mybizz-Live — Marketing Plan
 
@@ -118,17 +118,18 @@ Every video belongs to exactly one category.
 | CS-4 | What separate tools really cost | Sets the monthly cost of separate tools against one Mybizz CS price | Owners counting their monthly software bills | No |
 | CS-5 | Set up once, then run your business | Shows website, booking, payments, CRM, email and invoicing working together | Owners worn out by setting up and connecting tools | Yes |
 | CS-6 | Ask your business | Shows the owner asking Mybizz CS questions by voice and hearing the answers | Owners who run their business from their phone | Yes |
-| CS-7 | Refer a customer, earn credit | Shows an annual client earning credit towards its renewal for each new annual client it refers (the facts are in [[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md), section Referral credit) | Annual clients and prospects weighing the annual plan | No |
 
 **Referral credit videos (Mybizz-Live)**
 
-Each product that takes part in the referral credit has its own video (CS-7 for Mybizz CS). The Mybizz-Live videos tell the same story from the Mybizz-Live side, for every product that takes part, and suit LinkedIn and the other brand channels.
+Each product that takes part in the referral credit has its own video (RC-1 for Mybizz CS). The Mybizz-Live videos tell the same story from the Mybizz-Live side, for every product that takes part, and suit LinkedIn and the other brand channels.
 
 | # | Name | Purpose | Aimed at | Shows app screens |
 |---|---|---|---|---|
-| RC-1 | Referral credit: the Mybizz-Live offer | Shows how a client who refers another business earns credit, from the Mybizz-Live side (Mybizz CS first; further RC videos follow for each product that joins) | Business owners and professional networks who recommend software to others | No |
+| RC-1 | Refer a customer, earn credit | Shows an annual client earning credit towards its renewal for each new annual client it refers (the facts are in [[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md), section Referral credit) | Annual clients and prospects weighing the annual plan | No |
+| RC-2 | Referral credit: the Mybizz-Live offer | On hold. Shows how a client who refers another business earns credit, from the Mybizz-Live side (Mybizz CS first; further RC videos follow for each product that joins). RC-3 covers the referral kit | Business owners and professional networks who recommend software to others | No |
+| RC-3 | The referral kit: share Mybizz | On hold. Shows the referral kit each annual client receives to share: its referral link, ready-made social posts, an email banner, and an optional badge and pop-up for its own website | Annual clients ready to recommend Mybizz | No |
 
-Each video is produced as the tasks on the **Video Plan** sheet of `marketing-plan.xlsx`, one row per task in workflow order: script, English narration, animated scenes, intro clip, English assembly, translations, narrations and intro clips per language, on-screen text per language, language films, Shorts, and upload.
+Each video is produced as the tasks on the **Roll** sheet of `marketing-plan.xlsx`, one column per video and one row per task and language, in workflow order.
 
 A video that shows no app screens is made during Preparation. A video that shows app screens is made once those screens are final.
 
@@ -143,7 +144,7 @@ A video that shows no app screens is made during Preparation. A video that shows
 - **Two matched voices each.** Each presenter has one Google Flow voice, used whenever the presenter speaks on camera, and one narration voice per language, chosen by ear as the closest match to the Google Flow voice and used for all narration ([[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md), section 5). Both voices stay fixed for the life of the presenter.
 - **Mid-video narration** in long-form videos may use the presenter's Google Flow voice on camera.
 - **AI disclosure.** Both presenters are AI. Every video description states that the presenter is AI-generated, and YouTube's altered or synthetic content setting is switched on for every upload.
-- **Presenter library.** The base images are kept in `marketing/brand-assets/presenters/`. Every finished clip is kept in `marketing/brand-assets/done-videos/`, named by its video ID and language (for example `sc-1-en.mp4`), and reused (section 6.4). Video files stay on the PC only and are never stored in GitHub.
+- **Presenter library.** The base images are kept in `marketing/brand-assets/static-assets/`. Every finished clip is kept in `marketing/brand-assets/done-videos/`, named by its video ID and language (for example `sc-1-en.mp4`), and reused (section 6.4). Video files stay on the PC only and are never stored in GitHub.
 
 ### 6.4 Intro and outro rules
 
@@ -333,7 +334,7 @@ Mybizz CS launches with no marketing budget. Marketing is founder-led and person
 | Phase | Clients | Aim | Work |
 |---|---|---|---|
 | 1. First clients | 1 to 10 | Proof: ten real businesses using the product and willing to say so | Personal network and warm referrals first. Direct outreach by one-to-one messages that say what Mybizz CS is and ask the business to be a founding client. LinkedIn posts from the Mybizz-Live page. Local United Kingdom business communities and professional associations. Founding clients' feedback arrives through the Help channel. No paid advertising and no bulk email. |
-| 2. Proven platform | 11 to 50 | Systematic outreach using real evidence | One or two case studies, with each client's permission. Weekly LinkedIn content. Search content for high-intent searches such as booking software for a named profession. The referral credit ([[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md), section Referral credit; videos CS-7 and RC-1). Comparison content (CS-1 and CS-4). Industry outreach as a member of the professional associations and communities of the target industries, never as a sponsor. |
+| 2. Proven platform | 11 to 50 | Systematic outreach using real evidence | One or two case studies, with each client's permission. Weekly LinkedIn content. Search content for high-intent searches such as booking software for a named profession. The referral credit ([[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md), section Referral credit; videos RC-1 and RC-2). Comparison content (CS-1 and CS-4). Industry outreach as a member of the professional associations and communities of the target industries, never as a sponsor. |
 | 3. Full capacity | 51 to 100 | Paid acquisition supported by organic proof | Advertising as set in section 11.2. Retargeting of mybizz.live visitors who did not sign up. About 20 small creators who speak to consulting and service business owners. Partnership outreach to accountants, business coaches and web designers who serve the same businesses and can refer. |
 
 ### 12.2 Markets beyond the United Kingdom

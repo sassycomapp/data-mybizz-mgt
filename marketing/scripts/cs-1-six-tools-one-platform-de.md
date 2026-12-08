@@ -1,11 +1,11 @@
 ---
 title: "cs-1-six-tools-one-platform-de"
 doc-id: "mb-b62107fd"
-updated: "2026-12-04"
+updated: "2026-12-08"
 ---
 # Script — CS-1 Six Tools, One Platform (German)
 
-**Task:** 134 in `marketing-plan.xlsx` (Video Plan sheet): Translated script DE
+**Task:** Translated script DE in `marketing-plan.xlsx` (Roll sheet)
 **Video:** CS-1, long-form marketing, landscape, German language film
 **Source:** `cs-1-six-tools-one-platform.md` (English)
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her German narration voice, de_DE-kerstin-low)
