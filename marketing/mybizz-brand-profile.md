@@ -1,7 +1,7 @@
 ---
 title: "mybizz-brand-profile"
 doc-id: "mb-100d7e3c"
-updated: "2026-12-04"
+updated: "2026-12-09"
 ---
 # Mybizz — Brand Profile
 
@@ -208,7 +208,7 @@ Together these requirements carry the central promise: Mybizz CS gives a service
 - The monthly plan runs month to month, and a client leaves with its data.
 - It provides guided onboarding, help in every screen, AI assistance and voice access.
 - It works in English, French, German, Spanish and Italian.
-- It serves businesses in the United States, Canada, the United Kingdom, the European Union, the European Economic Area and Switzerland.
+- It serves businesses in the United States, Canada, the United Kingdom and the European Union.
 - Mybizz-Live Ltd is a UK company subject to the UK GDPR, and each client's data is handled under the client's own privacy law.
 - Its visual identity communicates trust, clarity, professionalism and operational reliability.
 

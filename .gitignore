@@ -16,3 +16,6 @@ __pycache__/
 
 # Credentials stay on the PC only
 /credentials/
+
+# Archive of originals before edits stays on the PC only
+/archive/
