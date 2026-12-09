@@ -1,7 +1,7 @@
 ---
 title: "current-critical-tasks-and-system-setup"
 doc-id: "mb-5e252f8d"
-updated: "2026-12-08"
+updated: "2026-12-09"
 ---
 
 ---
@@ -13,7 +13,7 @@ updated: "2026-12-08"
 DONE 1. **Confirm Claude Code setup and access** to all repos, WSL/CLI, and GBrain *(Critical 1st setup task)*
 
 2. **Bring marketing material generation under effective management** *(Small but important task — update now and maintain regularly before critical tasks commence)*
-   3. **Finance system implementation and realignment** — from start to finish *(100% critical implementation task with top urgency)*
+   3. Moved to `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\temp\pre-financial-system-notes.md`.
    4. **Assess, organize, and execute all pre-PDLF Step 23 tasks** *(Critical implementation task — second in priority only to financial system implementation)*
    5. **Consolidate and organize all to-do tasks from everywhere** *(Critical implementation task — 3rd priority; fold in PDLF tasks)* 
 
@@ -41,13 +41,7 @@ DONE 1. **Confirm Claude Code setup and access** to all repos, WSL/CLI, and GBra
 
 ### Financial System Directory
 
-**Base Path:** `C:\dev\project-library-global\docs-platform\financial-system`
-
-* `C:\dev\project-library-global\docs-platform\financial-system\README.md`
-* `C:\dev\project-library-global\docs-platform\financial-system\statutory-justification-register.md` *(Essential reference file)*
-* `C:\dev\project-library-global\docs-platform\financial-system\how-adr's-were-renamed.md` *(Cursory reference file)*
-* `C:\dev\project-library-global\docs-platform\financial-system\financial-management-system-and-implementation-plan.md`
-* `C:\dev\project-library-global\docs-platform\financial-system\impact-analysis-and-re-alignment-plan-pdlf-system-and-mb-3-cs-app-1-post-step 22.md`
+Moved to `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\temp\pre-financial-system-notes.md`.
 
 ---
 
