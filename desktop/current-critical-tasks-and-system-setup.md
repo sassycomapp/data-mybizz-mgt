@@ -1,7 +1,7 @@
 ---
 title: "current-critical-tasks-and-system-setup"
 doc-id: "mb-5e252f8d"
-updated: "2026-12-09"
+updated: "2026-12-10"
 ---
 
 ---
@@ -13,7 +13,7 @@ updated: "2026-12-09"
 DONE 1. **Confirm Claude Code setup and access** to all repos, WSL/CLI, and GBrain *(Critical 1st setup task)*
 
 2. **Bring marketing material generation under effective management** *(Small but important task — update now and maintain regularly before critical tasks commence)*
-   3. Moved to `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\temp\pre-financial-system-notes.md`.
+   3. Done: **Finance system implementation and realignment** (implemented and audited 2026-12-08 to 2026-12-10; the remaining PDLF work is `pdlf-todo.md` section A6).
    4. **Assess, organize, and execute all pre-PDLF Step 23 tasks** *(Critical implementation task — second in priority only to financial system implementation)*
    5. **Consolidate and organize all to-do tasks from everywhere** *(Critical implementation task — 3rd priority; fold in PDLF tasks)* 
 
@@ -41,7 +41,7 @@ DONE 1. **Confirm Claude Code setup and access** to all repos, WSL/CLI, and GBra
 
 ### Financial System Directory
 
-Moved to `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\temp\pre-financial-system-notes.md`.
+Done: the working folder is cleared. The statutory register is `C:\dev\project-library-global\docs-platform\statutory-justification-register.md`.
 
 ---
 

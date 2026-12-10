@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -48,7 +48,6 @@ updated: "2026-12-08"
 - Never defer what can be done now. Open items count as failure. Do it once, do it right.
 - Unavoidable deferrals go in `pdlf-todo.md`. Matters Claude cannot resolve, after trying, go in `C:\data-mybizz-mgt\desktop\developers-duties.md` (sections "recurring", "once-off to-do") with full context. David rarely reads that file, so flag each addition.
 - Single to-do list: `C:\data-mybizz-mgt\desktop\master-task-list.md` (project sections). Not a dumping ground.
-- Handover checklist: `C:\data-mybizz-mgt\desktop\system-adjustments-task-list.md`. Finished items are prefixed "Done", never removed.
 - On a task list, do every task Claude can do now in one batch, presented together.
 - Long reviews: keep one consolidated, numbered action list in dependency order, each step marked Claude or David. Return it every exchange. Never drop an item.
 - Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Roll sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\credentials\credentials.md` (private, in `.gitignore`, excluded from the Google Drive upload); passwords live only in the password manager.

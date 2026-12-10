@@ -5,7 +5,7 @@ description: Load the full working context before any reply in a new session
 argument-hint: [project or topic, e.g. mb-3-cs, marketing, pdlf]
 
 doc-id: "mb-9b800795"
-updated: "2026-12-04"
+updated: "2026-12-10"
 ---
 
 # Session start
@@ -18,7 +18,6 @@ Topic: $ARGUMENTS
 2. Read `/mnt/c/mybizz/mybizz-os-docs/os-reference-docs/repo-organization.md`.
 3. Read the task lists:
    - `/mnt/c/data-mybizz-mgt/desktop/master-task-list.md`
-   - `/mnt/c/data-mybizz-mgt/desktop/system-adjustments-task-list.md`
    - `pdlf-todo.md` (locate it under `/mnt/c/pdlf`) "[[[pdlf:pdlf-library/docs-local/pdlf-todo]]](C:/pdlf/pdlf-library/docs-local/pdlf-todo.md)"
 4. For the topic, read the relevant repos in full scope, not a few files:
    - App: `/mnt/c/dev/dev-{slug}/{slug}-project-library` (config, reference, explainer, README, docs-local, adr, spec, policy), plus `/mnt/c/dev/project-library-global`.
