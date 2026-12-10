@@ -44,7 +44,7 @@ are reviewed below the line, then migrated to canonical docs and removed.
 2. Add Mybizz Enterprise as a plan, with the referral credit limited to the standard annual plan. Approved 2026-11-25.
    - **Mybizz Enterprise:**
      - A plan any Mybizz CS or Mybizz Shop client may move up to, at the client's discretion. Mybizz FDA does not offer it. It replaces the standard plan; it is not an add-on.
-     - Price: £299 a month; £2,990 a year (ten months, the standard annual rule); the move to Enterprise charged at one month's price, once (the assisted-setup rule). Prices in the other market currencies follow the same proportion as the standard plan.
+     - Price: £299 a month; £2,990 a year (ten months, the standard annual rule); the move to Enterprise charged at one month's price, once (the assisted-setup rule).
      - Hosting: a Hetzner `CCX33` server of the client's own (8 dedicated vCPU, 32 GB memory), with backups; an 8 GiB container (fixed size, outside the 2 GiB automatic limit of App 5); database connections sized to the client; a private test copy (catalogue and settings, no customer data) in a second container on the same server; the same release image and release day as every client. Database stays in Mybizz's Ubicloud service.
      - Cost to Mybizz: about £139 a month (€166.69 / £139.02 in `spec-client-instance-hosting.md`), leaving about £160 a month margin (a standard client leaves about £113).
      - Purpose: a client that is large all year. A short spike is met by App 5 raising a container to 2 GiB. No custom features, ever.
