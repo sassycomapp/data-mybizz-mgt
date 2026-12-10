@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-es"
 doc-id: "mb-bae99b61"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-3 A Business, Not a Listing (Spanish)
 
@@ -62,7 +62,7 @@ Hay un blog para compartir lo que sabes, y páginas de aterrizaje para tus campa
 
 Los clientes reservan directamente en tu web, en tu proceso de reserva, con tu marca.
 
-Mybizz CS gestiona las reservas según tu forma real de trabajar: citas en persona u online, sesiones de grupo, paquetes, o trabajos a precio cerrado que se piden y se entregan online. Los clientes pueden pagar al reservar, pagar un depósito, pagar el mismo día o recibir una factura, a través de tus propias cuentas de Stripe y PayPal.
+Mybizz CS gestiona las reservas según tu forma real de trabajar: citas en persona u online, sesiones de grupo, paquetes, o trabajos a precio cerrado que se piden y se entregan online. Los clientes pueden pagar al reservar, pagar un depósito, pagar el mismo día o recibir una factura, a través de tu propia cuenta de Stripe.
 
 Y no hay comisión sobre tus reservas ni tus pagos.
 

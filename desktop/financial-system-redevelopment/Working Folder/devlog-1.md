@@ -1,7 +1,7 @@
 ---
 title: "devlog.md"
 doc-id: "mb-ee2c117c"
-updated: "2026-12-09"
+updated: "2026-12-10"
 ---
 # Devlog
 
@@ -19,7 +19,7 @@ updated: "2026-12-09"
 
 - **Edited files:** 
   
-  - `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\Working Folder\devlog-1.md` (archived first to `C:\data-mybizz-mgt\archive\task-1\devlog.md.md`)
+  - `C:\dev\project-library-global\docs-platform\financial-system\devlog.md.md` (archived first to `C:\data-mybizz-mgt\archive\task-1\devlog.md.md`)
 
 - **Removed files:** 
   
@@ -211,7 +211,7 @@ Set `updated` to 2026-12-08.
 
 **Task:** Correct the three facts in the master plan found in Task 1 (PayPal, garbled formulas, App1/App2 placement).
 
-**Placement:** `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\source files\`
+**Placement:** `C:\dev\project-library-global\docs-platform\financial-system\`
 
 - **Edited files:** 
   
@@ -250,7 +250,7 @@ Set `updated` to 2026-12-08.
 
 **Task:** Remove the two PayPal mentions found in Task 7's report.
 
-**Placement:** `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\source files\`
+**Placement:** `C:\dev\project-library-global\docs-platform\financial-system\`
 
 - **Edited files:** 
   
@@ -441,7 +441,7 @@ Set `updated` to 2026-12-08.
 
 Note: the impact analysis points to section 6 of the platform standards; that section is about Uplink and holds nothing financial. The only change needed there is line 182.
 
-**Task:** Leave no PayPal, Paystack or removed webhook ADR reference in the global library (the financial-system-redevelopment folder excepted).
+**Task:** Leave no PayPal, Paystack or removed webhook ADR reference in the global library (the financial-system source folder excepted).
 
 **Placement:** `C:\dev\project-library-global\`
 
@@ -456,7 +456,7 @@ Note: the impact analysis points to section 6 of the platform standards; that se
 **Work Done:**
 
 - 17 files edited; originals in `archive\task-13\`.
-- Checked: no PayPal, Paystack or `adr-webhook-architecture` anywhere in the global library outside the financial-system-redevelopment folder.
+- Checked: no PayPal, Paystack or `adr-webhook-architecture` anywhere in the global library outside the financial-system folder.
 - Policy line 62 also held the superseded "local price, market by market" rule; replaced with the three display modes.
 
 **Approval:**approved
@@ -924,7 +924,7 @@ No receipt, ledger row or `pdlf-outputs` file is touched.
   2. mb-3-cs `DESIGN.md`: one old reference.
   3. mb-3-cs `ui\`: 7 form requirement files (PayPal, local currencies).
   4. mb-4-ecom: 5 documents still on PayPal and local currencies, including its schema.
-- **Left as they are (records or intended mentions):** `pdlf-outputs`, `output`, `docs-local\design\app1`, the addendum, the migration log, withdrawn ticket 15, the glossary "avoid" term, and the financial-system-redevelopment folder.
+- **Left as they are (records or intended mentions):** `pdlf-outputs`, `output`, `docs-local\design\app1`, the addendum, the migration log, withdrawn ticket 15, the glossary "avoid" term, and the financial-system source folder.
 
 **Approval:** approved
 

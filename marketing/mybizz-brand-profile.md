@@ -1,7 +1,7 @@
 ---
 title: "mybizz-brand-profile"
 doc-id: "mb-100d7e3c"
-updated: "2026-12-09"
+updated: "2026-12-10"
 ---
 # Mybizz — Brand Profile
 
@@ -184,7 +184,7 @@ Mybizz CS is not a collection of features; it is a complete, dependable environm
 |---|---|
 | Customers book every meeting type online | Convenience, control and a professional customer experience |
 | Clients sell delivered work and packages | Flexibility for different service-business models |
-| Clients take payments by card through Stripe and through PayPal | A professional payment experience |
+| Clients take payments through their own Stripe account | A professional payment experience |
 | Clients issue invoices and keep accounts | Financial credibility and operational completeness |
 | Clients receive a website, blog, landing pages and legal pages | An independent online identity |
 | Clients own and export their data | Trust, ownership and freedom |

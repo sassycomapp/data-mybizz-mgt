@@ -1,6 +1,6 @@
 ---
 title: "pre-financial-system-notes"
-updated: "2026-12-09"
+updated: "2026-12-10"
 doc-id: "mb-bd1e9f61"
 ---
 
@@ -15,14 +15,14 @@ Financial system material cut from the desktop task lists.
 ***[SEE: "C:\data-mybizz-mgt\desktop\financial-system-redevelopment"
 This financial system is a newly designed system and only partially implemented if at all. It covers: 2. Currency (all Mybizz apps) - This section of this document]***
 
-- **System currency:** one per client, set at onboarding, fixed once confirmed; the currency of the books, reports and tax returns.
+- **System currency:** the tax currency of the country in which the client operates. The client nominates that country at onboarding; its tax currency becomes the system currency, fixed once confirmed. It is the currency of the books, reports and tax returns.
 - **Prices:** the client prices every product and service in the system currency.
-- **Selling currencies:** in the Local Currencies tab of the dashboard's Settings page, the client links any currency to any set of countries (`local_currencies`: `currency`, `country_codes`, `rate`, `rounding`, `enabled`). Each country sees exactly one currency; a country with no row pays in the system currency. The client may type a price per item per currency (`{item}_local_prices`); where none is typed, the client's own `rate` and `rounding` produce it. This is the Shopify Markets model.
-- **Charging:** the site shows the local price, and Stripe or PayPal charges it.
-- **Books (one method, always):** every sale, invoice and payment stores the transaction amount in the customer's currency (`currency`) and the system-currency amount (`system_amount`), converted at the European Central Bank's published rate for the day of the transaction; the rate used is stored in `exchange_rate`. Books, reports, the dashboard and contact totals use `system_amount`. This is how Shopify (shop money and presentment money) and accounting software such as Xero (spot rate on the transaction date) record foreign-currency sales. The later difference between that amount and what reaches the bank is a realised exchange gain or loss for the client's accountant.
-- **Payouts:** where the money lands does not affect the records. Stripe pays USD charges into a USD bank account without conversion when the client has added one, and converts other currencies to the default currency. PayPal holds a foreign balance by default, or converts automatically if the client sets that in Payment Receiving Preferences.
+- **Storefront currency:** in the Storefront Currency settings of the dashboard (role-based access control: Owner and Manager), the client selects one of three settings: sell only in the system currency; sell in one nominated currency; or sell in the currency of the customer's region. Every currency offered is a currency that Stripe supports.
+- **Charging:** the customer is charged in the displayed currency; Stripe converts to the system currency at capture.
+- **Books (one method, always):** every sale, invoice and payment stores the transaction amount in the customer's currency (`currency`) and the system-currency amount (`system_amount`), with the rate used in `exchange_rate`. Books, reports, the dashboard and contact totals use `system_amount`. The later difference between that amount and what reaches the bank is a realised exchange gain or loss for the client's accountant.
+- **Payouts:** where the money lands does not affect the records.
 - **Refunds:** paid in the currency the customer paid in.
-- Retired terms: "display currency", "dual currency". The term is "local currency".
+- The term is "display currency".
 - Mybizz is not a merchant of record and not a payment gateway.
 
 
@@ -43,16 +43,11 @@ This financial system is a newly designed system and only partially implemented 
 - Mybizz FDA has no annual plan (£45 a month, `mb-1-fda-concept.md` line 226–227) and takes no part, because the margin on a Mybizz FDA client is too small.
 
 
-## A. Currency: books at the day's exchange rate
+## A. Currency
 
-1. `project-library-global`: rewrite the books rule (Part 1, section 2) in `adr-global/adr-system-currency-selection-and-immutability.md`, `policy-global/pol-common-aspects-for-mybizz-anvil-applications.md` (aspect 11), `specifications-global/spec-integration.md` and `test-suite/ts-catalogue.md`.
-2. `mb-3-cs-project-library`: the same rule in `docs-local/GLOSSARY.md`, `mb-3-cs-concept.md`, `mb-3-cs-architecture-reference.md`, `design/app1/design-doc.md`, `design/app1/design-doc-first-concept.md`, `design/app1/test-plan.md`; `docs-standard-local/` BRD, PRD, SRS, `integration-architecture.md`, `scaffold-spec.md`; `legal-local/client-service-agreement.md`; `specifications-local/spec-test-specification.md`; ticket 22; the locked copies B12, B14, B15, B16 and C17.
-3. Rewrite six screen requirements to the Local Currencies design: `ui/settings/SettingsForm/CurrencyTab/CurrencyTab-requirement.md` (becomes the Local Currencies tab), `SettingsForm` (line 28 and key `settings.tab.display_currency`), `ServiceEditorForm` (local prices from `service_local_prices`), `ServiceViewerForm`, `ServicesPage`, `ServiceDetailPage` (price in the customer's local currency where the client sells in it, else the system-currency price).
-4. `docs-local/design/app1/access-matrix.yaml` line 360: `DisplayCurrency` becomes `LocalCurrencies` (Owner all, Manager all, every other role none).
-5. `mb-4-ecom-project-library`: the same rule in `mb-4-ecom-commerce-schema.md` and `mb-4-ecom-commerce-lifecycles.md`.
+1. The currency rule (section above) is recorded in `project-library-global` (the currency ADR, `pol-common-aspects-for-mybizz-anvil-applications`, `spec-integration`, `spec-nomenclature`, `spec-onboarding-implementation-plan`, `test-suite/ts-catalogue.md`), in the mb-3-cs, mb-1-fda and mb-4-ecom project libraries, and in the mb-3-cs screen requirements and access matrix.
 
-
-8. Apply every outstanding mb-3-cs schema change to `mb-3-cs-app1/anvil.yaml` through the `anvil-yaml` skill: the 2026-11-24 currency migration (`local_currencies`, `service_local_prices`, `package_local_prices`, `currency`, `system_amount`, `tax_amount_system`, removal of `services.display_currency`) and item 6. The C17 schema copy is regenerated from the result.
+8. Apply every outstanding mb-3-cs schema change to `mb-3-cs-app1/anvil.yaml` through the `anvil-yaml` skill: the 2026-12-08 financial-realignment migration and item 6. The C17 schema copy is regenerated from the result.
 
 ## D. Mybizz Enterprise (common to Mybizz CS and Mybizz Shop)
 
@@ -70,8 +65,7 @@ This financial system is a newly designed system and only partially implemented 
 
 ## From system-adjustments-task-list.md (section 6 and item 6)
 
-- Currency verified state: `mb-3-cs` app1 still carries "display currency": the six `ui/` requirements of item 3; `access-matrix.yaml` line 360 (`DisplayCurrency`); `mb-3-cs-app1/anvil.yaml` line 3335 and `pdlf-outputs/c17/mb-3-cs-c17-app1-anvil-db-schema.yaml` line 3334 (`display_currency`). `GLOSSARY.md` names "display currency" only as a term to avoid, which is correct.
-- The 2026-11-24 currency migration is in `docs-local/schema-migration-log.md` and `authoritative-schema.md` (74 tables), not yet in `anvil.yaml`.
+- Currency verified state: the rule is carried by every live document. `mb-3-cs-app1/anvil.yaml` and `pdlf-outputs/c17/mb-3-cs-c17-app1-anvil-db-schema.yaml` change only through the 2026-12-08 migration, which is not yet applied.
 - Item 6 (currency part): mb-3-cs `authoritative-schema.md` and `schema-migration-log.md`: add `exchange_rate` to `payments`, `invoice` and `orders`.
 - The `project-template` repository holds no currency or policy material.
 

@@ -1,7 +1,7 @@
 ---
 title: "statutory-justification-register"
 doc-id: "mb-e0057978"
-updated: "2026-12-09"
+updated: "2026-12-10"
 ---
 # Mybizz Architectural Decision Record (ADR) & Statutory Justification Register
 
@@ -37,7 +37,7 @@ updated: "2026-12-09"
 
 ### adr-stripe-only-online-gateway-and-mandatory-stripe-tax-stripe-tax-complete-delegation.md: Stripe-Only Online Gateway & Mandatory Stripe Tax, Optional Stripe Tax Complete
 
-- **Decision:** Stripe Payments and Stripe Checkout constitute the sole online payment gateway across all `App4` instances (`PayPal` permanently discontinued), alongside manual offline payments (`bank_transfer`, `cheque`, `cash`) and payment terms (e.g., Net 30). Onboarding requires every `Client` to connect its own Stripe account (`settlement_currency == system_currency`), and enable **Stripe Tax** for all online and offline sales; **Stripe Tax Complete** is the `Client`'s own choice. Every sale is recorded in Stripe Tax exactly once: Stripe Checkout with automatic tax records an online sale and its Stripe refunds by itself; an invoice issued before payment is recorded by the application at issue (`POST /v1/tax/transactions/create_from_calculation`), and any Checkout session that pays it has automatic tax off; a credit note against an application-recorded sale is reversed with `POST /v1/tax/transactions/create_reversal`. `App2` maintains zero tax-rate or threshold tables.
+- **Decision:** Stripe Payments and Stripe Checkout constitute the sole online payment gateway across all `App4` instances, alongside manual offline payments (`bank_transfer`, `cheque`, `cash`) and payment terms (e.g., Net 30). Onboarding requires every `Client` to connect its own Stripe account (`settlement_currency == system_currency`), and enable **Stripe Tax** for all online and offline sales; **Stripe Tax Complete** is the `Client`'s own choice. Every sale is recorded in Stripe Tax exactly once: Stripe Checkout with automatic tax records an online sale and its Stripe refunds by itself; an invoice issued before payment is recorded by the application at issue (`POST /v1/tax/transactions/create_from_calculation`), and any Checkout session that pays it has automatic tax off; a credit note against an application-recorded sale is reversed with `POST /v1/tax/transactions/create_reversal`. `App2` maintains zero tax-rate or threshold tables.
 
 - **Jurisdiction Boundary:** Supported `Client` jurisdictions (`tax_country` at onboarding) are strictly the United Kingdom (`GB`), the European Union (27 member states), the United States (`US`), and Canada (`CA`); Switzerland (`CHF`), Liechtenstein, Norway, and Iceland are excluded as `Client` jurisdictions. Supported `Customer` jurisdictions include any country supported by Stripe, and `CHF` remains eligible as a `Customer` display/checkout currency where supported by both Stripe and the `Client`'s assigned `rate_source`.
 
@@ -53,7 +53,7 @@ updated: "2026-12-09"
   
   - *Stripe API & Stripe Tax Documentation* (Checkout automatic tax; Tax Transactions API for off-Stripe invoices).
 
-- **Justification:** Eliminating `PayPal` removes dual-gateway currency-holding edge cases and duplicate webhook pipelines. Mandating Stripe Tax moves rate maintenance, nexus/threshold tracking and B2B tax-ID validation to a tax processor; tax filing is the `Client`'s responsibility.
+- **Justification:** Having one gateway removes dual-gateway currency-holding edge cases and duplicate webhook pipelines. Mandating Stripe Tax moves rate maintenance, nexus/threshold tracking and B2B tax-ID validation to a tax processor; tax filing is the `Client`'s responsibility.
 
 ## 4. Currency, Storefront Pricing & Statutory FX Decisions
 

@@ -1,7 +1,7 @@
 ---
 title: "cs-1-six-tools-one-platform"
 doc-id: "mb-ab5d4c03"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-1 Six Tools, One Platform
 
@@ -57,7 +57,7 @@ Who are your best customers? Which services bring in the most? Which invoices ar
 
 Mybizz CS takes a different approach. It isn't a booking app, a CRM or a website builder. It's all of them at once, in one connected platform.
 
-Your business gets its own professional website, with a blog and landing pages. Booking and scheduling for the way you deliver your services. Payments through your own Stripe and PayPal accounts. A CRM, a sales pipeline and quotes. Email on your own domain, with a shared team inbox and email marketing. Invoicing and accounts. Time tracking. Reviews. A customer portal. AI help with writing. And voice access to your business from your phone.
+Your business gets its own professional website, with a blog and landing pages. Booking and scheduling for the way you deliver your services. Payments through your own Stripe account. A CRM, a sales pipeline and quotes. Email on your own domain, with a shared team inbox and email marketing. Invoicing and accounts. Time tracking. Reviews. A customer portal. AI help with writing. And voice access to your business from your phone.
 
 **Scene 6 — Everything connected from the start**
 *On screen: a booking flows into a contact, a payment, an invoice and the accounts, in one smooth line.*

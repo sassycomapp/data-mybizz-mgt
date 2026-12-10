@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-it"
 doc-id: "mb-7219a9be"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-3 A Business, Not a Listing (Italian)
 
@@ -62,7 +62,7 @@ C'è un blog per condividere ciò che sai, e landing page per le tue campagne. I
 
 I clienti prenotano direttamente sul tuo sito, nel tuo percorso di prenotazione, con il tuo marchio.
 
-Mybizz CS gestisce le prenotazioni nel modo in cui lavori davvero: appuntamenti in presenza o online, sessioni di gruppo, pacchetti, o lavori a prezzo fisso ordinati e consegnati online. I clienti possono pagare alla prenotazione, versare un acconto, pagare il giorno stesso o ricevere una fattura, tramite i tuoi account Stripe e PayPal.
+Mybizz CS gestisce le prenotazioni nel modo in cui lavori davvero: appuntamenti in presenza o online, sessioni di gruppo, pacchetti, o lavori a prezzo fisso ordinati e consegnati online. I clienti possono pagare alla prenotazione, versare un acconto, pagare il giorno stesso o ricevere una fattura, tramite i tuo account Stripe.
 
 E non c'è nessuna commissione sulle tue prenotazioni o sui tuoi pagamenti.
 

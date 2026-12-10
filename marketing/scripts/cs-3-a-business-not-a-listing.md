@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing"
 doc-id: "mb-c3a6240c"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-3 A Business, Not a Listing
 
@@ -62,7 +62,7 @@ There's a blog to share what you know, and landing pages for your campaigns. Cus
 
 Customers book directly on your website, in your booking flow, under your brand.
 
-Mybizz CS handles booking for the way you actually work: appointments in person or online, group sessions, packages, or fixed-price pieces of work ordered and delivered online. Customers can pay at booking, pay a deposit, pay on the day or receive an invoice, through your own Stripe and PayPal accounts.
+Mybizz CS handles booking for the way you actually work: appointments in person or online, group sessions, packages, or fixed-price pieces of work ordered and delivered online. Customers can pay at booking, pay a deposit, pay on the day or receive an invoice, through your own Stripe account.
 
 And there's no commission on your bookings or your payments.
 

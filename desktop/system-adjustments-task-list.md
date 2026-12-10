@@ -1,7 +1,7 @@
 ---
 title: "system-adjustments-task-list"
 doc-id: "mb-4c7e19a2"
-updated: "2026-12-09"
+updated: "2026-12-10"
 ---
 # System Adjustments — Task List
 
@@ -82,7 +82,7 @@ Moved to `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\temp\pre-fin
 ## B. Data tables
 
 6. mb-3-cs `authoritative-schema.md` and `schema-migration-log.md`: replace `privacy_policy`, `t_and_c` and `cookie_policy` with `policies`, `policy_clauses` and `clause_library`.
-7. mb-4-ecom `mb-4-ecom-commerce-schema.md`: the same three policy tables, also replacing `returns_policy` and `delivery_policy`.
+7. mb-4-ecom `authoritative-schema.md` (sections 13 to 26): the same three policy tables, also replacing `returns_policy` and `delivery_policy`.
 8. Moved to `C:\data-mybizz-mgt\desktop\financial-system-redevelopment\temp\pre-financial-system-notes.md`.
 
 ## C. Clause Builder

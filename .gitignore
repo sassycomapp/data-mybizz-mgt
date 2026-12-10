@@ -19,3 +19,6 @@ __pycache__/
 
 # Archive of originals before edits stays on the PC only
 /archive/
+
+# Obsolete material stays on the PC only
+/business/mybizz-live/obsolete/

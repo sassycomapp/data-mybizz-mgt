@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-fr"
 doc-id: "mb-f0adcefd"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-3 A Business, Not a Listing (French)
 
@@ -62,7 +62,7 @@ Il y a un blog pour partager ce que vous savez, et des pages de destination pour
 
 Les clients réservent directement sur votre site, dans votre parcours de réservation, sous votre marque.
 
-Mybizz CS gère la réservation selon votre vraie façon de travailler : rendez-vous en personne ou en ligne, séances de groupe, forfaits, ou prestations à prix fixe commandées et livrées en ligne. Les clients peuvent payer à la réservation, verser un acompte, payer le jour même ou recevoir une facture, par vos propres comptes Stripe et PayPal.
+Mybizz CS gère la réservation selon votre vraie façon de travailler : rendez-vous en personne ou en ligne, séances de groupe, forfaits, ou prestations à prix fixe commandées et livrées en ligne. Les clients peuvent payer à la réservation, verser un acompte, payer le jour même ou recevoir une facture, par votre propre compte Stripe.
 
 Et il n'y a aucune commission sur vos réservations ni sur vos paiements.
 

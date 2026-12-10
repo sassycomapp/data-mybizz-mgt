@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-de"
 doc-id: "mb-feeb0ba6"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-3 A Business, Not a Listing (German)
 
@@ -62,7 +62,7 @@ Es gibt einen Blog, um Ihr Wissen zu teilen, und Landingpages für Ihre Kampagne
 
 Kunden buchen direkt auf Ihrer Website, in Ihrem Buchungsablauf, unter Ihrer Marke.
 
-Mybizz CS bildet die Buchung so ab, wie Sie tatsächlich arbeiten: Termine vor Ort oder online, Gruppensitzungen, Pakete oder Festpreisleistungen, die online bestellt und geliefert werden. Kunden können bei der Buchung zahlen, eine Anzahlung leisten, am Tag selbst zahlen oder eine Rechnung erhalten, über Ihre eigenen Stripe- und PayPal-Konten.
+Mybizz CS bildet die Buchung so ab, wie Sie tatsächlich arbeiten: Termine vor Ort oder online, Gruppensitzungen, Pakete oder Festpreisleistungen, die online bestellt und geliefert werden. Kunden können bei der Buchung zahlen, eine Anzahlung leisten, am Tag selbst zahlen oder eine Rechnung erhalten, über Ihr eigenes Stripe-Konto.
 
 Und es gibt keine Provision auf Ihre Buchungen oder Zahlungen.
 

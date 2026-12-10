@@ -1,7 +1,7 @@
 ---
 title: "impact-analysis-and-re-alignment-plan-pdlf-system-and-mb-3-cs-app-1-post-step 22"
 doc-id: "mb-2f4f2ae4"
-updated: "2026-12-09"
+updated: "2026-12-10"
 ---
 # Impact Analysis & Re-Alignment Plan: PDLF System & `MB-3-CS-app-1` (Post-Step 22)
 
@@ -25,7 +25,7 @@ updated: "2026-12-09"
 
 2. **Root Conflict in Existing PDLF Artifacts:**
    
-   - All Steps 1–22 outputs for `MB-3-CS-app-1` were derived from the superseded financial/payment rules (`PayPal` support, manual `local_currencies` rates, `{item}_local_prices` tables, `invoice.pdf_url` `BlobMedia` storage, booking-completion invoice triggering, and multi-gateway mutability).
+   - All Steps 1–22 outputs for `MB-3-CS-app-1` were derived from the superseded financial/payment rules (second-gateway support, manual `local_currencies` rates, `{item}_local_prices` tables, `invoice.pdf_url` `BlobMedia` storage, booking-completion invoice triggering, and multi-gateway mutability).
      title: "2026-11-25-pdlf-step22-screen-requirements" doc-id: "mb-dd03d0ae"
      title: "2026-11-17-mb-3-cs-step19-tickets" doc-id: "mb-9250a7d3"
      title: "mb-3-cs-c19-app1-receipt", document: Step 19 Receipt — mb-3-cs c19 app1, state: Generated from ledger steps row id 12; snapshot 2026-11-17, doc-id: "mb-66f83501", updated: "2026-11-17"
@@ -75,11 +75,11 @@ updated: "2026-12-09"
 
 - **Global Conformance & Test Catalog (`test-suite/`):**
   
-  - Update `ts-conformance-checks.md` and `ts-catalogue.md` to retire PayPal/manual-FX rules (`SR-17a`, `SR-31` legacy wording, test `4.20`, `4.21`) and register conformance rules for `the "Financial-ADR's".`.
+  - Update `ts-conformance-checks.md` and `ts-catalogue.md` to retire second-gateway/manual-FX rules (`SR-17a`, `SR-31` legacy wording, test `4.20`, `4.21`) and register conformance rules for `the "Financial-ADR's".`.
 
 - **Template Scaffold / Seed Files (`project-template` starter structure):**
   
-  - Ensure default `access-matrix.yaml`, starter `config` keys, and template folder placeholders exclude PayPal components (`PayPalButtonComponent`) and include the common ledger schema contract.
+  - Ensure default `access-matrix.yaml`, starter `config` keys, and template folder placeholders exclude second-gateway components and include the common ledger schema contract.
 
 ## 3. Step-by-Step Impact Across PDLF Steps 1–22 (`MB-3-CS-app-1`)
 
@@ -93,7 +93,7 @@ updated: "2026-12-09"
   
   - **BRD / PRD / SRS (`b04`–`b08`):** Supersede `FR-15`, `FR-16`, `SR-17a`, `SR-20`, `SR-27`, `SR-30`, and `SR-31` with `The "Financial-ADR's" 03` through `10` (Stripe-only, Stripe Tax & Stripe Tax Complete, statutory FX feeds, single tax-point invoice trigger, immutable invoices + Credit Notes `CN-{YYYY}-{SEQ}`, `EN 16931` XML, and `Xero`/`QuickBooks`/`Wave`/`CSV` exports).
   
-  - **Design Doc & Glossary (`b12`–`b16`):** Remove PayPal, Paystack, `local_currencies`, and `service_local_prices`; add `credit_notes`, `credit_note_items`, `exchange_rates`, `financial_audit_log`, `service_orders` disambiguation, and `Stripe Tax Complete` terminology to the Step 16 glossary.
+  - **Design Doc & Glossary (`b12`–`b16`):** Remove the second gateways, `local_currencies`, and `service_local_prices`; add `credit_notes`, `credit_note_items`, `exchange_rates`, `financial_audit_log`, `service_orders` disambiguation, and `Stripe Tax Complete` terminology to the Step 16 glossary.
     title: "mb-3-cs-c19-app1-receipt"
     
     document: Step 19 Receipt — mb-3-cs c19 app1
@@ -124,7 +124,7 @@ updated: "2026-12-09"
   
   - `invoice` & `invoice_items`: Replace `pdf_url` `BlobMedia` with `pdf_r2_key` and `einvoice_xml_r2_key`; add `exchange_rate`, `exchange_rate_source`, `tax_amount_system`, `tax_calculation_id`, `tax_transaction_id`, `customer_tax_id`, `reverse_charge`, `supply_date`; add `line_type`, `tax_code`, `discount_amount` on `invoice_items`.
   
-  - `payments`: Add `kind` (`payment`, `refund`, `chargeback`), `actual_rate`, `realised_fx_gain_loss`, `original_payment_id`, `balance_transaction_id`, `payout_id`, and `awaiting_conversion` status; remove PayPal fields.
+  - `payments`: Add `kind` (`payment`, `refund`, `chargeback`), `actual_rate`, `realised_fx_gain_loss`, `original_payment_id`, `balance_transaction_id`, `payout_id`, and `awaiting_conversion` status; remove the second gateway's fields.
   
   - `services`: Add per-service cancellation policy columns (`free_cancel_hours`, `refund_percentage`, `no_show_forfeit_deposit`).
   
@@ -132,7 +132,7 @@ updated: "2026-12-09"
 
 ### Step 18 (Test Specification) — **High Impact**
 
-- Retire PayPal sandbox tests (`§4.20`, `§4.21`) and booking-completion-only invoice tests.
+- Retire second-gateway sandbox tests (`§4.20`, `§4.21`) and booking-completion-only invoice tests.
 
 - Add mandatory test cases covering: onboarding immutability (`tax_country`, `system_currency`, `rate_source`, `rate_timing`), `hmrc_monthly` / `boc_daily` / `ecb_daily` (`PL` `previous_working_day`) rate boundaries, 8-sig-fig triangulation, `ISK` ×100/÷100 scaling, UK/EU VAT-inclusive storefront parity, single tax-point Paid Invoice vs. Balance Invoice, Credit Note (`CN-{YYYY}-{SEQ}`) + Stripe Tax reversal, proportional realised FX gain/loss, `EN 16931` XML generation, and `Xero`/`QuickBooks`/`Wave`/`CSV` exports.
 
@@ -140,7 +140,7 @@ updated: "2026-12-09"
 
 1. **Tickets Requiring Direct Modification:**
    
-   - **Shared Component Tickets (Order 1):** Remove `PayPalButtonComponent` (if present) and verify storefront currency selector / tax-inclusive badge components.
+   - **Shared Component Tickets (Order 1):** Remove the second gateway's button component (if present) and verify storefront currency selector / tax-inclusive badge components.
      
      title: "2026-11-17-mb-3-cs-step19-tickets"
      
@@ -152,7 +152,7 @@ updated: "2026-12-09"
    
    - **F-10 / F-11 Service Catalogue & Bookings Tickets:** Add per-service cancellation policy fields (`free_cancel_hours`, `refund_percentage`, `no_show_forfeit_deposit`) and update booking payment/cancellation flows to trigger Paid Invoice on advance payment and Credit Note on refund.
    
-   - **F-15 Invoicing & Payments Ticket:** Remove PayPal integration; implement `fx_service`, `tax_service` (Stripe Tax + Stripe Tax Complete), `invoice_service` (immutable invoices), `credit_note_service` (`CN-{YYYY}-{SEQ}`), `document_renderer` (PDF + `EN 16931` UBL 2.1 XML to `R2`), `payment_service` (`BalanceTransaction` expansion + proportional realised FX gain/loss), and updated Stripe webhook handlers.
+   - **F-15 Invoicing & Payments Ticket:** Remove the second-gateway integration; implement `fx_service`, `tax_service` (Stripe Tax + Stripe Tax Complete), `invoice_service` (immutable invoices), `credit_note_service` (`CN-{YYYY}-{SEQ}`), `document_renderer` (PDF + `EN 16931` UBL 2.1 XML to `R2`), `payment_service` (`BalanceTransaction` expansion + proportional realised FX gain/loss), and updated Stripe webhook handlers.
    
    - **F-16 System & Local Currencies Ticket (Ticket 22):** Refactor from manual market-by-market price tables to statutory FX ingestion (`hmrc_monthly`, `boc_daily`, `ecb_daily`) + 24-hour dynamic storefront recalculation.
      title: "2026-11-17-mb-3-cs-step19-tickets"
@@ -199,7 +199,7 @@ updated: "2026-12-09"
 
 2. **`pdlf-outputs/c22/` & `ui/` (143 Screen Requirements & `access-matrix.yaml`):**
    
-   - Remove/retire screen requirements tied to PayPal configuration or manual `local_currencies` CRUD forms; add screen requirements for **Credit Note Viewer/List**, **Storefront Currency Display Settings**, and **Offline / Awaiting-Conversion Settlement Entry**.
+   - Remove/retire screen requirements tied to second-gateway configuration or manual `local_currencies` CRUD forms; add screen requirements for **Credit Note Viewer/List**, **Storefront Currency Display Settings**, and **Offline / Awaiting-Conversion Settlement Entry**.
    
    - Update affected screen requirement files (`ui/`) across Onboarding, Settings, Services, Bookings, Invoices, Payments, and Accounts so their 9 sections reference the updated schema columns, server functions, and `R2` retrieval calls.
      title: "2026-11-25-pdlf-step22-screen-requirements"

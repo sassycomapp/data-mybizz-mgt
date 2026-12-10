@@ -1,7 +1,7 @@
 ---
 title: "cs-1-six-tools-one-platform-fr"
 doc-id: "mb-3766bc6a"
-updated: "2026-12-08"
+updated: "2026-12-10"
 ---
 # Script — CS-1 Six Tools, One Platform (French)
 
@@ -57,7 +57,7 @@ Qui sont vos meilleurs clients ? Quels services rapportent le plus ? Quelles fac
 
 Mybizz CS adopte une autre approche. Ce n'est pas une appli de réservation, un CRM ou un créateur de sites. C'est tout cela à la fois, dans une seule plateforme connectée.
 
-Votre entreprise a son propre site professionnel, avec un blog et des pages de destination. La réservation adaptée à votre façon de fournir vos services. Les paiements par vos propres comptes Stripe et PayPal. Un CRM, un suivi commercial et des devis. Des e-mails sur votre propre domaine, avec une boîte partagée et l'e-mailing. La facturation et la comptabilité. Le suivi du temps. Les avis. Un portail client. L'aide de l'IA pour écrire. Et l'accès vocal à votre entreprise depuis votre téléphone.
+Votre entreprise a son propre site professionnel, avec un blog et des pages de destination. La réservation adaptée à votre façon de fournir vos services. Les paiements par votre propre compte Stripe. Un CRM, un suivi commercial et des devis. Des e-mails sur votre propre domaine, avec une boîte partagée et l'e-mailing. La facturation et la comptabilité. Le suivi du temps. Les avis. Un portail client. L'aide de l'IA pour écrire. Et l'accès vocal à votre entreprise depuis votre téléphone.
 
 **Scene 6 — Tout est connecté dès le départ**
 *On screen: a booking flows into a contact, a payment, an invoice and the accounts, in one smooth line.*
