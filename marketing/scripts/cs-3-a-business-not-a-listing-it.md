@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-it"
 doc-id: "mb-7219a9be"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Script — CS-3 A Business, Not a Listing (Italian)
 
@@ -48,12 +48,12 @@ I tuoi vicini nell'elenco sono i tuoi concorrenti, e il portale vi mostra fianco
 
 Ma tu non sei un annuncio. Sei un'attività, con il tuo nome, il tuo modo di lavorare e le tue ragioni per fare ciò che fai.
 
-Mybizz CS ti dà gli strumenti per presentarti e lavorare come tale.
+Mybizz-CS ti dà gli strumenti per presentarti e lavorare come tale.
 
 **Scene 5 — Il tuo sito**
 *On screen: a clean, professional website with the business's own name, colours and services.*
 
-Con Mybizz CS, la tua attività ha il suo sito professionale, sul suo dominio. Scegli una home page e dei modelli di pagina, aggiungi i tuoi colori e descrivi i tuoi servizi come preferisci.
+Con Mybizz-CS, la tua attività ha il suo sito professionale, sul suo dominio. Scegli una home page e dei modelli di pagina, aggiungi i tuoi colori e descrivi i tuoi servizi come preferisci.
 
 C'è un blog per condividere ciò che sai, e landing page per le tue campagne. I clienti che arrivano vedono solo te. Nessun concorrente accanto. Nessun elenco da scorrere.
 
@@ -62,7 +62,7 @@ C'è un blog per condividere ciò che sai, e landing page per le tue campagne. I
 
 I clienti prenotano direttamente sul tuo sito, nel tuo percorso di prenotazione, con il tuo marchio.
 
-Mybizz CS gestisce le prenotazioni nel modo in cui lavori davvero: appuntamenti in presenza o online, sessioni di gruppo, pacchetti, o lavori a prezzo fisso ordinati e consegnati online. I clienti possono pagare alla prenotazione, versare un acconto, pagare il giorno stesso o ricevere una fattura, tramite i tuo account Stripe.
+Mybizz-CS gestisce le prenotazioni nel modo in cui lavori davvero: appuntamenti in presenza o online, sessioni di gruppo, pacchetti, o lavori a prezzo fisso ordinati e consegnati online. I clienti possono pagare alla prenotazione, versare un acconto, pagare il giorno stesso o ricevere una fattura, tramite i tuo account Stripe.
 
 E non c'è nessuna commissione sulle tue prenotazioni o sui tuoi pagamenti.
 
@@ -93,7 +93,7 @@ I clienti giusti leggono e riconoscono che sei la persona che cercavano. Questo 
 **Scene 11 — Ogni modo in cui lavori**
 *On screen: four icons: in person, online, group session, delivered work.*
 
-I tuoi servizi non devono entrare nel modello di qualcun altro. Mybizz CS è costruito per il modo in cui lavorano davvero le attività di consulenza e di servizi: sessioni nel tuo studio o dal cliente, incontri online, corsi di gruppo e workshop, pacchetti di sessioni, e lavori ordinati, pagati e consegnati senza alcun appuntamento.
+I tuoi servizi non devono entrare nel modello di qualcun altro. Mybizz-CS è costruito per il modo in cui lavorano davvero le attività di consulenza e di servizi: sessioni nel tuo studio o dal cliente, incontri online, corsi di gruppo e workshop, pacchetti di sessioni, e lavori ordinati, pagati e consegnati senza alcun appuntamento.
 
 **Scene 12 — I tuoi colori, il tuo dominio**
 *On screen: the business's website, emails and invoices all showing the same colours and logo.*
@@ -115,7 +115,7 @@ La prima impressione conta, e ne hai una sola.
 **Scene 15 — Competi alle tue condizioni**
 *On screen: the business's own website standing alone, beside the brand statement.*
 
-Su un portale, sei uno tra centinaia. Su Mybizz CS, sei un'attività, con il tuo sito, il tuo marchio, le tue prenotazioni e i tuoi clienti.
+Su un portale, sei uno tra centinaia. Su Mybizz-CS, sei un'attività, con il tuo sito, il tuo marchio, le tue prenotazioni e i tuoi clienti.
 
 Competi alle tue condizioni.
 

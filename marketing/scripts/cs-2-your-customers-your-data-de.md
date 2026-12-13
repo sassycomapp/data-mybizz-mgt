@@ -1,7 +1,7 @@
 ---
 title: "cs-2-your-customers-your-data-de"
 doc-id: "mb-690e0474"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-2 Your Customers, Your Data (German)
 
@@ -51,14 +51,14 @@ Auf einem Portal bleiben Ihre Kunden zurück, wenn Sie gehen. Die Menschen, die 
 **Scene 5 — Eine andere Vorstellung von Eigentum**
 *On screen: the customer list inside a box labelled with the business's own name.*
 
-Mybizz CS geht von einer anderen Idee aus. Ihr Unternehmen, Ihre Kunden, Ihre Daten. Niemandes sonst.
+Mybizz-CS geht von einer anderen Idee aus. Ihr Unternehmen, Ihre Kunden, Ihre Daten. Niemandes sonst.
 
-Mybizz CS ist kein Portal. Es listet Sie nicht neben Ihren Mitbewerbern. Es nimmt keine Provision auf Ihre Buchungen oder Zahlungen. Und es behält Ihre Kundenbeziehungen nicht.
+Mybizz-CS ist kein Portal. Es listet Sie nicht neben Ihren Mitbewerbern. Es nimmt keine Provision auf Ihre Buchungen oder Zahlungen. Und es behält Ihre Kundenbeziehungen nicht.
 
 **Scene 6 — Privat von Grund auf**
 *On screen: one separate house per business, each with its own lock.*
 
-Jedes Unternehmen auf Mybizz CS bekommt eine eigene private Instanz, mit eigener Datenbank, auf eigener Domain. Ihre Kundendatenbank wird nicht mit anderen Unternehmen geteilt und nicht in ein großes gemeinsames System gekippt.
+Jedes Unternehmen auf Mybizz-CS bekommt eine eigene private Instanz, mit eigener Datenbank, auf eigener Domain. Ihre Kundendatenbank wird nicht mit anderen Unternehmen geteilt und nicht in ein großes gemeinsames System gekippt.
 
 Ihre Kunden buchen auf Ihrer Website, unter Ihrem Namen. Ihre Daten landen in Ihrer Datenbank. Ihr Verlauf wächst in Ihrem CRM.
 
@@ -74,7 +74,7 @@ Und Sie können alle Ihre Daten exportieren, wann immer Sie wollen, ohne jemande
 
 Das heißt, Ihre Kundenliste gehört Ihnen am ersten Tag und am letzten.
 
-Wenn Sie Mybizz CS je verlassen wollen, nehmen Sie sie mit. Ihre Kunden, Ihren Verlauf, Ihre Sicherungen. Niemand sonst hat eine Kopie, und niemand kann sie Ihnen vorenthalten.
+Wenn Sie Mybizz-CS je verlassen wollen, nehmen Sie sie mit. Ihre Kunden, Ihren Verlauf, Ihre Sicherungen. Niemand sonst hat eine Kopie, und niemand kann sie Ihnen vorenthalten.
 
 **Scene 9 — Etwas aufbauen, das bleibt**
 *On screen: a growing customer list turning into repeat bookings and referrals.*
@@ -102,7 +102,7 @@ Jeder Kunde, der direkt bucht, ist eine Beziehung mehr, die Ihnen gehört. Mit d
 **Scene 12 — Ihre eigene E-Mail-Liste**
 *On screen: a newsletter sent from the business's own domain to its own customers.*
 
-Ihre Kundenliste zu besitzen heißt auch, selbst mit Ihren Kunden sprechen zu können. Mybizz CS enthält E-Mail-Marketing, gesendet von Ihrer eigenen Domain, an Ihre eigenen Kunden, mit deren Einwilligung.
+Ihre Kundenliste zu besitzen heißt auch, selbst mit Ihren Kunden sprechen zu können. Mybizz-CS enthält E-Mail-Marketing, gesendet von Ihrer eigenen Domain, an Ihre eigenen Kunden, mit deren Einwilligung.
 
 Sie können Neuigkeiten teilen, eine neue Leistung anbieten oder einfach daran erinnern, dass es Sie gibt. Kein Portal entscheidet, ob Ihre Nachricht gesehen wird.
 
@@ -125,7 +125,7 @@ Das ist eine bessere Erfahrung für sie, und eine klarere Beziehung für Sie.
 
 Ein Portal kann ein guter Start sein. Aber ein Unternehmen verdient es, seine Kunden zu besitzen.
 
-Mit Mybizz CS gehören sie Ihnen ab der ersten Buchung, und das bleibt so.
+Mit Mybizz-CS gehören sie Ihnen ab der ersten Buchung, und das bleibt so.
 
 Eine Plattform. Ein Preis. Ihre Kunden. Ihre Daten.
 

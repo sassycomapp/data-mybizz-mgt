@@ -1,7 +1,7 @@
 ---
 title: "youtube-config"
 doc-id: "mb-4f904dc3"
-updated: "2026-12-03"
+updated: "2026-12-13"
 ---
 # YouTube — Configuration
 
@@ -28,5 +28,5 @@ The state of the Mybizz YouTube channel. The procedures are in [[[data-mybizz-mg
 Set in YouTube Studio, Settings, Channel, Basic info, Keywords:
 
 ```
-Mybizz, Mybizz FDA, Mybizz CS, mybizz.live, AI front desk, AI receptionist, small business software, online booking system, booking software, appointment booking, customer enquiries, CRM for small business, email marketing, invoicing software, all-in-one business platform, business website, service business, consultants, own your customer data, small business tips
+Mybizz, Mybizz-FDA, Mybizz-CS, mybizz.live, AI front desk, AI receptionist, small business software, online booking system, booking software, appointment booking, customer enquiries, CRM for small business, email marketing, invoicing software, all-in-one business platform, business website, service business, consultants, own your customer data, small business tips
 ```

@@ -1,7 +1,7 @@
 ---
 title: "fda-4-your-data-your-storage-de"
 doc-id: "mb-ae2f21e2"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-4 Your Data, Your Storage (German)
 
@@ -41,7 +41,7 @@ So fühlt es sich an, festzusitzen. Sie bleiben, nicht weil das Werkzeug richtig
 **Scene 3 — Eine andere Vereinbarung**
 *On screen: the list moving into a box labelled with the business's own name.*
 
-Mybizz FDA, der Mybizz Front Desk Assistant, beruht auf einer anderen Vereinbarung. Ihre Daten liegen in Ihrem eigenen Speicherkonto, nicht in dem von Mybizz.
+Mybizz-FDA, der Mybizz Front Desk Assistant, beruht auf einer anderen Vereinbarung. Ihre Daten liegen in Ihrem eigenen Speicherkonto, nicht in dem von Mybizz.
 
 Bei der Anmeldung eröffnen Sie Ihr eigenes kostenloses Speicherkonto bei Cloudflare, einem großen, etablierten Internetunternehmen. Sie schalten dessen Speicherdienst ein und geben Mybizz eingeschränkten Zugriff. Mybizz legt dann einen privaten Speicherbereich für Ihr Unternehmen an, mit einem Schlüssel, der diesen Bereich öffnet und sonst nichts.
 
@@ -69,7 +69,7 @@ Sie können alle Ihre Daten jederzeit exportieren. Nicht nur, wenn Sie gehen, un
 **Scene 7 — Gehen, wann Sie wollen**
 *On screen: a door opening; the business walks out carrying its list.*
 
-Und wenn Mybizz FDA eines Tages nicht mehr das Richtige für Sie ist, können Sie gehen. Es gibt keinen Vertrag. Sie zahlen monatlich.
+Und wenn Mybizz-FDA eines Tages nicht mehr das Richtige für Sie ist, können Sie gehen. Es gibt keinen Vertrag. Sie zahlen monatlich.
 
 Wenn Sie gehen, bleibt Ihr Speicherkonto bei Ihnen, denn es war immer Ihres. Ihre nächtlichen Sicherungen liegen darin. Ihr Verlauf liegt darin. Niemand muss Ihnen etwas zurückgeben, denn es war nie aus Ihrer Hand.
 
@@ -120,7 +120,7 @@ Ab dann laufen die Sicherungen von selbst. Sie müssen an nichts denken.
 
 Der beste Grund, bei einem Dienst zu bleiben, ist, dass er sich seinen Platz immer wieder verdient, nicht, dass Gehen zu schwer ist.
 
-Mit Mybizz FDA liegen Ihre Kunden, Ihr Verlauf und Ihre Sicherungen in Ihrem eigenen Speicher, unter Ihrem eigenen Namen, vom ersten bis zum letzten Tag.
+Mit Mybizz-FDA liegen Ihre Kunden, Ihr Verlauf und Ihre Sicherungen in Ihrem eigenen Speicher, unter Ihrem eigenen Namen, vom ersten bis zum letzten Tag.
 
 Ihre Kunden. Ihre Daten.
 

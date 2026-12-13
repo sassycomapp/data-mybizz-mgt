@@ -1,7 +1,7 @@
 ---
 title: "social-media-config"
 doc-id: "mb-6f585d24"
-updated: "2026-12-04"
+updated: "2026-12-13"
 ---
 # Social Media — Configuration
 
@@ -23,7 +23,7 @@ Creation status of each account is recorded on the Plan sheet of `marketing-plan
 
 | Name | Used for |
 |---|---|
-| Mybizz | The brand: every brand channel, the logo, and the products Mybizz CS and Mybizz FDA |
+| Mybizz | The brand: every brand channel, the logo, and the products Mybizz-CS and Mybizz-FDA |
 | Mybizz-Live | The company: the LinkedIn Page, the UK registration, Paddle, invoices and legal policies |
 | mybizzlive | Every handle and username |
 

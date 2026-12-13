@@ -1,7 +1,7 @@
 ---
 title: "fda-4-your-data-your-storage-es"
 doc-id: "mb-a872011c"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-4 Your Data, Your Storage (Spanish)
 
@@ -41,7 +41,7 @@ Eso es estar atrapado. Te quedas, no porque la herramienta sea la adecuada, sino
 **Scene 3 — Un acuerdo diferente**
 *On screen: the list moving into a box labelled with the business's own name.*
 
-Mybizz FDA, el Mybizz Front Desk Assistant, se basa en un acuerdo diferente. Tus datos se guardan en tu propia cuenta de almacenamiento, no en la de Mybizz.
+Mybizz-FDA, el Mybizz Front Desk Assistant, se basa en un acuerdo diferente. Tus datos se guardan en tu propia cuenta de almacenamiento, no en la de Mybizz.
 
 Al darte de alta, abres tu propia cuenta de almacenamiento gratuita en Cloudflare, una gran empresa de internet, bien consolidada. Activas su servicio de almacenamiento y das a Mybizz un acceso limitado. Mybizz crea entonces un espacio privado para tu empresa, con una llave que abre ese espacio y nada más.
 
@@ -69,7 +69,7 @@ Puedes exportar todos tus datos en cualquier momento. No solo cuando te vas, y s
 **Scene 7 — Vete cuando quieras**
 *On screen: a door opening; the business walks out carrying its list.*
 
-Y si algún día Mybizz FDA deja de ser lo adecuado para ti, puedes irte. No hay contrato. Pagas mes a mes.
+Y si algún día Mybizz-FDA deja de ser lo adecuado para ti, puedes irte. No hay contrato. Pagas mes a mes.
 
 Cuando te vas, tu cuenta de almacenamiento se queda contigo, porque siempre fue tuya. Ahí están tus copias de cada noche. Ahí está tu historial. Nadie tiene que devolverte nada, porque nunca salió de tus manos.
 
@@ -120,7 +120,7 @@ A partir de ahí, las copias de seguridad se hacen solas. No tienes que acordart
 
 La mejor razón para quedarse con un servicio es que siga ganándose su sitio, no que irse sea demasiado difícil.
 
-Con Mybizz FDA, tus clientes, tu historial y tus copias de seguridad viven en tu propio almacenamiento, a tu nombre, desde el primer día hasta el último.
+Con Mybizz-FDA, tus clientes, tu historial y tus copias de seguridad viven en tu propio almacenamiento, a tu nombre, desde el primer día hasta el último.
 
 Tus clientes. Tus datos.
 

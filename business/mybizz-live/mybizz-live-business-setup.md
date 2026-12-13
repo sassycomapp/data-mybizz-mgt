@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-business-setup"
 doc-id: "mb-2119df24"
-updated: "2026-11-19"
+updated: "2026-12-13"
 ---
 # Mybizz-Live Business Setup
 
@@ -46,11 +46,11 @@ The package costs about £60 a year. It keeps David's home address off the publi
 |---|---|
 | Before Month 1 | Cyber Essentials and the business insurance, as `mybizz-live-budget.xlsx` sets out |
 | Month 1 | Mybizz goes live, trading as David's sole proprietorship, and takes its first paying client |
-| When Mybizz FDA's income reaches the cash reserve set in `mybizz-live-budget.xlsx` | Steps 1 to 3 of section 4: name check, address package, identity verification |
+| When Mybizz-FDA's income reaches the cash reserve set in `mybizz-live-budget.xlsx` | Steps 1 to 3 of section 4: name check, address package, identity verification |
 | The month after steps 1 to 3 | Step 4: the company is registered |
 | The month after registration | Steps 5 to 12: bank, tax registrations, ICO fee, FreeAgent, Paddle |
 
-Mybizz-Live Ltd is registered once Mybizz FDA's income reaches the cash reserve, because registering earlier only starts the company's fixed costs earlier. Paddle and every legal text then move to Mybizz-Live Ltd.
+Mybizz-Live Ltd is registered once Mybizz-FDA's income reaches the cash reserve, because registering earlier only starts the company's fixed costs earlier. Paddle and every legal text then move to Mybizz-Live Ltd.
 
 ## 4. Setup Checklist
 
@@ -88,7 +88,7 @@ Paddle carries the work and the legal liability for sales taxes in every country
 | Handles fraud checks, chargebacks and failed payment retries | |
 | Pays Mybizz-Live Ltd each month, less Paddle's fee | |
 
-Paddle's fee is 5% of each payment plus £0.38 per payment: £2.63 on each £45 Mybizz FDA payment, £6.33 on each £119 Mybizz CS monthly payment and £59.88 on each £1,190 Mybizz CS annual payment.
+Paddle's fee is 5% of each payment plus £0.38 per payment: £2.63 on each £45 Mybizz-FDA payment, £6.33 on each £119 Mybizz-CS monthly payment and £59.88 on each £1,190 Mybizz-CS annual payment.
 
 ### What the client sees
 
@@ -106,7 +106,7 @@ These steps make up step 11 of section 4.
 | 2 | Create the Paddle seller account for Mybizz-Live Ltd with the company number, registered office, VAT number and David's identity. |
 | 3 | Add and verify `mybizz.live` as the domain allowed to open the checkout. |
 | 4 | Set the payout account to the Wise GBP account, with payouts in GBP. |
-| 5 | Create the Mybizz FDA subscription at £45 a month, with the fixed local prices in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 7. Create the Mybizz CS subscription with two prices, £119 a month and £1,190 a year, and assisted setup as a one-off price of £119, each with the fixed local prices in the other currencies of the billing specification. |
+| 5 | Create the Mybizz-FDA subscription at £45 a month, with the fixed local prices in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 7. Create the Mybizz-CS subscription with two prices, £119 a month and £1,190 a year, and assisted setup as a one-off price of £119, each with the fixed local prices in the other currencies of the billing specification. |
 | 6 | Brand the checkout and the receipts with the Mybizz logo and colours. |
 | 7 | Point Paddle's notifications (webhooks) at App 5, which acts on each new subscription, renewal, failed payment and cancellation, including suspension on day 7 and exit on day 37 after a failed payment, and applies each referral credit as a discount on the referring client's next annual renewal. |
 | 8 | Make one test purchase in Paddle's test environment, and check that App 5 records it and that the receipt arrives. |
@@ -130,7 +130,7 @@ The year end is the last day of the month in which the company was registered, s
 
 ## 7. How Money Flows
 
-1. A client pays Paddle £45 a month for Mybizz FDA, or £119 a month or £1,190 a year for Mybizz CS. Paddle charges the client any sales tax due.
+1. A client pays Paddle £45 a month for Mybizz-FDA, or £119 a month or £1,190 a year for Mybizz-CS. Paddle charges the client any sales tax due.
 2. Paddle pays out to the Wise GBP account, less Paddle's fee. The payout carries no VAT, because Paddle accounts for the VAT itself.
 3. Wise sends each transaction to FreeAgent through the bank feed.
 4. Suppliers are paid from the Wise account. With the VAT number on each supplier account, overseas suppliers charge no VAT, and VAT charged by UK suppliers is reclaimed on the quarterly VAT return.

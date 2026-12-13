@@ -1,7 +1,7 @@
 ---
 title: "fda-1-the-five-minute-rule"
 doc-id: "mb-826ba7a1"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-1 The Five-Minute Rule
 
@@ -64,7 +64,7 @@ A reply like that, sent quickly, tells the customer something important: this bu
 **Scene 6 — An AI front desk that replies in your voice**
 *On screen: the Mybizz logo; an enquiry flows in, a draft reply appears beside it.*
 
-This is the job Mybizz FDA, the Mybizz Front Desk Assistant, was built for.
+This is the job Mybizz-FDA, the Mybizz Front Desk Assistant, was built for.
 
 It watches your email, your website form, your webchat and your text messages. When an enquiry arrives, your AI front desk reads it, works out what the customer needs, and drafts a reply in your voice, using only the facts you've given it: your services, your saved replies, your answers to common questions.
 
@@ -89,7 +89,7 @@ Your AI front desk can send one short, polite follow-up on the same conversation
 **Scene 9 — Knowing how fast you really are**
 *On screen: three simple figures: answered within 5, 15 and 60 minutes.*
 
-Most businesses don't actually know how quickly they reply. Mybizz FDA shows you. You can see how many enquiries were answered within five, fifteen and sixty minutes, how many became meetings, and which channels they came from.
+Most businesses don't actually know how quickly they reply. Mybizz-FDA shows you. You can see how many enquiries were answered within five, fifteen and sixty minutes, how many became meetings, and which channels they came from.
 
 When you can see your speed, you can improve it. And when your speed improves, more enquiries turn into conversations.
 
@@ -122,5 +122,5 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- Channels named are email, website form, webchat and text messages; WhatsApp is not named, because the WhatsApp channel stays switched off until Mybizz-Live Ltd is registered (Mybizz FDA concept F-08).
+- Channels named are email, website form, webchat and text messages; WhatsApp is not named, because the WhatsApp channel stays switched off until Mybizz-Live Ltd is registered (Mybizz-FDA concept F-08).
 - The script states no statistics about response times; the "five-minute rule" is presented as customer behaviour, not as research.

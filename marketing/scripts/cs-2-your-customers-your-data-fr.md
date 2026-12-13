@@ -1,7 +1,7 @@
 ---
 title: "cs-2-your-customers-your-data-fr"
 doc-id: "mb-9abd2bdf"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-2 Your Customers, Your Data (French)
 
@@ -51,14 +51,14 @@ Sur une plateforme, quand vous partez, vos clients restent. Les personnes que vo
 **Scene 5 — Une autre idée de la propriété**
 *On screen: the customer list inside a box labelled with the business's own name.*
 
-Mybizz CS part d'une autre idée. Votre entreprise, vos clients, vos données. Ceux de personne d'autre.
+Mybizz-CS part d'une autre idée. Votre entreprise, vos clients, vos données. Ceux de personne d'autre.
 
-Mybizz CS n'est pas une plateforme de mise en relation. Il ne vous affiche pas à côté de vos concurrents. Il ne prend pas de commission sur vos réservations ni sur vos paiements. Et il ne garde pas vos relations clients.
+Mybizz-CS n'est pas une plateforme de mise en relation. Il ne vous affiche pas à côté de vos concurrents. Il ne prend pas de commission sur vos réservations ni sur vos paiements. Et il ne garde pas vos relations clients.
 
 **Scene 6 — Privé dès la conception**
 *On screen: one separate house per business, each with its own lock.*
 
-Chaque entreprise sur Mybizz CS a sa propre instance privée, avec sa propre base de données, sur son propre domaine. Votre base clients n'est pas partagée avec d'autres entreprises, ni regroupée dans un grand système commun.
+Chaque entreprise sur Mybizz-CS a sa propre instance privée, avec sa propre base de données, sur son propre domaine. Votre base clients n'est pas partagée avec d'autres entreprises, ni regroupée dans un grand système commun.
 
 Vos clients réservent sur votre site, sous votre nom. Leurs coordonnées vont dans votre base de données. Leur historique se construit dans votre CRM.
 
@@ -74,7 +74,7 @@ Et vous pouvez exporter toutes vos données quand vous le voulez, sans rien dema
 
 Votre liste de clients est donc à vous, le premier jour comme le dernier.
 
-Si un jour vous décidez de quitter Mybizz CS, vous l'emportez. Vos clients, votre historique, vos sauvegardes. Personne d'autre n'en a de copie, et personne ne peut vous la retenir.
+Si un jour vous décidez de quitter Mybizz-CS, vous l'emportez. Vos clients, votre historique, vos sauvegardes. Personne d'autre n'en a de copie, et personne ne peut vous la retenir.
 
 **Scene 9 — Construire quelque chose qui dure**
 *On screen: a growing customer list turning into repeat bookings and referrals.*
@@ -102,7 +102,7 @@ Chaque client qui réserve directement est une relation de plus qui vous apparti
 **Scene 12 — Votre propre liste d'e-mails**
 *On screen: a newsletter sent from the business's own domain to its own customers.*
 
-Posséder votre liste de clients, c'est aussi pouvoir leur parler vous-même. Mybizz CS inclut l'e-mailing, envoyé depuis votre propre domaine, à vos propres clients, avec leur accord.
+Posséder votre liste de clients, c'est aussi pouvoir leur parler vous-même. Mybizz-CS inclut l'e-mailing, envoyé depuis votre propre domaine, à vos propres clients, avec leur accord.
 
 Vous pouvez partager des nouvelles, proposer un nouveau service, ou simplement rappeler que vous êtes là. Aucune plateforme ne décide si votre message sera vu.
 
@@ -125,7 +125,7 @@ C'est une meilleure expérience pour eux, et une relation plus claire pour vous.
 
 Une plateforme peut être un bon moyen de démarrer. Mais une entreprise mérite de posséder ses clients.
 
-Avec Mybizz CS, ils sont à vous dès la première réservation, et ils le restent.
+Avec Mybizz-CS, ils sont à vous dès la première réservation, et ils le restent.
 
 Une plateforme. Un prix. Vos clients. Vos données.
 

@@ -1,7 +1,7 @@
 ---
 title: "cs-2-your-customers-your-data-es"
 doc-id: "mb-b9655280"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-2 Your Customers, Your Data (Spanish)
 
@@ -51,14 +51,14 @@ En una plataforma, cuando te vas, tus clientes se quedan. Las personas a las que
 **Scene 5 — Otra idea de la propiedad**
 *On screen: the customer list inside a box labelled with the business's own name.*
 
-Mybizz CS parte de otra idea. Tu empresa, tus clientes, tus datos. De nadie más.
+Mybizz-CS parte de otra idea. Tu empresa, tus clientes, tus datos. De nadie más.
 
-Mybizz CS no es una plataforma de reservas. No te pone al lado de tu competencia. No cobra comisión por tus reservas ni por tus pagos. Y no se queda con tus relaciones con los clientes.
+Mybizz-CS no es una plataforma de reservas. No te pone al lado de tu competencia. No cobra comisión por tus reservas ni por tus pagos. Y no se queda con tus relaciones con los clientes.
 
 **Scene 6 — Privado desde el diseño**
 *On screen: one separate house per business, each with its own lock.*
 
-Cada empresa en Mybizz CS tiene su propia instancia privada, con su propia base de datos, en su propio dominio. Tu base de clientes no se comparte con otras empresas ni se junta en un gran sistema común.
+Cada empresa en Mybizz-CS tiene su propia instancia privada, con su propia base de datos, en su propio dominio. Tu base de clientes no se comparte con otras empresas ni se junta en un gran sistema común.
 
 Tus clientes reservan en tu web, con tu nombre. Sus datos van a tu base de datos. Su historial se construye en tu CRM.
 
@@ -74,7 +74,7 @@ Y puedes exportar todos tus datos cuando quieras, sin pedírselo a nadie.
 
 Eso significa que tu lista de clientes es tuya el primer día y el último.
 
-Si algún día decides dejar Mybizz CS, te la llevas. Tus clientes, tu historial, tus copias de seguridad. Nadie más tiene una copia, y nadie puede quedársela.
+Si algún día decides dejar Mybizz-CS, te la llevas. Tus clientes, tu historial, tus copias de seguridad. Nadie más tiene una copia, y nadie puede quedársela.
 
 **Scene 9 — Construir algo que dure**
 *On screen: a growing customer list turning into repeat bookings and referrals.*
@@ -102,7 +102,7 @@ Cada cliente que reserva directamente es una relación más que es tuya. Con el 
 **Scene 12 — Tu propia lista de correo**
 *On screen: a newsletter sent from the business's own domain to its own customers.*
 
-Tener tu lista de clientes también significa poder hablar con ellos tú mismo. Mybizz CS incluye email marketing, enviado desde tu propio dominio, a tus propios clientes, con su permiso.
+Tener tu lista de clientes también significa poder hablar con ellos tú mismo. Mybizz-CS incluye email marketing, enviado desde tu propio dominio, a tus propios clientes, con su permiso.
 
 Puedes compartir novedades, ofrecer un servicio nuevo o simplemente recordarles que estás ahí. Ninguna plataforma decide si tu mensaje se ve.
 
@@ -125,7 +125,7 @@ Es una mejor experiencia para ellos, y una relación más clara para ti.
 
 Una plataforma puede ser una forma útil de empezar. Pero un negocio merece ser dueño de sus clientes.
 
-Con Mybizz CS, son tuyos desde la primera reserva, y siguen siéndolo.
+Con Mybizz-CS, son tuyos desde la primera reserva, y siguen siéndolo.
 
 Una plataforma. Un precio. Tus clientes. Tus datos.
 

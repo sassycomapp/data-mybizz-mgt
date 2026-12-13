@@ -1,17 +1,17 @@
 ---
 title: "mybizz-live-launch-and-banking-guide"
-updated: "2026-11-19"
+updated: "2026-12-13"
 doc-id: "mb-c48c9917"
 ---
 # Mybizz-Live — Launch and Banking Guide (Sole Proprietor to Mybizz-Live Ltd)
 
-**Purpose:** A practical reference explaining how to legally sell **Mybizz FDA** globally from South Africa as a sole proprietor, pass **Paddle** verification, handle **Wise** banking, and stay compliant with **SARS** and **SARB** before incorporating **Mybizz-Live Ltd** in the UK.
+**Purpose:** A practical reference explaining how to legally sell **Mybizz-FDA** globally from South Africa as a sole proprietor, pass **Paddle** verification, handle **Wise** banking, and stay compliant with **SARS** and **SARB** before incorporating **Mybizz-Live Ltd** in the UK.
 
 ---
 
 ## 1. Trading Status: South African Sole Proprietor
 
-You do **not** need a UK Limited Company (`Mybizz-Live Ltd`) or a South African CIPC `(Pty) Ltd` to launch Mybizz FDA in Month 1.
+You do **not** need a UK Limited Company (`Mybizz-Live Ltd`) or a South African CIPC `(Pty) Ltd` to launch Mybizz-FDA in Month 1.
 
 - **How You Trade:** You trade in your personal capacity as a **Sole Proprietor** under your own legal name or trading name: **`[Your Full Name] trading as Mybizz`**.
 - **Contracting Party:** Until `Mybizz-Live Ltd` is incorporated in the UK, your website Terms of Service, Privacy Policy, and Paddle account must state your own full legal name and South African residential/business address. Never list an unincorporated `Ltd` name on legal contracts or Paddle applications.
@@ -23,7 +23,7 @@ You do **not** need a UK Limited Company (`Mybizz-Live Ltd`) or a South African 
 Paddle fully supports South African individuals selling software globally.
 
 ### What Paddle Requires for Approval
-1. **Live Website (`mybizz.live` or dedicated product subdomain):** Must clearly describe what Mybizz FDA does, display the price (**£45/month**), and include working footer links to the **Terms of Service**, **Acceptable Use Policy**, **Privacy Policy**, **Data Processing Agreement** and **Cancellation and Refund Policy**.
+1. **Live Website (`mybizz.live` or dedicated product subdomain):** Must clearly describe what Mybizz-FDA does, display the price (**£45/month**), and include working footer links to the **Terms of Service**, **Acceptable Use Policy**, **Privacy Policy**, **Data Processing Agreement** and **Cancellation and Refund Policy**.
 2. **Identity & Address Verification (KYC):**
    - Clear copy of your valid **South African Smart ID Card** or **South African Passport**.
    - Recent **Proof of Residential Address** in South Africa (utility bill, municipal rates bill, or bank statement dated within the last 3 months).
@@ -31,7 +31,7 @@ Paddle fully supports South African individuals selling software globally.
 
 ### How Paddle Handles Global Sales Tax
 - Paddle acts as your **Merchant of Record (MoR)**.
-- When a consultant in the UK, US, Canada, or EU buys Mybizz FDA, Paddle automatically calculates, collects, and remits UK VAT (20%), EU VAT, or US/Canadian sales tax.
+- When a consultant in the UK, US, Canada, or EU buys Mybizz-FDA, Paddle automatically calculates, collects, and remits UK VAT (20%), EU VAT, or US/Canadian sales tax.
 - **You do not register for UK VAT** while trading as a South African sole proprietor.
 
 ---
@@ -69,11 +69,11 @@ You **can** open a **Wise Personal Account** right now as a South African reside
 
 ## 5. Transitioning Later to Mybizz-Live Ltd (UK)
 
-Once Mybizz FDA sales build the cash reserve set out in `mybizz-live-budget.xlsx` and you are ready to incorporate **Mybizz-Live Ltd** in the UK:
+Once Mybizz-FDA sales build the cash reserve set out in `mybizz-live-budget.xlsx` and you are ready to incorporate **Mybizz-Live Ltd** in the UK:
 
 1. **Incorporate in the UK:** Register `Mybizz-Live Ltd` by the setup checklist in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-setup]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-setup.md) section 4.
 2. **Open Wise Business (UK):** Register Wise Business using your UK Certificate of Incorporation to get full UK GBP, EU EUR, and US USD business banking details.
 3. **Create a New Paddle Business Account:** Paddle requires a separate seller account when switching from a Sole Proprietor to a Limited Company. Verify `Mybizz-Live Ltd` on Paddle and point new checkouts to the UK company account.
 4. **Re-issue the legal texts:** publish the Terms of Service, Privacy Policy, Data Processing Agreement and other texts in the name of Mybizz-Live Ltd.
-5. **Meta Tech Provider:** verify Mybizz-Live Ltd with Meta as a Tech Provider, then switch WhatsApp on for every Mybizz FDA client from the Mybizz management app.
+5. **Meta Tech Provider:** verify Mybizz-Live Ltd with Meta as a Tech Provider, then switch WhatsApp on for every Mybizz-FDA client from the Mybizz management app.
 6. **Cross-Border Tax Check (POEM Rule):** Because you live in South Africa while directing a UK company, consult a South African cross-border tax accountant once revenue scales so you stay compliant with both **HMRC (UK)** and **SARS "Place of Effective Management" (POEM)** rules.

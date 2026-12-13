@@ -1,7 +1,7 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk"
 doc-id: "mb-8d89e189"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk
 
@@ -62,7 +62,7 @@ Nobody notices, because there's no single place that would show it.
 **Scene 6 — One front desk instead**
 *On screen: the separate tools fold into one shape with the Mybizz logo.*
 
-Mybizz FDA, the Mybizz Front Desk Assistant, replaces that patchwork with one front desk.
+Mybizz-FDA, the Mybizz Front Desk Assistant, replaces that patchwork with one front desk.
 
 Your email, your website form, your webchat and your text messages all arrive in one place. Your AI front desk reads each enquiry, records the customer automatically, and drafts a reply in your voice from the facts you've given it. You approve it, and it goes back on the channel it came in on.
 
@@ -83,7 +83,7 @@ No spreadsheet to keep up to date. No copying between tools.
 **Scene 9 — One price, the whole team**
 *On screen: one price tag: £45 a month, every team member included.*
 
-And instead of several subscriptions that grow with your team, Mybizz FDA is one fixed price: £45 a month, with every team member included. No contract, no setup fee and no add-ons.
+And instead of several subscriptions that grow with your team, Mybizz-FDA is one fixed price: £45 a month, with every team member included. No contract, no setup fee and no add-ons.
 
 A few costs stay with you, because they're genuinely yours: the AI usage on your own AI account, the text messages on your own phone plan, and storage above the free allowance of your own storage account. You pay those directly, at cost, with no mark-up.
 
@@ -121,6 +121,6 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- Price and the costs outside it match Mybizz FDA concept section 7 (£45 a month; AI on the client's own OpenRouter key, SMS on the client's phone plan, R2 storage above Cloudflare's free tier).
+- Price and the costs outside it match Mybizz-FDA concept section 7 (£45 a month; AI on the client's own OpenRouter key, SMS on the client's phone plan, R2 storage above Cloudflare's free tier).
 - WhatsApp is not named, because the WhatsApp channel stays switched off until Mybizz-Live Ltd is registered (concept F-08).
 - No competitor is named and no competitor prices are stated.

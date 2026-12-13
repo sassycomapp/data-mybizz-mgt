@@ -1,7 +1,7 @@
 ---
 title: "mybizz-brand-profile"
 doc-id: "mb-100d7e3c"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Mybizz — Brand Profile
 
@@ -17,7 +17,7 @@ The brand of Mybizz and of each product: who Mybizz is, how each product speaks,
 | Brand | Mybizz |
 | Domain | mybizz.live |
 | Brand statement | One platform. One price. Your customers. Your data. |
-| Products | Mybizz Front Desk Assistant (Mybizz FDA), Mybizz CS, Mybizz Shop |
+| Products | Mybizz Front Desk Assistant (Mybizz-FDA), Mybizz-CS, Mybizz-Ecom |
 | Corporate colour | Professional Blue |
 
 **Domain.** The domain is the brand statement: *my business, live.* Online. Operational. Running. The .live TLD does functional work — it communicates that a business on Mybizz is active, present and open.
@@ -26,7 +26,7 @@ The brand of Mybizz and of each product: who Mybizz is, how each product speaks,
 
 ---
 
-## 2. Mybizz CS
+## 2. Mybizz-CS
 
 Facts: [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md). Design: [[[mb-3-cs-project-library:docs-local/design]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/DESIGN.md). Target customer and needs: the concept, section 4. Competition and the cost comparison: the concept, section 6.
 
@@ -34,19 +34,19 @@ Facts: [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-
 
 | Item | Value |
 |---|---|
-| Product | Mybizz CS |
+| Product | Mybizz-CS |
 | Category | A complete online business-management platform (SaaS) for consulting and service businesses |
 | Brand statement | One platform. One price. Your customers. Your data. |
 | Home market | The United Kingdom |
 | Corporate colour | Professional Blue |
 
-**One-line definition.** Mybizz CS is a complete, standalone online business platform that runs a consulting or service business's website, bookings, payments, clients, sales, email, invoicing, accounts and operations in one place.
+**One-line definition.** Mybizz-CS is a complete, standalone online business platform that runs a consulting or service business's website, bookings, payments, clients, sales, email, invoicing, accounts and operations in one place.
 
 ### 2.2 The problem
 
 A small consulting or service business that wants to operate professionally online buys and wires together five to seven separate tools: a website and hosting, a booking system, a payment gateway, a CRM, an email marketing platform and an invoicing tool. Each has its own subscription, learning curve and support.
 
-The five parts of the problem are in the concept, section 2. Mybizz CS answers all five with one connected platform at one monthly price, with no add-on fees.
+The five parts of the problem are in the concept, section 2. Mybizz-CS answers all five with one connected platform at one monthly price, with no add-on fees.
 
 ### 2.3 Brand Story
 
@@ -68,9 +68,9 @@ That story, "I built what I needed", is the brand's most durable asset. It is sp
 
 **Source:** `mb-3-cs-concept.md` §11.4; `DESIGN.md` Design Direction Summary
 
-Mybizz CS feels like a capable, calm, dependable business partner.
+Mybizz-CS feels like a capable, calm, dependable business partner.
 
-#### Mybizz CS is
+#### Mybizz-CS is
 
 - Clear
 - Professional
@@ -83,7 +83,7 @@ Mybizz CS feels like a capable, calm, dependable business partner.
 - Confident
 - Polished
 
-#### Mybizz CS is not
+#### Mybizz-CS is not
 
 - Playful or gimmicky
 - Flashy or decorative
@@ -98,7 +98,7 @@ Mybizz CS feels like a capable, calm, dependable business partner.
 
 **Source:** `mb-3-cs-concept.md` §11.4
 
-Mybizz CS speaks directly, honestly and with empathy.
+Mybizz-CS speaks directly, honestly and with empathy.
 
 #### Voice principles
 
@@ -113,7 +113,7 @@ Mybizz CS speaks directly, honestly and with empathy.
 
 **On fragmentation**
 
-> Most service businesses run their online operations across five or six separate tools. Mybizz CS replaces them with one connected platform.
+> Most service businesses run their online operations across five or six separate tools. Mybizz-CS replaces them with one connected platform.
 
 **On ownership**
 
@@ -139,15 +139,15 @@ Mybizz CS speaks directly, honestly and with empathy.
 
 #### Supporting messages
 
-**On fragmentation.** Most consulting and service businesses run their online operations across five or six separate tools. Each costs money and none of them talk to each other properly. Mybizz CS replaces all of them.
+**On fragmentation.** Most consulting and service businesses run their online operations across five or six separate tools. Each costs money and none of them talk to each other properly. Mybizz-CS replaces all of them.
 
-**On ownership.** Your business, your customers, your data, nobody else's. On a marketplace, your customers are the marketplace's customers. On Mybizz CS, your customer database belongs to you: structurally isolated, privately hosted, backed up to your own storage and reached only by you.
+**On ownership.** Your business, your customers, your data, nobody else's. On a marketplace, your customers are the marketplace's customers. On Mybizz-CS, your customer database belongs to you: structurally isolated, privately hosted, backed up to your own storage and reached only by you.
 
-**On identity.** You are not a listing; you are a business. On a marketplace you are one of hundreds in your area. On Mybizz CS you have your own website, brand, booking flow and customer database, and you compete on your own terms.
+**On identity.** You are not a listing; you are a business. On a marketplace you are one of hundreds in your area. On Mybizz-CS you have your own website, brand, booking flow and customer database, and you compete on your own terms.
 
-**On leaving.** On a marketplace, your customers stay behind when you leave. On Mybizz CS your customer list is yours on the first day and on the last. Take it anywhere; no one else has a copy.
+**On leaving.** On a marketplace, your customers stay behind when you leave. On Mybizz-CS your customer list is yours on the first day and on the last. Take it anywhere; no one else has a copy.
 
-**On pricing.** A website, a booking system, a CRM, email marketing, invoicing and an AI writer, bought separately for a team of six, cost over £240 a month, and every team member adds more. Mybizz CS is £119 a month for all of it and more, for the whole team, with email, accounts, AI and voice included. No contract, no add-ons.
+**On pricing.** A website, a booking system, a CRM, email marketing, invoicing and an AI writer, bought separately for a team of six, cost over £240 a month, and every team member adds more. Mybizz-CS is £119 a month for all of it and more, for the whole team, with email, accounts, AI and voice included. No contract, no add-ons.
 
 **On simplicity.** Set up your business once. Website, booking, payments, CRM, sales, email, invoicing and accounts, all connected and working in one place. Then run your business.
 
@@ -174,7 +174,7 @@ Mybizz CS speaks directly, honestly and with empathy.
 | Pre-computed dashboard data | Fast access to how the business is doing |
 | Demo apps before purchase | Transparency and less risk in buying |
 
-Mybizz CS is not a collection of features; it is a complete, dependable environment in which a business operates.
+Mybizz-CS is not a collection of features; it is a complete, dependable environment in which a business operates.
 
 #### Business requirements
 
@@ -194,13 +194,13 @@ Mybizz CS is not a collection of features; it is a complete, dependable environm
 | Prospects try the demo apps before paying | Confidence before purchase |
 | Clients are businesses in Mybizz's markets | A product, a price, a law and a language set built for those markets |
 
-Together these requirements carry the central promise: Mybizz CS gives a service business a complete, owned and professionally presented operating environment.
+Together these requirements carry the central promise: Mybizz-CS gives a service business a complete, owned and professionally presented operating environment.
 
 ### 2.8 Claims the Brand May Make
 
 **Source:** the concept, the architecture explainer and the business requirements document, as named in section 2.7.
 
-- Mybizz CS is a complete online business platform for consulting and service businesses.
+- Mybizz-CS is a complete online business platform for consulting and service businesses.
 - It combines the website, booking, payments, CRM, email, invoicing, accounts, content, analytics, AI and voice in one platform.
 - It serves solo practitioners and teams, with unlimited team members included.
 - It has one price, £119 a month or £1,190 a year, or the fixed local price, with no commission, add-on or markup on payment processing.
@@ -214,13 +214,13 @@ Together these requirements carry the central promise: Mybizz CS gives a service
 
 ### 2.9 Summary
 
-Mybizz CS is presented as a **complete, trustworthy and professionally designed business operating system** for consulting and service businesses, offered by Mybizz-Live Ltd, a UK company, to businesses in the United Kingdom, Europe and North America.
+Mybizz-CS is presented as a **complete, trustworthy and professionally designed business operating system** for consulting and service businesses, offered by Mybizz-Live Ltd, a UK company, to businesses in the United Kingdom, Europe and North America.
 
 The brand stresses ownership, simplicity, affordability, completeness and freedom from marketplaces. Visually it is clean, calm, credible and polished, with Professional Blue as Mybizz's corporate colour and every client's default palette, and Sophisticated Purple as the premium alternative for high-end consulting and coaching businesses.
 
 ### 2.10 Look
 
-Mybizz CS uses Professional Blue as its default palette and Roboto as its type family. Every client chooses its own palette. Everything else about the look is in [[[mb-3-cs-project-library:docs-local/design]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/DESIGN.md).
+Mybizz-CS uses Professional Blue as its default palette and Roboto as its type family. Every client chooses its own palette. Everything else about the look is in [[[mb-3-cs-project-library:docs-local/design]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/DESIGN.md).
 
 ### 2.11 Position and value proposition
 
@@ -228,11 +228,11 @@ Mybizz CS uses Professional Blue as its default palette and Roboto as its type f
 
 #### Position statement
 
-*Mybizz CS is the complete online business platform for consulting businesses and service businesses. One platform. One price. Your customers. Your data.*
+*Mybizz-CS is the complete online business platform for consulting businesses and service businesses. One platform. One price. Your customers. Your data.*
 
 #### Core value proposition
 
-Mybizz CS replaces fragmented tools and technical setup with one integrated, affordable platform on which a service business operates professionally, takes payments, manages its clients and owns its data.
+Mybizz-CS replaces fragmented tools and technical setup with one integrated, affordable platform on which a service business operates professionally, takes payments, manages its clients and owns its data.
 
 #### Primary benefit
 
@@ -261,7 +261,7 @@ Run the whole business from one platform.
 
 ---
 
-## 3. Mybizz FDA
+## 3. Mybizz-FDA
 
 Facts: [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md). Design: [[[mb-1-fda-project-library:docs-local/design]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/DESIGN.md).
 
@@ -269,15 +269,15 @@ Facts: [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-
 
 | Item | Value |
 |---|---|
-| Product | Mybizz FDA (Mybizz Front Desk Assistant) |
+| Product | Mybizz-FDA (Mybizz Front Desk Assistant) |
 | What it is | An AI front desk for consulting and service businesses |
 | Primary message | Never miss a qualified enquiry again. |
 | Billing | Paddle, as merchant of record |
 | Corporate colour | Professional Blue |
 
-**One-line definition:** Mybizz FDA answers every enquiry in the client's voice, books the meeting and follows up, on email, website, WhatsApp and SMS, with the client in control.
+**One-line definition:** Mybizz-FDA answers every enquiry in the client's voice, books the meeting and follows up, on email, website, WhatsApp and SMS, with the client in control.
 
-### 3.2 The Problem Mybizz FDA Solves
+### 3.2 The Problem Mybizz-FDA Solves
 
 - Enquiries arrive on several channels and wait hours for a reply, while the customer contacts a competitor.
 - The person who should answer is busy doing the work.
@@ -296,7 +296,7 @@ Facts: [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-
 
 Mybizz was built from lived operational experience. Before building software, the founder spent years setting up and running life-support operations at remote sites, from the Congo jungle to Antarctica. There, systems had to be simple, self-contained and dependable, because a missed message meant failure.
 
-Small service businesses lose work for the same reason: messages missed while the owner is busy. Mybizz FDA is the front desk that never misses one.
+Small service businesses lose work for the same reason: messages missed while the owner is busy. Mybizz-FDA is the front desk that never misses one.
 
 ### 3.5 Personality and Tone of Voice
 
@@ -316,7 +316,7 @@ Small service businesses lose work for the same reason: messages missed while th
 
 ### 3.7 Ownership and Trust Promises
 
-- Each client has its own copy of Mybizz FDA with its own database; no data is shared between clients.
+- Each client has its own copy of Mybizz-FDA with its own database; no data is shared between clients.
 - Hosted in the EU.
 - Nightly backups go to the client's own Cloudflare storage; the client keeps them when it leaves.
 - Month to month, no contract.
@@ -324,10 +324,10 @@ Small service businesses lose work for the same reason: messages missed while th
 
 ### 3.8 Look
 
-Mybizz FDA uses Professional Blue as its default palette and Roboto as its type family. Imagery: real working people and plain screenshots of the product; no stock robots or glowing AI imagery. Everything else about the look is in [[[mb-1-fda-project-library:docs-local/design]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/DESIGN.md).
+Mybizz-FDA uses Professional Blue as its default palette and Roboto as its type family. Imagery: real working people and plain screenshots of the product; no stock robots or glowing AI imagery. Everything else about the look is in [[[mb-1-fda-project-library:docs-local/design]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/DESIGN.md).
 
 ---
 
-## 4. Mybizz Shop
+## 4. Mybizz-Ecom
 
-Mybizz Shop has no brand profile yet, because its concept document is not written. The section is added when the concept exists.
+Mybizz-Ecom has no brand profile yet, because its concept document is not written. The section is added when the concept exists.

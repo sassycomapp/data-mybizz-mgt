@@ -2,7 +2,7 @@
 
 title: "developers-duties"
 doc-id: "mb-85e657ca"
-updated: "2026-12-10"
+updated: "2026-12-13"
 
 ---
 
@@ -83,3 +83,12 @@ The agent does these itself when the event happens, and gives the developer the 
 3. **When the Cyber Essentials certificate is issued (before 1 April 2027): add the Cyber Essentials statement and badge.**
    - Ask Claude to add the statement and the badge to the Mybizz marketing website and to the client service agreement of each business (`C:\dev\dev-mb-3-cs\mb-3-cs-project-library\legal-local\client-service-agreement.md` and the project template's copy), with the certificate number and its expiry date.
    - Why: the badge may only be shown once the certificate exists; its cost is in the budget (`C:\data-mybizz-mgt\business\mybizz-live\mybizz-live-budget.xlsx`).
+
+4. **Remove the stale `ANTHROPIC_API_KEY` export from the shell.**
+   - What: the memory-system diagnostic (2026-12-13, and since 2026-12-04) finds an old `ANTHROPIC_API_KEY` still exported in WSL. It overrides GBrain's own configured key, so each diagnostic run has to work around it.
+   - Ask Claude for a read-only command that shows where the export is set, without printing the key, then the fix you approve. Claude cannot read `~/.secrets` itself.
+   - Why: Claude Code must sign in with the Claude subscription, never with this key.
+
+5. **Clear the GBrain lint backlog on the `default` source.**
+   - What: the dream cycle reports 904 lint warnings on `project-library-global` (870 on 2026-12-04), growing slowly.
+   - Ask Claude to list the warning types and propose one batch fix for your approval.

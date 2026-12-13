@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-de"
 doc-id: "mb-feeb0ba6"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Script — CS-3 A Business, Not a Listing (German)
 
@@ -48,12 +48,12 @@ Ihre Nachbarn in der Liste sind Ihre Mitbewerber, und das Portal zeigt Sie neben
 
 Aber Sie sind kein Eintrag. Sie sind ein Unternehmen, mit eigenem Namen, eigener Arbeitsweise und eigenen Gründen für das, was Sie tun.
 
-Mybizz CS gibt Ihnen die Werkzeuge, um auch so aufzutreten und zu arbeiten.
+Mybizz-CS gibt Ihnen die Werkzeuge, um auch so aufzutreten und zu arbeiten.
 
 **Scene 5 — Ihre eigene Website**
 *On screen: a clean, professional website with the business's own name, colours and services.*
 
-Mit Mybizz CS hat Ihr Unternehmen eine eigene professionelle Website, auf eigener Domain. Wählen Sie eine Startseite und Seitenvorlagen, fügen Sie Ihre Farben hinzu und beschreiben Sie Ihre Leistungen so, wie Sie es möchten.
+Mit Mybizz-CS hat Ihr Unternehmen eine eigene professionelle Website, auf eigener Domain. Wählen Sie eine Startseite und Seitenvorlagen, fügen Sie Ihre Farben hinzu und beschreiben Sie Ihre Leistungen so, wie Sie es möchten.
 
 Es gibt einen Blog, um Ihr Wissen zu teilen, und Landingpages für Ihre Kampagnen. Kunden, die kommen, sehen nur Sie. Keine Mitbewerber daneben. Keine Liste zum Scrollen.
 
@@ -62,7 +62,7 @@ Es gibt einen Blog, um Ihr Wissen zu teilen, und Landingpages für Ihre Kampagne
 
 Kunden buchen direkt auf Ihrer Website, in Ihrem Buchungsablauf, unter Ihrer Marke.
 
-Mybizz CS bildet die Buchung so ab, wie Sie tatsächlich arbeiten: Termine vor Ort oder online, Gruppensitzungen, Pakete oder Festpreisleistungen, die online bestellt und geliefert werden. Kunden können bei der Buchung zahlen, eine Anzahlung leisten, am Tag selbst zahlen oder eine Rechnung erhalten, über Ihr eigenes Stripe-Konto.
+Mybizz-CS bildet die Buchung so ab, wie Sie tatsächlich arbeiten: Termine vor Ort oder online, Gruppensitzungen, Pakete oder Festpreisleistungen, die online bestellt und geliefert werden. Kunden können bei der Buchung zahlen, eine Anzahlung leisten, am Tag selbst zahlen oder eine Rechnung erhalten, über Ihr eigenes Stripe-Konto.
 
 Und es gibt keine Provision auf Ihre Buchungen oder Zahlungen.
 
@@ -93,7 +93,7 @@ Die richtigen Kunden lesen das und erkennen, dass Sie die Person sind, die sie g
 **Scene 11 — Jede Art, wie Sie liefern**
 *On screen: four icons: in person, online, group session, delivered work.*
 
-Ihre Leistungen müssen nicht in die Vorlage eines anderen passen. Mybizz CS ist dafür gebaut, wie Beratungs- und Dienstleistungsunternehmen wirklich arbeiten: Sitzungen in Ihren Räumen oder beim Kunden, Treffen online, Gruppenkurse und Workshops, Sitzungspakete und Arbeiten, die ganz ohne Termin bestellt, bezahlt und geliefert werden.
+Ihre Leistungen müssen nicht in die Vorlage eines anderen passen. Mybizz-CS ist dafür gebaut, wie Beratungs- und Dienstleistungsunternehmen wirklich arbeiten: Sitzungen in Ihren Räumen oder beim Kunden, Treffen online, Gruppenkurse und Workshops, Sitzungspakete und Arbeiten, die ganz ohne Termin bestellt, bezahlt und geliefert werden.
 
 **Scene 12 — Ihre Farben, Ihre Domain**
 *On screen: the business's website, emails and invoices all showing the same colours and logo.*
@@ -115,7 +115,7 @@ Der erste Eindruck zählt, und Sie haben nur einen.
 **Scene 15 — Wettbewerb zu Ihren Bedingungen**
 *On screen: the business's own website standing alone, beside the brand statement.*
 
-Auf einem Portal sind Sie einer von Hunderten. Auf Mybizz CS sind Sie ein Unternehmen, mit eigener Website, eigener Marke, eigener Buchung und eigenen Kunden.
+Auf einem Portal sind Sie einer von Hunderten. Auf Mybizz-CS sind Sie ein Unternehmen, mit eigener Website, eigener Marke, eigener Buchung und eigenen Kunden.
 
 Sie treten zu Ihren eigenen Bedingungen an.
 

@@ -1,7 +1,7 @@
 ---
 title: "fda-2-approve-before-send"
 doc-id: "mb-36138d9b"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-2 Approve Before Send
 
@@ -39,7 +39,7 @@ So the question isn't whether you should let a machine speak for you. The questi
 **Scene 3 — A different rule: you approve, then it sends**
 *On screen: a draft reply with a single "Approve" button.*
 
-Mybizz FDA, the Mybizz Front Desk Assistant, starts from a simple rule: approve before send.
+Mybizz-FDA, the Mybizz Front Desk Assistant, starts from a simple rule: approve before send.
 
 When an enquiry arrives, your AI front desk reads it and prepares a reply. But it doesn't send it. It puts the draft in front of you, together with the customer's message, and waits.
 
@@ -61,7 +61,7 @@ That means the draft you approve already sounds like you, and says only what's t
 
 As you get comfortable, you may want some replies to go out on their own. Simple, low-risk messages, like an acknowledgement, a booking confirmation or a reminder.
 
-Mybizz FDA lets you choose that, one type of message at a time. But some things always wait for a person, whatever you set. Prices beyond the starting prices you've approved. Proposals. Contracts. Commitments. Sensitive replies. Those never go out without a team member's approval.
+Mybizz-FDA lets you choose that, one type of message at a time. But some things always wait for a person, whatever you set. Prices beyond the starting prices you've approved. Proposals. Contracts. Commitments. Sensitive replies. Those never go out without a team member's approval.
 
 So control isn't a setting you might forget to switch on. It's built into how the front desk works.
 
@@ -91,7 +91,7 @@ You work through it in minutes, whenever you have a gap. The customer gets a fas
 **Scene 9 — Speed and control, together**
 *On screen: an enquiry arrives; a draft appears in seconds; the owner approves; the customer replies "Perfect, thank you."*
 
-That's the balance Mybizz FDA was designed for. The AI does the slow part: reading, sorting, drafting, finding free times in your calendar. You do the part that matters: deciding what your business says.
+That's the balance Mybizz-FDA was designed for. The AI does the slow part: reading, sorting, drafting, finding free times in your calendar. You do the part that matters: deciding what your business says.
 
 You don't have to choose between answering quickly and answering well.
 
@@ -129,5 +129,5 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- The three approval modes, the always-approve list and the honesty rules match Mybizz FDA concept Hard Rules 3, 4, 5, 6, 8 and 9 and feature F-11.
+- The three approval modes, the always-approve list and the honesty rules match Mybizz-FDA concept Hard Rules 3, 4, 5, 6, 8 and 9 and feature F-11.
 - "Anna" in scene 7 is an example name on screen only.

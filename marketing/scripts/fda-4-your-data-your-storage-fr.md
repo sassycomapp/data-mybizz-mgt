@@ -1,7 +1,7 @@
 ---
 title: "fda-4-your-data-your-storage-fr"
 doc-id: "mb-1b75be4c"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-4 Your Data, Your Storage (French)
 
@@ -41,7 +41,7 @@ Voilà ce que l'on ressent quand on est captif. On reste, non parce que l'outil 
 **Scene 3 — Un autre arrangement**
 *On screen: the list moving into a box labelled with the business's own name.*
 
-Mybizz FDA, le Mybizz Front Desk Assistant, repose sur un autre arrangement. Vos données sont stockées dans votre propre compte de stockage, pas dans celui de Mybizz.
+Mybizz-FDA, le Mybizz Front Desk Assistant, repose sur un autre arrangement. Vos données sont stockées dans votre propre compte de stockage, pas dans celui de Mybizz.
 
 À l'inscription, vous ouvrez votre propre compte de stockage gratuit chez Cloudflare, une grande entreprise de l'internet, bien établie. Vous activez son service de stockage et vous donnez à Mybizz un accès limité. Mybizz crée alors un espace de stockage privé pour votre entreprise, avec une clé qui ouvre cet espace et rien d'autre.
 
@@ -69,7 +69,7 @@ Vous pouvez exporter toutes vos données à tout moment. Pas seulement quand vou
 **Scene 7 — Partez quand vous voulez**
 *On screen: a door opening; the business walks out carrying its list.*
 
-Et si un jour Mybizz FDA ne vous convient plus, vous pouvez partir. Il n'y a pas de contrat. Vous payez au mois.
+Et si un jour Mybizz-FDA ne vous convient plus, vous pouvez partir. Il n'y a pas de contrat. Vous payez au mois.
 
 Quand vous partez, votre compte de stockage reste avec vous, parce qu'il a toujours été le vôtre. Vos sauvegardes nocturnes y sont. Votre historique y est. Personne n'a rien à vous rendre, parce que rien n'a jamais quitté vos mains.
 
@@ -120,7 +120,7 @@ Ensuite, les sauvegardes se font toutes seules. Vous n'avez rien à retenir.
 
 La meilleure raison de rester avec un service, c'est qu'il continue de mériter sa place, pas que partir soit trop difficile.
 
-Avec Mybizz FDA, vos clients, votre historique et vos sauvegardes sont dans votre propre stockage, à votre nom, du premier jour au dernier.
+Avec Mybizz-FDA, vos clients, votre historique et vos sauvegardes sont dans votre propre stockage, à votre nom, du premier jour au dernier.
 
 Vos clients. Vos données.
 

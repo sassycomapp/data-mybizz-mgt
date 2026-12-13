@@ -1,7 +1,7 @@
 ---
 title: "cs-1-six-tools-one-platform-de"
 doc-id: "mb-b62107fd"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Script — CS-1 Six Tools, One Platform (German)
 
@@ -55,7 +55,7 @@ Wer sind Ihre besten Kunden? Welche Leistungen bringen am meisten ein? Welche Re
 **Scene 5 — Stattdessen eine Plattform**
 *On screen: the six tools fold into one shape with the Mybizz logo.*
 
-Mybizz CS geht einen anderen Weg. Es ist keine Buchungs-App, kein CRM und kein Website-Baukasten. Es ist all das zugleich, in einer verbundenen Plattform.
+Mybizz-CS geht einen anderen Weg. Es ist keine Buchungs-App, kein CRM und kein Website-Baukasten. Es ist all das zugleich, in einer verbundenen Plattform.
 
 Ihr Unternehmen bekommt eine eigene professionelle Website, mit Blog und Landingpages. Buchung und Terminplanung für die Art, wie Sie Ihre Leistungen erbringen. Zahlungen über Ihr eigenes Stripe-Konto. Ein CRM, eine Vertriebspipeline und Angebote. E-Mail auf Ihrer eigenen Domain, mit gemeinsamem Team-Postfach und E-Mail-Marketing. Rechnungen und Buchhaltung. Zeiterfassung. Bewertungen. Ein Kundenportal. KI-Hilfe beim Schreiben. Und Sprachzugriff auf Ihr Unternehmen vom Handy aus.
 
@@ -80,12 +80,12 @@ Kein Stapel von Integrationen, und kein Technikstudium nötig.
 
 Jedes Teammitglied bekommt eigene Anmeldung, eigene Zugriffsstufe und eigene E-Mail-Adresse. Jede Person, die eine Leistung erbringt, bekommt einen eigenen Kalender. Jeder Verkäufer betreut seine eigenen Abschlüsse.
 
-Und der Preis ändert sich nicht, wenn Ihr Team wächst. Mybizz CS hat einen Preis für das ganze Unternehmen, ob Sie allein sind oder ein Team von zehn.
+Und der Preis ändert sich nicht, wenn Ihr Team wächst. Mybizz-CS hat einen Preis für das ganze Unternehmen, ob Sie allein sind oder ein Team von zehn.
 
 **Scene 9 — Ihre eigene, private Instanz**
 *On screen: one separate house per business, each with its own key.*
 
-Jedes Unternehmen bekommt seine eigene private Instanz von Mybizz CS, auf eigener Domain, mit eigener Datenbank. Ihre Daten werden mit niemandes Daten vermischt und täglich in Ihrem eigenen Speicher gesichert.
+Jedes Unternehmen bekommt seine eigene private Instanz von Mybizz-CS, auf eigener Domain, mit eigener Datenbank. Ihre Daten werden mit niemandes Daten vermischt und täglich in Ihrem eigenen Speicher gesichert.
 
 **Scene 10 — E-Mail auf Ihrer eigenen Domain**
 *On screen: team email addresses with the business's own domain, and a shared inbox.*
@@ -111,7 +111,7 @@ Kein Zusammensetzen des Bildes aus vier verschiedenen Werkzeugen mehr.
 **Scene 13 — Für Beratungs- und Dienstleistungsunternehmen gebaut**
 *On screen: examples: a consultant, a coach, a therapist, a designer, a trainer.*
 
-Mybizz CS ist für Beratungs- und Dienstleistungsunternehmen jeder Art gebaut: Berater und Coaches, Therapeuten und Trainer, Designer und Agenturen, Unternehmen, die Kunden vor Ort empfangen, und solche, die ganz online arbeiten.
+Mybizz-CS ist für Beratungs- und Dienstleistungsunternehmen jeder Art gebaut: Berater und Coaches, Therapeuten und Trainer, Designer und Agenturen, Unternehmen, die Kunden vor Ort empfangen, und solche, die ganz online arbeiten.
 
 Ob Sie Ihre Zeit stundenweise verkaufen, Sitzungen und Pakete anbieten oder Leistungen zum Festpreis liefern: Die Plattform ist darauf ausgelegt, wie Sie Ihre Kunden tatsächlich bedienen.
 

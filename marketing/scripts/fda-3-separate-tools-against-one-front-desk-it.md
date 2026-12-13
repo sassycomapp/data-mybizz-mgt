@@ -1,7 +1,7 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk-it"
 doc-id: "mb-c02a3d6d"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (Italian)
 
@@ -62,7 +62,7 @@ Nessuno se ne accorge, perché non c'è un unico posto che lo mostri.
 **Scene 6 — Una sola reception**
 *On screen: the separate tools fold into one shape with the Mybizz logo.*
 
-Mybizz FDA, il Mybizz Front Desk Assistant, sostituisce questo mosaico con una sola reception.
+Mybizz-FDA, il Mybizz Front Desk Assistant, sostituisce questo mosaico con una sola reception.
 
 La tua e-mail, il modulo del sito, la chat e gli SMS arrivano tutti in un unico posto. La tua reception IA legge ogni richiesta, registra il cliente in automatico e prepara una risposta con la tua voce, dalle informazioni che le hai dato. Tu la approvi, e riparte dal canale da cui è arrivata.
 
@@ -83,7 +83,7 @@ Nessun foglio di calcolo da aggiornare. Niente da copiare tra strumenti.
 **Scene 9 — Un prezzo, tutto il team**
 *On screen: one price tag: £45 a month, every team member included.*
 
-E invece di tanti abbonamenti che crescono con il team, Mybizz FDA ha un prezzo fisso: quarantacinque sterline al mese, con tutto il team incluso. Nessun contratto, nessun costo di attivazione e nessun extra.
+E invece di tanti abbonamenti che crescono con il team, Mybizz-FDA ha un prezzo fisso: quarantacinque sterline al mese, con tutto il team incluso. Nessun contratto, nessun costo di attivazione e nessun extra.
 
 Alcuni costi restano a te, perché sono davvero tuoi: l'uso dell'IA sul tuo account IA, gli SMS sul tuo piano telefonico e lo spazio oltre la quota gratuita del tuo account di archiviazione. Li paghi direttamente, a prezzo di costo, senza ricarichi.
 

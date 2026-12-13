@@ -1,9 +1,9 @@
 ---
 title: "fda-business-plan"
-updated: "2026-11-19"
+updated: "2026-12-13"
 doc-id: "mb-0defdbae"
 ---
-# Mybizz FDA — Business Plan
+# Mybizz-FDA — Business Plan
 
 **Mybizz Front Desk Assistant · mybizz.live · trading from Month 1**
 
@@ -11,16 +11,16 @@ doc-id: "mb-0defdbae"
 
 ## 1. Summary
 
-Mybizz FDA is an AI front desk for consulting and service businesses. It answers every enquiry in the client's voice, books the meeting and follows up, on email, website, WhatsApp and SMS, with the client in control.
+Mybizz-FDA is an AI front desk for consulting and service businesses. It answers every enquiry in the client's voice, books the meeting and follows up, on email, website, WhatsApp and SMS, with the client in control.
 
 - **Price:** [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 7.
-- **Place in Mybizz:** Mybizz FDA is the proof of concept of Mybizz CS. The two are separate products with separate sign-ups. The company plan, funding and budget are in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md).
+- **Place in Mybizz:** Mybizz-FDA is the proof of concept of Mybizz-CS. The two are separate products with separate sign-ups. The company plan, funding and budget are in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md).
 
 ---
 
 ## 2. The Problem
 
-The problem Mybizz FDA solves is in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 2.
+The problem Mybizz-FDA solves is in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 2.
 
 ---
 
@@ -32,7 +32,7 @@ The product, its hard rules and its channels are in [[[mb-1-fda-project-library:
 
 ## 4. Target Market
 
-Who Mybizz FDA serves, and its markets, are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 3. The local prices are in section 7.
+Who Mybizz-FDA serves, and its markets, are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 3. The local prices are in section 7.
 
 ---
 
@@ -43,7 +43,7 @@ Who Mybizz FDA serves, and its markets, are in [[[mb-1-fda-project-library:docs-
 | Doing it by hand | Replies when the owner has time | Slow replies lose work; no follow-up |
 | A booking link alone | Customers who are ready can book | Questions still wait; no follow-up |
 | A shared-inbox or chatbot tool | One more inbox or a website bot | Usually one channel, priced per seat, no booking or follow-up |
-| **Mybizz FDA** | Every channel answered, booked and followed up, under the owner's approval | One fixed price for the whole team |
+| **Mybizz-FDA** | Every channel answered, booked and followed up, under the owner's approval | One fixed price for the whole team |
 
 ---
 

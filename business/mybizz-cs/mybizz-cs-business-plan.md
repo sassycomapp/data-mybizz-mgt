@@ -1,11 +1,11 @@
 ---
 title: "mybizz-cs-business-plan"
 doc-id: "mb-a926628b"
-updated: "2026-11-19"
+updated: "2026-12-13"
 ---
-# Mybizz CS — Business Plan
+# Mybizz-CS — Business Plan
 
-The revenue and the cost per client of Mybizz CS. The product and its prices are in [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md) section 9. All amounts are GBP and exclude VAT. Mybizz-Live Ltd's fixed costs and the monthly forecast are in `mybizz-live-budget.xlsx` (sheet Forecast B), in `C:\data-mybizz-mgt\business\mybizz-live`, which is the single source of every figure here.
+The revenue and the cost per client of Mybizz-CS. The product and its prices are in [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md) section 9. All amounts are GBP and exclude VAT. Mybizz-Live Ltd's fixed costs and the monthly forecast are in `mybizz-live-budget.xlsx` (sheet Forecast B), in `C:\data-mybizz-mgt\business\mybizz-live`, which is the single source of every figure here.
 
 ---
 
@@ -33,7 +33,7 @@ The revenue and the cost per client of Mybizz CS. The product and its prices are
 
 ## 3. Hosting
 
-- **Database:** the Ubicloud database service with its standby, £116.22 a month, shared with Mybizz FDA and counted once in the budget.
+- **Database:** the Ubicloud database service with its standby, £116.22 a month, shared with Mybizz-FDA and counted once in the budget.
 - **Application server:** a Hetzner `CPX42` with backups and its IPv4 address, £69.96 a month. One server holds 12 client copies.
 - **Always-running copy:** 1, the test copy, from Month 5, before the first clients. The two demo apps run on the Anvil Business account.
 - **Heavy clients:** a client raised from 1 GB to 2 GB of memory takes 2 places on a server, so every 12 heavy clients add one more server at £69.96 a month.

@@ -1,7 +1,7 @@
 ---
 title: "fda-2-approve-before-send-fr"
 doc-id: "mb-ea1bfdcb"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-2 Approve Before Send (French)
 
@@ -39,7 +39,7 @@ La question n'est donc pas de savoir si vous devez laisser une machine parler à
 **Scene 3 — Une autre règle : vous approuvez, puis il envoie**
 *On screen: a draft reply with a single "Approve" button.*
 
-Mybizz FDA, le Mybizz Front Desk Assistant, part d'une règle simple : approuver avant d'envoyer.
+Mybizz-FDA, le Mybizz Front Desk Assistant, part d'une règle simple : approuver avant d'envoyer.
 
 Quand une demande arrive, votre accueil IA la lit et prépare une réponse. Mais il ne l'envoie pas. Il vous présente le brouillon, avec le message du client, et il attend.
 
@@ -61,7 +61,7 @@ Le brouillon que vous approuvez vous ressemble donc déjà, et ne dit que ce qui
 
 À mesure que vous prenez confiance, vous voudrez peut-être que certaines réponses partent seules. Des messages simples, sans risque, comme un accusé de réception, une confirmation de rendez-vous ou un rappel.
 
-Mybizz FDA vous laisse le choisir, un type de message à la fois. Mais certaines choses attendent toujours une personne, quels que soient vos réglages. Les prix au-delà de vos prix de départ approuvés. Les propositions. Les contrats. Les engagements. Les réponses délicates. Ceux-là ne partent jamais sans l'accord d'un membre de l'équipe.
+Mybizz-FDA vous laisse le choisir, un type de message à la fois. Mais certaines choses attendent toujours une personne, quels que soient vos réglages. Les prix au-delà de vos prix de départ approuvés. Les propositions. Les contrats. Les engagements. Les réponses délicates. Ceux-là ne partent jamais sans l'accord d'un membre de l'équipe.
 
 Le contrôle n'est donc pas un réglage que vous pourriez oublier d'activer. Il fait partie du fonctionnement même de l'accueil.
 
@@ -91,7 +91,7 @@ Vous la traitez en quelques minutes, dès que vous avez un moment. Le client re�
 **Scene 9 — Rapidité et contrôle, ensemble**
 *On screen: an enquiry arrives; a draft appears in seconds; the owner approves; the customer replies "Perfect, thank you."*
 
-C'est l'équilibre pour lequel Mybizz FDA a été conçu. L'IA fait la partie lente : lire, trier, rédiger, trouver des créneaux libres dans votre agenda. Vous faites la partie qui compte : décider de ce que dit votre entreprise.
+C'est l'équilibre pour lequel Mybizz-FDA a été conçu. L'IA fait la partie lente : lire, trier, rédiger, trouver des créneaux libres dans votre agenda. Vous faites la partie qui compte : décider de ce que dit votre entreprise.
 
 Vous n'avez pas à choisir entre répondre vite et répondre bien.
 

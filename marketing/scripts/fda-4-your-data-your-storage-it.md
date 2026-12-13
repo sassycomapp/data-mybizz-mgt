@@ -1,7 +1,7 @@
 ---
 title: "fda-4-your-data-your-storage-it"
 doc-id: "mb-2b2cb75b"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-4 Your Data, Your Storage (Italian)
 
@@ -41,7 +41,7 @@ Ecco cosa vuol dire essere vincolati. Resti, non perché lo strumento sia quello
 **Scene 3 — Un accordo diverso**
 *On screen: the list moving into a box labelled with the business's own name.*
 
-Mybizz FDA, il Mybizz Front Desk Assistant, si basa su un accordo diverso. I tuoi dati sono conservati nel tuo account di archiviazione, non in quello di Mybizz.
+Mybizz-FDA, il Mybizz Front Desk Assistant, si basa su un accordo diverso. I tuoi dati sono conservati nel tuo account di archiviazione, non in quello di Mybizz.
 
 Quando ti iscrivi, apri il tuo account di archiviazione gratuito presso Cloudflare, una grande azienda di internet, solida e affermata. Attivi il suo servizio di archiviazione e dai a Mybizz un accesso limitato. Mybizz crea poi uno spazio privato per la tua attività, con una chiave che apre quello spazio e nient'altro.
 
@@ -69,7 +69,7 @@ Puoi esportare tutti i tuoi dati in qualsiasi momento. Non solo quando te ne vai
 **Scene 7 — Vattene quando vuoi**
 *On screen: a door opening; the business walks out carrying its list.*
 
-E se un giorno Mybizz FDA non fosse più adatto a te, puoi andartene. Non c'è contratto. Paghi mese per mese.
+E se un giorno Mybizz-FDA non fosse più adatto a te, puoi andartene. Non c'è contratto. Paghi mese per mese.
 
 Quando te ne vai, il tuo account di archiviazione resta con te, perché è sempre stato tuo. Dentro ci sono i backup di ogni notte. Dentro c'è la tua cronologia. Nessuno deve restituirti niente, perché niente è mai uscito dalle tue mani.
 
@@ -120,7 +120,7 @@ Da lì in poi, i backup avvengono da soli. Non devi ricordarti di niente.
 
 Il motivo migliore per restare con un servizio è che continui a meritarsi il suo posto, non che andarsene sia troppo difficile.
 
-Con Mybizz FDA, i tuoi clienti, la tua cronologia e i tuoi backup vivono nel tuo spazio di archiviazione, a nome tuo, dal primo all'ultimo giorno.
+Con Mybizz-FDA, i tuoi clienti, la tua cronologia e i tuoi backup vivono nel tuo spazio di archiviazione, a nome tuo, dal primo all'ultimo giorno.
 
 I tuoi clienti. I tuoi dati.
 

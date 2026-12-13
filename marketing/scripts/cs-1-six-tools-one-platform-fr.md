@@ -1,7 +1,7 @@
 ---
 title: "cs-1-six-tools-one-platform-fr"
 doc-id: "mb-3766bc6a"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Script — CS-1 Six Tools, One Platform (French)
 
@@ -55,7 +55,7 @@ Qui sont vos meilleurs clients ? Quels services rapportent le plus ? Quelles fac
 **Scene 5 — Une seule plateforme à la place**
 *On screen: the six tools fold into one shape with the Mybizz logo.*
 
-Mybizz CS adopte une autre approche. Ce n'est pas une appli de réservation, un CRM ou un créateur de sites. C'est tout cela à la fois, dans une seule plateforme connectée.
+Mybizz-CS adopte une autre approche. Ce n'est pas une appli de réservation, un CRM ou un créateur de sites. C'est tout cela à la fois, dans une seule plateforme connectée.
 
 Votre entreprise a son propre site professionnel, avec un blog et des pages de destination. La réservation adaptée à votre façon de fournir vos services. Les paiements par votre propre compte Stripe. Un CRM, un suivi commercial et des devis. Des e-mails sur votre propre domaine, avec une boîte partagée et l'e-mailing. La facturation et la comptabilité. Le suivi du temps. Les avis. Un portail client. L'aide de l'IA pour écrire. Et l'accès vocal à votre entreprise depuis votre téléphone.
 
@@ -80,12 +80,12 @@ Pas de pile d'intégrations à construire, et aucun diplôme technique nécessai
 
 Chaque membre de l'équipe a son identifiant, son niveau d'accès et son adresse e-mail. Chaque personne qui fournit un service a son propre agenda. Chaque commercial gère ses propres affaires.
 
-Et le prix ne change pas quand votre équipe grandit. Mybizz CS a un seul prix pour toute l'entreprise, que vous soyez seul ou une équipe de dix.
+Et le prix ne change pas quand votre équipe grandit. Mybizz-CS a un seul prix pour toute l'entreprise, que vous soyez seul ou une équipe de dix.
 
 **Scene 9 — Votre propre instance privée**
 *On screen: one separate house per business, each with its own key.*
 
-Chaque entreprise a sa propre instance privée de Mybizz CS, sur son propre domaine, avec sa propre base de données. Vos données ne sont mélangées à celles de personne, et elles sont sauvegardées chaque jour dans votre propre stockage.
+Chaque entreprise a sa propre instance privée de Mybizz-CS, sur son propre domaine, avec sa propre base de données. Vos données ne sont mélangées à celles de personne, et elles sont sauvegardées chaque jour dans votre propre stockage.
 
 **Scene 10 — Des e-mails sur votre propre domaine**
 *On screen: team email addresses with the business's own domain, and a shared inbox.*
@@ -111,7 +111,7 @@ Fini de reconstituer le tableau à partir de quatre outils différents.
 **Scene 13 — Conçu pour les entreprises de conseil et de services**
 *On screen: examples: a consultant, a coach, a therapist, a designer, a trainer.*
 
-Mybizz CS est conçu pour les entreprises de conseil et de services de tous types : consultants et coachs, thérapeutes et formateurs, designers et agences, entreprises qui reçoivent leurs clients en personne et entreprises qui travaillent entièrement en ligne.
+Mybizz-CS est conçu pour les entreprises de conseil et de services de tous types : consultants et coachs, thérapeutes et formateurs, designers et agences, entreprises qui reçoivent leurs clients en personne et entreprises qui travaillent entièrement en ligne.
 
 Que vous vendiez votre temps à l'heure, que vous proposiez des séances et des forfaits, ou que vous livriez des prestations à prix fixe, la plateforme s'organise autour de votre vraie façon de servir vos clients.
 

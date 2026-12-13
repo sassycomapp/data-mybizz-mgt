@@ -1,7 +1,7 @@
 ---
 title: "cs-3-a-business-not-a-listing-fr"
 doc-id: "mb-f0adcefd"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Script — CS-3 A Business, Not a Listing (French)
 
@@ -48,12 +48,12 @@ Vos voisins dans la liste sont vos concurrents, et la plateforme vous affiche c�
 
 Mais vous n'êtes pas une annonce. Vous êtes une entreprise, avec votre propre nom, votre propre façon de travailler et vos propres raisons de faire ce que vous faites.
 
-Mybizz CS vous donne les outils pour avoir l'allure et le fonctionnement d'une entreprise.
+Mybizz-CS vous donne les outils pour avoir l'allure et le fonctionnement d'une entreprise.
 
 **Scene 5 — Votre propre site**
 *On screen: a clean, professional website with the business's own name, colours and services.*
 
-Avec Mybizz CS, votre entreprise a son propre site professionnel, sur son propre domaine. Choisissez une page d'accueil et des modèles de pages, ajoutez vos couleurs, et décrivez vos services comme vous le souhaitez.
+Avec Mybizz-CS, votre entreprise a son propre site professionnel, sur son propre domaine. Choisissez une page d'accueil et des modèles de pages, ajoutez vos couleurs, et décrivez vos services comme vous le souhaitez.
 
 Il y a un blog pour partager ce que vous savez, et des pages de destination pour vos campagnes. Les clients qui arrivent ne voient que vous. Pas de concurrents à côté. Pas de liste à faire défiler.
 
@@ -62,7 +62,7 @@ Il y a un blog pour partager ce que vous savez, et des pages de destination pour
 
 Les clients réservent directement sur votre site, dans votre parcours de réservation, sous votre marque.
 
-Mybizz CS gère la réservation selon votre vraie façon de travailler : rendez-vous en personne ou en ligne, séances de groupe, forfaits, ou prestations à prix fixe commandées et livrées en ligne. Les clients peuvent payer à la réservation, verser un acompte, payer le jour même ou recevoir une facture, par votre propre compte Stripe.
+Mybizz-CS gère la réservation selon votre vraie façon de travailler : rendez-vous en personne ou en ligne, séances de groupe, forfaits, ou prestations à prix fixe commandées et livrées en ligne. Les clients peuvent payer à la réservation, verser un acompte, payer le jour même ou recevoir une facture, par votre propre compte Stripe.
 
 Et il n'y a aucune commission sur vos réservations ni sur vos paiements.
 
@@ -93,7 +93,7 @@ Les bons clients lisent cela et reconnaissent la personne qu'ils cherchaient. Un
 **Scene 11 — Toutes vos façons de travailler**
 *On screen: four icons: in person, online, group session, delivered work.*
 
-Vos services n'ont pas à entrer dans le modèle de quelqu'un d'autre. Mybizz CS est conçu pour la vraie façon de travailler des entreprises de conseil et de services : séances dans vos locaux ou chez le client, rendez-vous en ligne, cours collectifs et ateliers, forfaits de séances, et prestations commandées, payées et livrées sans aucun rendez-vous.
+Vos services n'ont pas à entrer dans le modèle de quelqu'un d'autre. Mybizz-CS est conçu pour la vraie façon de travailler des entreprises de conseil et de services : séances dans vos locaux ou chez le client, rendez-vous en ligne, cours collectifs et ateliers, forfaits de séances, et prestations commandées, payées et livrées sans aucun rendez-vous.
 
 **Scene 12 — Vos couleurs, votre domaine**
 *On screen: the business's website, emails and invoices all showing the same colours and logo.*
@@ -115,7 +115,7 @@ La première impression compte, et on n'en a qu'une.
 **Scene 15 — Jouez selon vos propres règles**
 *On screen: the business's own website standing alone, beside the brand statement.*
 
-Sur une plateforme, vous êtes une parmi des centaines. Sur Mybizz CS, vous êtes une entreprise, avec votre propre site, votre propre marque, votre propre réservation et vos propres clients.
+Sur une plateforme, vous êtes une parmi des centaines. Sur Mybizz-CS, vous êtes une entreprise, avec votre propre site, votre propre marque, votre propre réservation et vos propres clients.
 
 Vous jouez selon vos propres règles.
 

@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Web and Email — Configuration
 
@@ -14,8 +14,8 @@ Mybizz has five working mybizz.live email addresses at no cost. Each address has
 | Address | Use | Sends mail |
 |---|---|---|
 | `hello@mybizz.live` | The main business address: every Mybizz account, marketing, teardowns and general enquiries | Yes; the default sender |
-| `support@mybizz.live` | Client support, as named in the Mybizz FDA legal policies | Yes |
-| `abuse@mybizz.live` | Abuse reports, as named in the Mybizz FDA operations plan | No; receives only |
+| `support@mybizz.live` | Client support, as named in the Mybizz-FDA legal policies | Yes |
+| `abuse@mybizz.live` | Abuse reports, as named in the Mybizz-FDA operations plan | No; receives only |
 | `david@mybizz.live` | David's named work address: the primary email of David's LinkedIn account | No; receives only |
 | `admin@mybizz.live` | Sign-ins for the administration of Mybizz services | No; receives only |
 
@@ -29,8 +29,8 @@ A DNS record is one line of the domain's address book: it tells the internet whe
 
 | # | Type | Name | Content | Proxy status | Purpose | Set by | Change rule |
 |---|---|---|---|---|---|---|---|
-| 1 | A | `mb-3-cs-app1` | `52.56.203.177` | Proxied | Mybizz CS App 1 on Anvil | PDLF build | Never change from marketing work |
-| 2 | A | `mb-3-cs-app5` | `52.56.203.177` | Proxied | Mybizz CS App 5 on Anvil | PDLF build | Never change from marketing work |
+| 1 | A | `mb-3-cs-app1` | `52.56.203.177` | Proxied | Mybizz-CS App 1 on Anvil | PDLF build | Never change from marketing work |
+| 2 | A | `mb-3-cs-app5` | `52.56.203.177` | Proxied | Mybizz-CS App 5 on Anvil | PDLF build | Never change from marketing work |
 | 3 | A | `mb-4-ecom-app1` | `52.56.203.177` | Proxied | mb-4-ecom App 1 on Anvil | PDLF build | Never change from marketing work |
 | 4 | A | `mb-4-ecom-app5` | `52.56.203.177` | Proxied | mb-4-ecom App 5 on Anvil | PDLF build | Never change from marketing work |
 | 5 | CNAME | `mybizz.live` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |

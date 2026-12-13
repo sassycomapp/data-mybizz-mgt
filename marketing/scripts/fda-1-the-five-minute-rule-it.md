@@ -1,7 +1,7 @@
 ---
 title: "fda-1-the-five-minute-rule-it"
 doc-id: "mb-6096ae43"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-1 The Five-Minute Rule (Italian)
 
@@ -64,7 +64,7 @@ Una risposta così, inviata in fretta, dice al cliente qualcosa di importante: q
 **Scene 6 — Una reception IA che risponde con la tua voce**
 *On screen: the Mybizz logo; an enquiry flows in, a draft reply appears beside it.*
 
-È il lavoro per cui è nato Mybizz FDA, il Mybizz Front Desk Assistant.
+È il lavoro per cui è nato Mybizz-FDA, il Mybizz Front Desk Assistant.
 
 Tiene d'occhio la tua e-mail, il modulo del tuo sito, la tua chat e i tuoi SMS. Quando arriva una richiesta, la tua reception IA la legge, capisce di cosa ha bisogno il cliente e prepara una risposta con la tua voce, usando solo le informazioni che le hai dato: i tuoi servizi, le tue risposte salvate, le tue risposte alle domande frequenti.
 
@@ -89,7 +89,7 @@ La tua reception IA può inviare un solo promemoria, breve e cortese, nella stes
 **Scene 9 — Sapere quanto sei veloce davvero**
 *On screen: three simple figures: answered within 5, 15 and 60 minutes.*
 
-La maggior parte delle attività non sa davvero quanto velocemente risponde. Mybizz FDA te lo mostra. Puoi vedere quante richieste hanno ricevuto risposta entro cinque, quindici e sessanta minuti, quante sono diventate incontri e da quali canali sono arrivate.
+La maggior parte delle attività non sa davvero quanto velocemente risponde. Mybizz-FDA te lo mostra. Puoi vedere quante richieste hanno ricevuto risposta entro cinque, quindici e sessanta minuti, quante sono diventate incontri e da quali canali sono arrivate.
 
 Quando vedi la tua velocità, puoi migliorarla. E quando la tua velocità migliora, più richieste diventano conversazioni.
 

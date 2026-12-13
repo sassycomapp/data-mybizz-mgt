@@ -1,11 +1,11 @@
 ---
 title: "fda-operations-plan"
-updated: "2026-11-19"
+updated: "2026-12-13"
 doc-id: "mb-458de800"
 ---
-# Mybizz FDA — Operations Plan
+# Mybizz-FDA — Operations Plan
 
-How Mybizz FDA is run day to day: what runs by itself, what the developer does by hand, and the steps to launch. The technical limits and the server design are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-architecture-reference]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-architecture-reference.md).
+How Mybizz-FDA is run day to day: what runs by itself, what the developer does by hand, and the steps to launch. The technical limits and the server design are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-architecture-reference]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-architecture-reference.md).
 
 ---
 
@@ -42,13 +42,13 @@ The technical safeguards are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-
 
 ## 4. Launch Steps
 
-### Mybizz FDA launch
+### Mybizz-FDA launch
 1. **Servers:** set up the Ubicloud database service, the Hetzner application server, Caddy, monitoring and the provisioning runner; test a full backup and restore.
 2. **Email:** set up Amazon SES for `in.fda.mybizz.live` and `reply.fda.mybizz.live`.
-3. **Google:** submit Mybizz FDA's calendar access for Google verification.
+3. **Google:** submit Mybizz-FDA's calendar access for Google verification.
 4. **Abuse address:** set up `abuse@mybizz.live`.
-5. **Paddle:** add the £45 Mybizz FDA price in Paddle, once Stage 1 of the company launch steps in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) section 5 is done.
-6. **Mybizz's own front desk:** run Mybizz's own Mybizz FDA copy on mybizz.live so prospects can test it.
+5. **Paddle:** add the £45 Mybizz-FDA price in Paddle, once Stage 1 of the company launch steps in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) section 5 is done.
+6. **Mybizz's own front desk:** run Mybizz's own Mybizz-FDA copy on mybizz.live so prospects can test it.
 7. **Final checks:** run a test enquiry on every launch channel; confirm STOP stops every automatic message; confirm approvals record who gave them.
 
 The WhatsApp channel is switched on for every client once Mybizz-Live Ltd is registered and verified by Meta; the company steps are in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md).

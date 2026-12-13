@@ -1,7 +1,7 @@
 ---
 title: "cs-2-your-customers-your-data-it"
 doc-id: "mb-de754446"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-2 Your Customers, Your Data (Italian)
 
@@ -51,14 +51,14 @@ Su un portale, quando te ne vai, i tuoi clienti restano lì. Le persone che hai 
 **Scene 5 — Un'altra idea di proprietà**
 *On screen: the customer list inside a box labelled with the business's own name.*
 
-Mybizz CS parte da un'altra idea. La tua attività, i tuoi clienti, i tuoi dati. Di nessun altro.
+Mybizz-CS parte da un'altra idea. La tua attività, i tuoi clienti, i tuoi dati. Di nessun altro.
 
-Mybizz CS non è un portale. Non ti mette accanto ai tuoi concorrenti. Non prende commissioni sulle tue prenotazioni o sui tuoi pagamenti. E non si tiene le tue relazioni con i clienti.
+Mybizz-CS non è un portale. Non ti mette accanto ai tuoi concorrenti. Non prende commissioni sulle tue prenotazioni o sui tuoi pagamenti. E non si tiene le tue relazioni con i clienti.
 
 **Scene 6 — Privato per progetto**
 *On screen: one separate house per business, each with its own lock.*
 
-Ogni attività su Mybizz CS ha la sua istanza privata, con il suo database, sul suo dominio. Il tuo database clienti non è condiviso con altre attività, né riversato in un grande sistema comune.
+Ogni attività su Mybizz-CS ha la sua istanza privata, con il suo database, sul suo dominio. Il tuo database clienti non è condiviso con altre attività, né riversato in un grande sistema comune.
 
 I tuoi clienti prenotano sul tuo sito, con il tuo nome. I loro dati finiscono nel tuo database. La loro storia cresce nel tuo CRM.
 
@@ -74,7 +74,7 @@ E puoi esportare tutti i tuoi dati quando vuoi, senza chiedere a nessuno.
 
 Questo vuol dire che la tua lista clienti è tua il primo giorno e l'ultimo.
 
-Se un giorno decidi di lasciare Mybizz CS, la porti con te. I tuoi clienti, la tua storia, i tuoi backup. Nessun altro ne ha una copia, e nessuno può trattenerla.
+Se un giorno decidi di lasciare Mybizz-CS, la porti con te. I tuoi clienti, la tua storia, i tuoi backup. Nessun altro ne ha una copia, e nessuno può trattenerla.
 
 **Scene 9 — Costruire qualcosa che dura**
 *On screen: a growing customer list turning into repeat bookings and referrals.*
@@ -102,7 +102,7 @@ Ogni cliente che prenota direttamente è una relazione in più che ti appartiene
 **Scene 12 — La tua lista e-mail**
 *On screen: a newsletter sent from the business's own domain to its own customers.*
 
-Possedere la tua lista clienti vuol dire anche poter parlare tu con i tuoi clienti. Mybizz CS include l'email marketing, inviato dal tuo dominio, ai tuoi clienti, con il loro consenso.
+Possedere la tua lista clienti vuol dire anche poter parlare tu con i tuoi clienti. Mybizz-CS include l'email marketing, inviato dal tuo dominio, ai tuoi clienti, con il loro consenso.
 
 Puoi condividere novità, proporre un nuovo servizio o semplicemente ricordare che ci sei. Nessun portale decide se il tuo messaggio viene visto.
 
@@ -125,7 +125,7 @@ La proprietà conta anche per i tuoi clienti. Quando prenotano da te, vedono il 
 
 Un portale può essere un modo utile per cominciare. Ma un'attività merita di possedere i suoi clienti.
 
-Con Mybizz CS, sono tuoi dalla prima prenotazione, e restano tuoi.
+Con Mybizz-CS, sono tuoi dalla prima prenotazione, e restano tuoi.
 
 Una piattaforma. Un prezzo. I tuoi clienti. I tuoi dati.
 

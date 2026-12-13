@@ -1,7 +1,7 @@
 ---
 title: "cs-2-your-customers-your-data"
 doc-id: "mb-0647be47"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-2 Your Customers, Your Data
 
@@ -51,14 +51,14 @@ On a marketplace, when you leave, your customers stay behind. The people you ser
 **Scene 5 — A different idea of ownership**
 *On screen: the customer list inside a box labelled with the business's own name.*
 
-Mybizz CS starts from a different idea. Your business, your customers, your data. Nobody else's.
+Mybizz-CS starts from a different idea. Your business, your customers, your data. Nobody else's.
 
-Mybizz CS isn't a marketplace. It doesn't list you beside your competitors. It doesn't take commission on your bookings or payments. And it doesn't keep your customer relationships.
+Mybizz-CS isn't a marketplace. It doesn't list you beside your competitors. It doesn't take commission on your bookings or payments. And it doesn't keep your customer relationships.
 
 **Scene 6 — Private by design**
 *On screen: one separate house per business, each with its own lock.*
 
-Each business on Mybizz CS gets its own private instance, with its own database, on its own domain. Your customer database isn't shared with other businesses, and it isn't pooled into a big shared system.
+Each business on Mybizz-CS gets its own private instance, with its own database, on its own domain. Your customer database isn't shared with other businesses, and it isn't pooled into a big shared system.
 
 Your customers book on your website, under your name. Their details go into your database. Their history builds up in your CRM.
 
@@ -74,7 +74,7 @@ And you can export all of your data whenever you like, without asking anyone.
 
 That means your customer list is yours on the first day and on the last.
 
-If you ever decide to leave Mybizz CS, you take it with you. Your customers, your history, your backups. No one else has a copy, and no one can keep it from you.
+If you ever decide to leave Mybizz-CS, you take it with you. Your customers, your history, your backups. No one else has a copy, and no one can keep it from you.
 
 **Scene 9 — Building something that lasts**
 *On screen: a growing customer list turning into repeat bookings and referrals.*
@@ -102,7 +102,7 @@ Each customer who books directly is one more relationship that belongs to you. O
 **Scene 12 — Your own email list**
 *On screen: a newsletter sent from the business's own domain to its own customers.*
 
-Owning your customer list also means you can talk to your customers yourself. Mybizz CS includes email marketing, sent from your own domain, to your own customers, with their permission.
+Owning your customer list also means you can talk to your customers yourself. Mybizz-CS includes email marketing, sent from your own domain, to your own customers, with their permission.
 
 You can share news, offer a new service, or simply remind people you're there. No platform decides whether your message gets seen.
 
@@ -125,7 +125,7 @@ That's a better experience for them, and a clearer relationship for you.
 
 A marketplace can be a useful way to start. But a business deserves to own its customers.
 
-With Mybizz CS, they're yours from the first booking, and they stay yours.
+With Mybizz-CS, they're yours from the first booking, and they stay yours.
 
 One platform. One price. Your customers. Your data.
 
@@ -135,5 +135,5 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- The marketplace commission statement ("more than a fifth" on some platforms) comes from Mybizz CS brand profile section 3, which gives 20–23.5% on new customers; confirm against current marketplace terms before the final render.
-- Ownership, backup and export statements match Mybizz CS brand profile sections 2 and 11. No marketplace is named.
+- The marketplace commission statement ("more than a fifth" on some platforms) comes from Mybizz-CS brand profile section 3, which gives 20–23.5% on new customers; confirm against current marketplace terms before the final render.
+- Ownership, backup and export statements match Mybizz-CS brand profile sections 2 and 11. No marketplace is named.

@@ -1,6 +1,6 @@
 ---
 title: "mybizz-live-business-plan"
-updated: "2026-12-04"
+updated: "2026-12-13"
 doc-id: "mb-4f3aa19d"
 ---
 # Mybizz-Live — Business Plan
@@ -15,7 +15,7 @@ The company plan of Mybizz: the operator, how the business is funded, the compan
 |---|---|
 | Operator | David trading as Mybizz, a sole proprietor, until Mybizz-Live Ltd is registered; Mybizz-Live Ltd from then on |
 | Brand and web address | Mybizz, mybizz.live |
-| Products | Mybizz FDA (Front Desk Assistant) and Mybizz CS (consulting and services) |
+| Products | Mybizz-FDA (Front Desk Assistant) and Mybizz-CS (consulting and services) |
 | Merchant of record | Paddle (checkout, sales tax and VAT, invoices) |
 | Banking | Wise |
 | Hosting of client instances | Mybizz's own Hetzner Cloud servers in the EU, with the databases in Ubicloud's managed service in Germany |
@@ -28,9 +28,9 @@ The founder's story is in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C
 
 ## 2. Funding
 
-Mybizz FDA's sales fund Mybizz-Live Ltd and the build of Mybizz CS. There is no loan and no start-up capital, so every step is paid for by the step before it.
+Mybizz-FDA's sales fund Mybizz-Live Ltd and the build of Mybizz-CS. There is no loan and no start-up capital, so every step is paid for by the step before it.
 
-- About **9 clients** cover Mybizz FDA's fixed monthly costs.
+- About **9 clients** cover Mybizz-FDA's fixed monthly costs.
 - The forecast (the Forecast sheet of `mybizz-live-budget.xlsx`) reaches about **42 clients** and about **£12,300** of cash by Month 16.
 
 ---
@@ -41,18 +41,18 @@ The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in 
 
 | Sheet | Covers |
 |---|---|
-| Assumptions and Forecast | Mybizz FDA alone, Month 1 – Month 16 |
-| Assumptions B | Every creditor of Mybizz-Live, Mybizz FDA and Mybizz CS, with fees and the basis of each cost estimate |
-| Forecast B | The company budget: Mybizz FDA and Mybizz CS together, Month 1 – Month 12 |
+| Assumptions and Forecast | Mybizz-FDA alone, Month 1 – Month 16 |
+| Assumptions B | Every creditor of Mybizz-Live, Mybizz-FDA and Mybizz-CS, with fees and the basis of each cost estimate |
+| Forecast B | The company budget: Mybizz-FDA and Mybizz-CS together, Month 1 – Month 12 |
 
-### Forecast sheet (Mybizz FDA alone, Month 1 – Month 16)
+### Forecast sheet (Mybizz-FDA alone, Month 1 – Month 16)
 #### Assumptions
 - New clients: 6 a month in Months 1 to 3, 5 a month in Months 4 to 6, 3 in Months 7 and 8, then 2 a month.
 - Monthly churn: 3%.
 - Paddle fees: 5% plus £0.38 per payment.
 - Per-client costs: £6.33 a month (a £5.83 share of a Hetzner application server, and £0.50 for email and voice), plus 20% non-recoverable VAT.
 - Fixed costs: the Ubicloud database service £116.22 a month and Anvil, domain and accounting £121.73 a month, each plus 20% non-recoverable VAT.
-- Mybizz-Live Ltd registration and bank set-up: £150 plus VAT in Month 2, paid from Mybizz FDA's income.
+- Mybizz-Live Ltd registration and bank set-up: £150 plus VAT in Month 2, paid from Mybizz-FDA's income.
 - No marketing spend and no founder salary.
 
 #### Results
@@ -81,7 +81,7 @@ The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in 
 2. **Paddle:** publish the legal texts on mybizz.live and complete Paddle's sole-proprietor verification.
 
 ### Stage 2 — Mybizz-Live Ltd
-3. **Company:** register Mybizz-Live Ltd from Mybizz FDA's income, open Wise Business and set up accounting.
+3. **Company:** register Mybizz-Live Ltd from Mybizz-FDA's income, open Wise Business and set up accounting.
 4. **Paddle and legal texts:** move Paddle and every legal text to Mybizz-Live Ltd.
 5. **WhatsApp:** verify Mybizz-Live Ltd with Meta as a Tech Provider; switch WhatsApp on for every client from App 5.
 

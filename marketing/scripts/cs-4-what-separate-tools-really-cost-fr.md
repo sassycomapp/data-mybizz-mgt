@@ -1,7 +1,7 @@
 ---
 title: "cs-4-what-separate-tools-really-cost-fr"
 doc-id: "mb-260d1e16"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-4 What Separate Tools Really Cost (French)
 
@@ -60,7 +60,7 @@ Ce travail se paie en heures, généralement celles du dirigeant.
 **Scene 6 — Un seul prix pour tout**
 *On screen: the tower of blocks replaced by one block with the Mybizz logo.*
 
-Mybizz CS réunit tout cela dans une seule plateforme. Site, réservation, paiements par vos propres comptes, CRM, suivi commercial, e-mails sur votre propre domaine avec boîte d'équipe et e-mailing, facturation et comptabilité, suivi du temps, avis, portail client, aide de l'IA et accès vocal.
+Mybizz-CS réunit tout cela dans une seule plateforme. Site, réservation, paiements par vos propres comptes, CRM, suivi commercial, e-mails sur votre propre domaine avec boîte d'équipe et e-mailing, facturation et comptabilité, suivi du temps, avis, portail client, aide de l'IA et accès vocal.
 
 Pour un seul prix : cent dix-neuf livres par mois au Royaume-Uni.
 
@@ -86,27 +86,27 @@ Pour être clair, quelques coûts restent en dehors du prix, parce qu'ils vous a
 Il n'y a aucun frais caché de la part de Mybizz.
 
 **Scene 10 — Sur une année entière**
-*On screen: two yearly totals side by side: more than £2,880 for separate tools, £1,428 for Mybizz CS.*
+*On screen: two yearly totals side by side: more than £2,880 for separate tools, £1,428 for Mybizz-CS.*
 
 Les montants mensuels sont faciles à négliger, alors regardez une année entière.
 
-Plus de deux cent quarante livres par mois pour des outils séparés, cela fait plus de deux mille huit cent quatre-vingts livres par an, pour notre équipe de six, avant les extras non inclus. Mybizz CS à cent dix-neuf livres par mois, cela fait mille quatre cent vingt-huit livres par an, pour tout, pour toute l'équipe.
+Plus de deux cent quarante livres par mois pour des outils séparés, cela fait plus de deux mille huit cent quatre-vingts livres par an, pour notre équipe de six, avant les extras non inclus. Mybizz-CS à cent dix-neuf livres par mois, cela fait mille quatre cent vingt-huit livres par an, pour tout, pour toute l'équipe.
 
-Et avec la formule annuelle, Mybizz CS coûte mille cent quatre-vingt-dix livres pour l'année.
+Et avec la formule annuelle, Mybizz-CS coûte mille cent quatre-vingt-dix livres pour l'année.
 
 **Scene 11 — Quand l'équipe grandit**
 *On screen: the separate-tools tower grows with each new hire; the Mybizz price line stays flat.*
 
 L'écart se creuse à mesure que vous grandissez. Embauchez une septième personne, et plusieurs de vos outils séparés facturent à nouveau, pour un utilisateur, une licence, un accès de plus. Embauchez une huitième, et ça recommence.
 
-Avec Mybizz CS, chaque membre de l'équipe est inclus. La croissance ne s'accompagne pas d'une facture logicielle plus lourde.
+Avec Mybizz-CS, chaque membre de l'équipe est inclus. La croissance ne s'accompagne pas d'une facture logicielle plus lourde.
 
 **Scene 12 — Le coût de la mise en place**
 *On screen: a long checklist of setup tasks across several tools.*
 
 Il y a aussi le coût du démarrage. Avec des outils séparés, quelqu'un doit choisir chacun, le configurer et le relier aux autres. Ce sont soit des jours de votre propre temps, soit de l'argent versé à quelqu'un qui le fait pour vous.
 
-Avec Mybizz CS, vous configurez votre entreprise une seule fois, et tout utilise les mêmes informations dès le départ.
+Avec Mybizz-CS, vous configurez votre entreprise une seule fois, et tout utilise les mêmes informations dès le départ.
 
 **Scene 13 — Comparer honnêtement**
 *On screen: a checklist: everything you need, for your whole team, including setup and extras.*

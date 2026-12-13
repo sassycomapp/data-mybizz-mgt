@@ -1,7 +1,7 @@
 ---
 title: "cs-4-what-separate-tools-really-cost"
 doc-id: "mb-6f400fc2"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — CS-4 What Separate Tools Really Cost
 
@@ -9,7 +9,7 @@ updated: "2026-12-08"
 **Video:** CS-4, long-form marketing, target 8 minutes, landscape
 **Presenter:** Sarah (on-camera intro in her Google Flow voice; narration in her narration voice)
 **Aimed at:** owners counting their monthly software bills
-**Purpose:** sets the monthly cost of separate tools against one Mybizz CS price
+**Purpose:** sets the monthly cost of separate tools against one Mybizz-CS price
 **App screens:** none
 
 ---
@@ -60,7 +60,7 @@ That's paid for in hours, usually the owner's.
 **Scene 6 — One price for all of it**
 *On screen: the tower of blocks replaced by one block with the Mybizz logo.*
 
-Mybizz CS puts all of it in one platform. Website, booking, payments through your own accounts, CRM, sales pipeline, email on your own domain with a team inbox and email marketing, invoicing and accounts, time tracking, reviews, a customer portal, AI help and voice access.
+Mybizz-CS puts all of it in one platform. Website, booking, payments through your own accounts, CRM, sales pipeline, email on your own domain with a team inbox and email marketing, invoicing and accounts, time tracking, reviews, a customer portal, AI help and voice access.
 
 For one price: £119 a month in the United Kingdom.
 
@@ -86,27 +86,27 @@ To be clear about it, a few costs sit outside the price, because they belong to 
 There are no hidden charges from Mybizz.
 
 **Scene 10 — Over a full year**
-*On screen: two yearly totals side by side: more than £2,880 for separate tools, £1,428 for Mybizz CS.*
+*On screen: two yearly totals side by side: more than £2,880 for separate tools, £1,428 for Mybizz-CS.*
 
 Monthly figures are easy to shrug off, so look at a full year.
 
-More than £240 a month for separate tools comes to more than £2,880 a year, for our team of six, before the extras that aren't included. Mybizz CS at £119 a month comes to £1,428 a year, for everything, for the whole team.
+More than £240 a month for separate tools comes to more than £2,880 a year, for our team of six, before the extras that aren't included. Mybizz-CS at £119 a month comes to £1,428 a year, for everything, for the whole team.
 
-And if you choose the annual plan, Mybizz CS is £1,190 for the year.
+And if you choose the annual plan, Mybizz-CS is £1,190 for the year.
 
 **Scene 11 — When the team grows**
 *On screen: the separate-tools tower grows with each new hire; the Mybizz price line stays flat.*
 
 The gap widens as you grow. Hire a seventh person, and several of your separate tools charge again, for another seat, another licence, another user. Hire an eighth, and it happens again.
 
-With Mybizz CS, every team member is included. Growth doesn't come with a bigger software bill.
+With Mybizz-CS, every team member is included. Growth doesn't come with a bigger software bill.
 
 **Scene 12 — The cost of setting it up**
 *On screen: a long checklist of setup tasks across several tools.*
 
 There's also the cost of getting started. With separate tools, someone has to choose each one, set it up, and connect it to the others. That's either days of your own time, or money paid to someone who does it for you.
 
-With Mybizz CS, you set up your business once, and everything uses the same information from the start.
+With Mybizz-CS, you set up your business once, and everything uses the same information from the start.
 
 **Scene 13 — Comparing fairly**
 *On screen: a checklist: everything you need, for your whole team, including setup and extras.*
@@ -128,7 +128,7 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- "More than £240 a month" (more than £2,880 a year) for a team of six and the list of what that total leaves out come from Mybizz CS brand profile sections 7 and 11 and concept section 6.2 (list prices, 2026); recheck current list prices before the final render.
+- "More than £240 a month" (more than £2,880 a year) for a team of six and the list of what that total leaves out come from Mybizz-CS brand profile sections 7 and 11 and concept section 6.2 (list prices, 2026); recheck current list prices before the final render.
 - £119 a month (£1,428 over twelve months), £1,190 on the annual plan, unlimited team members, no commission, no add-ons and no contract come from concept section 9.1.
 - The costs outside the price (payment-provider fees, domain name, storage above Cloudflare's free allowance) match concept section 9.5.
 - No competitor is named.

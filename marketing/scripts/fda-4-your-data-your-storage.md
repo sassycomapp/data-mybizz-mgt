@@ -1,7 +1,7 @@
 ---
 title: "fda-4-your-data-your-storage"
 doc-id: "mb-4119c207"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-4 Your Data, Your Storage
 
@@ -41,7 +41,7 @@ That's what being locked in feels like. You stay, not because the tool is right,
 **Scene 3 — A different arrangement**
 *On screen: the list moving into a box labelled with the business's own name.*
 
-Mybizz FDA, the Mybizz Front Desk Assistant, is built on a different arrangement. Your data is stored in your own storage account, not Mybizz's.
+Mybizz-FDA, the Mybizz Front Desk Assistant, is built on a different arrangement. Your data is stored in your own storage account, not Mybizz's.
 
 When you sign up, you open your own free storage account with Cloudflare, a large and well-established internet company. You switch on its storage service and give Mybizz limited access. Mybizz then creates a private storage area for your business, with a key that reaches that area and nothing else.
 
@@ -69,7 +69,7 @@ You can export all of your data at any time. Not just when you're leaving, and n
 **Scene 7 — Leave when you want**
 *On screen: a door opening; the business walks out carrying its list.*
 
-And if one day Mybizz FDA is no longer right for you, you can leave. There's no contract. You pay month to month.
+And if one day Mybizz-FDA is no longer right for you, you can leave. There's no contract. You pay month to month.
 
 When you go, your storage account stays with you, because it was always yours. Your nightly backups are in it. Your history is in it. Nobody needs to hand anything back, because it never left your hands.
 
@@ -120,7 +120,7 @@ From then on, the backups happen on their own. You don't have to remember anythi
 
 The best reason to stay with any service is that it keeps earning its place, not that leaving is too hard.
 
-With Mybizz FDA, your customers, your history and your backups live in your own storage, under your own name, from the first day to the last.
+With Mybizz-FDA, your customers, your history and your backups live in your own storage, under your own name, from the first day to the last.
 
 Your customers. Your data.
 
@@ -130,4 +130,4 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- Storage, backups, the 30-day history and export match Mybizz FDA concept F-17; the one-instance-one-database rule matches concept section 10.2; what Mybizz keeps matches F-21; non-payment matches F-20; AI privacy matches F-15.
+- Storage, backups, the 30-day history and export match Mybizz-FDA concept F-17; the one-instance-one-database rule matches concept section 10.2; what Mybizz keeps matches F-21; non-payment matches F-20; AI privacy matches F-15.

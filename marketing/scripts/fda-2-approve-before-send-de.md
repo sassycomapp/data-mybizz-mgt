@@ -1,7 +1,7 @@
 ---
 title: "fda-2-approve-before-send-de"
 doc-id: "mb-f3343703"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-2 Approve Before Send (German)
 
@@ -39,7 +39,7 @@ Die Frage ist also nicht, ob Sie eine Maschine für sich sprechen lassen sollten
 **Scene 3 — Eine andere Regel: Sie geben frei, dann wird gesendet**
 *On screen: a draft reply with a single "Approve" button.*
 
-Mybizz FDA, der Mybizz Front Desk Assistant, beginnt mit einer einfachen Regel: erst freigeben, dann senden.
+Mybizz-FDA, der Mybizz Front Desk Assistant, beginnt mit einer einfachen Regel: erst freigeben, dann senden.
 
 Wenn eine Anfrage eintrifft, liest Ihr KI-Empfang sie und bereitet eine Antwort vor. Aber er sendet sie nicht. Er legt Ihnen den Entwurf zusammen mit der Nachricht des Kunden vor und wartet.
 
@@ -61,7 +61,7 @@ So klingt der Entwurf, den Sie freigeben, schon nach Ihnen und sagt nur, was üb
 
 Wenn Sie Vertrauen gewinnen, möchten Sie vielleicht, dass manche Antworten von selbst hinausgehen. Einfache Nachrichten ohne Risiko, etwa eine Eingangsbestätigung, eine Terminbestätigung oder eine Erinnerung.
 
-Mybizz FDA lässt Sie das wählen, eine Nachrichtenart nach der anderen. Aber manches wartet immer auf einen Menschen, egal was Sie einstellen. Preise über Ihren freigegebenen Einstiegspreisen. Angebote. Verträge. Zusagen. Heikle Antworten. Diese gehen nie ohne die Freigabe eines Teammitglieds hinaus.
+Mybizz-FDA lässt Sie das wählen, eine Nachrichtenart nach der anderen. Aber manches wartet immer auf einen Menschen, egal was Sie einstellen. Preise über Ihren freigegebenen Einstiegspreisen. Angebote. Verträge. Zusagen. Heikle Antworten. Diese gehen nie ohne die Freigabe eines Teammitglieds hinaus.
 
 Kontrolle ist also keine Einstellung, die Sie vergessen könnten. Sie ist fest eingebaut in die Arbeitsweise des Empfangs.
 
@@ -91,7 +91,7 @@ Sie arbeiten sie in wenigen Minuten ab, wann immer Sie eine Lücke haben. Der Ku
 **Scene 9 — Schnelligkeit und Kontrolle, zusammen**
 *On screen: an enquiry arrives; a draft appears in seconds; the owner approves; the customer replies "Perfect, thank you."*
 
-Genau für diese Balance wurde Mybizz FDA entwickelt. Die KI übernimmt den langsamen Teil: lesen, sortieren, entwerfen, freie Termine in Ihrem Kalender finden. Sie übernehmen den Teil, der zählt: entscheiden, was Ihr Unternehmen sagt.
+Genau für diese Balance wurde Mybizz-FDA entwickelt. Die KI übernimmt den langsamen Teil: lesen, sortieren, entwerfen, freie Termine in Ihrem Kalender finden. Sie übernehmen den Teil, der zählt: entscheiden, was Ihr Unternehmen sagt.
 
 Sie müssen nicht zwischen schnell antworten und gut antworten wählen.
 

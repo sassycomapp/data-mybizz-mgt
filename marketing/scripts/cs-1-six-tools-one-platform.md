@@ -1,7 +1,7 @@
 ---
 title: "cs-1-six-tools-one-platform"
 doc-id: "mb-ab5d4c03"
-updated: "2026-12-10"
+updated: "2026-12-13"
 ---
 # Script — CS-1 Six Tools, One Platform
 
@@ -55,7 +55,7 @@ Who are your best customers? Which services bring in the most? Which invoices ar
 **Scene 5 — One platform instead**
 *On screen: the six tools fold into one shape with the Mybizz logo.*
 
-Mybizz CS takes a different approach. It isn't a booking app, a CRM or a website builder. It's all of them at once, in one connected platform.
+Mybizz-CS takes a different approach. It isn't a booking app, a CRM or a website builder. It's all of them at once, in one connected platform.
 
 Your business gets its own professional website, with a blog and landing pages. Booking and scheduling for the way you deliver your services. Payments through your own Stripe account. A CRM, a sales pipeline and quotes. Email on your own domain, with a shared team inbox and email marketing. Invoicing and accounts. Time tracking. Reviews. A customer portal. AI help with writing. And voice access to your business from your phone.
 
@@ -80,12 +80,12 @@ There's no stack of integrations to build, and no technical degree required.
 
 Each team member gets their own sign-in, access level and email address. Each person who delivers a service gets their own calendar. Each salesperson works their own deals.
 
-And the price doesn't change as your team grows. Mybizz CS is one price for the whole business, whether you're on your own or a team of ten.
+And the price doesn't change as your team grows. Mybizz-CS is one price for the whole business, whether you're on your own or a team of ten.
 
 **Scene 9 — Your own, private instance**
 *On screen: one separate house per business, each with its own key.*
 
-Each business gets its own private instance of Mybizz CS, on its own domain, with its own database. Your data isn't mixed with anyone else's, and it's backed up to your own storage every day.
+Each business gets its own private instance of Mybizz-CS, on its own domain, with its own database. Your data isn't mixed with anyone else's, and it's backed up to your own storage every day.
 
 **Scene 10 — Email on your own domain**
 *On screen: team email addresses with the business's own domain, and a shared inbox.*
@@ -111,7 +111,7 @@ No more piecing the picture together from four different tools.
 **Scene 13 — Built for consulting and service businesses**
 *On screen: examples: a consultant, a coach, a therapist, a designer, a trainer.*
 
-Mybizz CS is built for consulting and service businesses of every kind: consultants and coaches, therapists and trainers, designers and agencies, businesses that see clients in person and businesses that work entirely online.
+Mybizz-CS is built for consulting and service businesses of every kind: consultants and coaches, therapists and trainers, designers and agencies, businesses that see clients in person and businesses that work entirely online.
 
 Whether you sell your time by the hour, run sessions and packages, or deliver fixed-price pieces of work, the platform is built around how you actually serve your customers.
 
@@ -128,5 +128,5 @@ SC-1, the standard marketing outro (`shared-clip-scripts.md`).
 
 ## Facts to check before the final render
 
-- The feature list matches Mybizz CS brand profile section 2 and concept section 1; the team and pricing statements match concept section 9.1 (unlimited team members included).
+- The feature list matches Mybizz-CS brand profile section 2 and concept section 1; the team and pricing statements match concept section 9.1 (unlimited team members included).
 - No competitor is named and no prices are stated in this video; prices are the subject of CS-4.

@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-explainer"
 doc-id: "mb-83e32e8f"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Web and Email — Explainer
 
@@ -14,8 +14,8 @@ Mybizz has five working mybizz.live email addresses at no cost. Each address has
 | Address | Use | Sends mail |
 |---|---|---|
 | `hello@mybizz.live` | The main business address: every Mybizz account, marketing, teardowns and general enquiries | Yes; the default sender |
-| `support@mybizz.live` | Client support, as named in the Mybizz FDA legal policies | Yes |
-| `abuse@mybizz.live` | Abuse reports, as named in the Mybizz FDA operations plan | No; receives only |
+| `support@mybizz.live` | Client support, as named in the Mybizz-FDA legal policies | Yes |
+| `abuse@mybizz.live` | Abuse reports, as named in the Mybizz-FDA operations plan | No; receives only |
 | `david@mybizz.live` | David's named work address: the primary email of David's LinkedIn account | No; receives only |
 | `admin@mybizz.live` | Sign-ins for the administration of Mybizz services | No; receives only |
 

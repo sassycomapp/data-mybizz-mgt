@@ -1,7 +1,7 @@
 ---
 title: "fda-3-separate-tools-against-one-front-desk-de"
 doc-id: "mb-461f3581"
-updated: "2026-12-08"
+updated: "2026-12-13"
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (German)
 
@@ -62,7 +62,7 @@ Niemand merkt es, weil es keinen einzigen Ort gibt, der es zeigen würde.
 **Scene 6 — Stattdessen ein Empfang**
 *On screen: the separate tools fold into one shape with the Mybizz logo.*
 
-Mybizz FDA, der Mybizz Front Desk Assistant, ersetzt dieses Flickwerk durch einen einzigen Empfang.
+Mybizz-FDA, der Mybizz Front Desk Assistant, ersetzt dieses Flickwerk durch einen einzigen Empfang.
 
 Ihre E-Mails, Ihr Website-Formular, Ihr Webchat und Ihre SMS kommen alle an einem Ort an. Ihr KI-Empfang liest jede Anfrage, legt den Kunden automatisch an und entwirft eine Antwort in Ihrem Ton, aus den Fakten, die Sie ihm gegeben haben. Sie geben sie frei, und sie geht über den Kanal zurück, über den sie kam.
 
@@ -83,7 +83,7 @@ Keine Tabelle zu pflegen. Kein Kopieren zwischen Werkzeugen.
 **Scene 9 — Ein Preis, das ganze Team**
 *On screen: one price tag: £45 a month, every team member included.*
 
-Und statt mehrerer Abos, die mit Ihrem Team wachsen, hat Mybizz FDA einen festen Preis: fünfundvierzig Pfund im Monat, alle Teammitglieder inklusive. Kein Vertrag, keine Einrichtungsgebühr und keine Zusatzpakete.
+Und statt mehrerer Abos, die mit Ihrem Team wachsen, hat Mybizz-FDA einen festen Preis: fünfundvierzig Pfund im Monat, alle Teammitglieder inklusive. Kein Vertrag, keine Einrichtungsgebühr und keine Zusatzpakete.
 
 Ein paar Kosten bleiben bei Ihnen, weil sie wirklich Ihre sind: die KI-Nutzung über Ihr eigenes KI-Konto, die SMS über Ihren eigenen Handyvertrag und Speicher über das Gratiskontingent Ihres eigenen Speicherkontos hinaus. Die bezahlen Sie direkt, zum Selbstkostenpreis, ohne Aufschlag.
 
