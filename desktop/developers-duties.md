@@ -2,7 +2,7 @@
 
 title: "developers-duties"
 doc-id: "mb-85e657ca"
-updated: "2026-12-13"
+updated: "2026-12-14"
 
 ---
 
@@ -88,7 +88,3 @@ The agent does these itself when the event happens, and gives the developer the 
    - What: the memory-system diagnostic (2026-12-13, and since 2026-12-04) finds an old `ANTHROPIC_API_KEY` still exported in WSL. It overrides GBrain's own configured key, so each diagnostic run has to work around it.
    - Ask Claude for a read-only command that shows where the export is set, without printing the key, then the fix you approve. Claude cannot read `~/.secrets` itself.
    - Why: Claude Code must sign in with the Claude subscription, never with this key.
-
-5. **Clear the GBrain lint backlog on the `default` source.**
-   - What: the dream cycle reports 904 lint warnings on `project-library-global` (870 on 2026-12-04), growing slowly.
-   - Ask Claude to list the warning types and propose one batch fix for your approval.
