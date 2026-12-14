@@ -36,9 +36,9 @@ The one task list of Mybizz. It holds only tasks that cannot be resolved at once
 
 ## mb-1-fda, mb-2-subs, mb-4-ecom
 
-1. **Enter each project into PDLF.** Each starts with Step 11 in its own workspace (Projects-FDA, Projects-Subs, Projects-Ecom). For `mb-4-ecom`, Step 11 refiles its documents by the approved refile map and moves its Medusa material from `wip\` into `reference-platform-local\` (`source\`, `reference\`, `notes\`) with David's permission.
-   - **Why it waits:** the development order: `mb-3-cs` first, then `mb-1-fda`; `mb-4-ecom` follows `mb-3-cs`.
-   - **Released by:** the end of the `mb-3-cs` run.
+1. **Enter each project into PDLF,** each in its own workspace (Projects-FDA, Projects-Ecom, Projects-Subs), by the order of [[[default:project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/project-suite-scope/mybizz-suite-design.md), section 3.1. `mb-1-fda` enters at Step 3 and runs alongside `mb-3-cs`, building each global feature after `mb-3-cs` finishes it. For `mb-4-ecom`, Step 11 refiles its documents by the approved refile map and moves its Medusa material from `wip\` into `reference-platform-local\` (`source\`, `reference\`, `notes\`) with David's permission.
+   - **Why it waits:** the order of work: `mb-1-fda` starts once the `mb-3-cs` re-run is under way; `mb-4-ecom` starts when `mb-3-cs` is complete; `mb-2-subs` starts when `mb-4-ecom` is complete.
+   - **Released by:** `mb-1-fda`: David starting its run after the `mb-3-cs` re-run begins. `mb-4-ecom`: the end of the `mb-3-cs` run. `mb-2-subs`: the end of the `mb-4-ecom` run.
 
 ## PDLF
 
