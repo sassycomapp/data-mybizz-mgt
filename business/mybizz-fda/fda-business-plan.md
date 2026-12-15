@@ -1,6 +1,6 @@
 ---
 title: "fda-business-plan"
-updated: "2026-12-13"
+updated: "2026-12-15"
 doc-id: "mb-0defdbae"
 ---
 # Mybizz-FDA — Business Plan
@@ -14,7 +14,7 @@ doc-id: "mb-0defdbae"
 Mybizz-FDA is an AI front desk for consulting and service businesses. It answers every enquiry in the client's voice, books the meeting and follows up, on email, website, WhatsApp and SMS, with the client in control.
 
 - **Price:** [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 7.
-- **Place in Mybizz:** Mybizz-FDA is the proof of concept of Mybizz-CS. The two are separate products with separate sign-ups. The company plan, funding and budget are in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md).
+- **Place in Mybizz:** Mybizz-FDA is the proof of concept of Mybizz-CS. The two are separate products with separate sign-ups. Mybizz may credit the unused part of a client's paid Mybizz-FDA term to a new Mybizz-CS account, as an administrative action. The company plan, funding and budget are in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md).
 
 ---
 

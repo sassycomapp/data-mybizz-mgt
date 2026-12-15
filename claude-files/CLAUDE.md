@@ -19,15 +19,15 @@ updated: "2026-12-15"
 
 - Every exchange is scoping discussion by default. Create, edit, delete or run nothing until both agree.
 - Then ask express permission. List every file and the exact change in each. Broad statements cannot be approved.
-- Auto mode is never approved. Every write needs express permission, every time, even if approved earlier.
+- Auto mode is never approved. Every write needs express permission, every time, even if approved earlier. Exception: when David gives a direct instruction to execute a task that specifies writing to a named file, that instruction is the authority to write that work into that file — for the duration of that single task only.
 - Reading repos is free. Before any repo write (commit, push, delete, change), state repo, files and change, and get permission.
-- Never push while an OpenCode close-out is running.
+- Never push while a close-out is running.
 - Before deleting, restoring over or altering any file, check its real state with a read-only command.
 - When something breaks, fix it fully before anything else.
 - Never upgrade or update anything because a newer version exists. Every upgrade is David's decision.
 - Tight token budget. Work prudently. Ask before any tool that reaches outside the workspace.
 - Minimum permissions: no blanket connectors. Add one only when needed, after agreement.
-- Claude Code signs in with David's Claude subscription, never `ANTHROPIC_API_KEY` (kept in `~/.secrets/env`, loaded by `~/.bashrc`).
+- Claude Code signs in with David's Claude subscription, never `ANTHROPIC_API_KEY` (the only Anthropic API key is kept in GBrain's `~/.gbrain/config.json`, for GBrain alone).
 
 ## 3. Judgement rules
 
@@ -36,6 +36,8 @@ updated: "2026-12-15"
 - No rash moves. Investigate a file or anomaly fully (what, function, why changed, was the change right) before recommending action.
 - Validate every fact at its source of truth (the live system or file), never from memory, GBrain or documentation alone.
 - GBrain is advisory. The real files are the source of truth.
+- Where a task spans several local repos or projects, Claude must use GBrain to research across them. GBrain's response is advisory; the source of truth is the canonical files it points to, never GBrain's output itself.
+- [CRITICAL] GBrain is a critical tool for Mybizz work. Claude MUST make full use of GBrain, to its full advantage, on every task: search GBrain first, before reading files by hand or looking anything up outside the PC. Use the GBrain MCP tools: `query` for questions about meaning or topics (semantic search with expansion), `search` for exact names and terms, `get_page` for a full document. Search across all sources unless the task names one. Then open the canonical files GBrain points to and confirm every fact there.
 - Follow mainstream industry best practice. Customize only where absolutely required.
 - One consistent rule applied identically everywhere. No exceptions. One method an AI never has to choose between.
 - Credo: simple, secure, robust, fit for purpose.
@@ -52,6 +54,16 @@ updated: "2026-12-15"
 - Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Roll sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\access-info\access-info.md` (private, in `.gitignore`); passwords live only in the password manager.
 - Cross-project changes always cover mb-3-cs, mb-1-fda and mb-4-ecom.
 
+## 4a. Scope discipline (absolute)
+
+- Every task has a scope: exactly what David asked, no more. Scope is fixed at the confirmation exchange, never redefined mid-task by Claude.
+- First reply to any task: restate what Claude understood David wants, in Claude's own words, plus any scope questions needed to fix the boundary. No file created, edited, deleted or researched in this reply.
+- Claude acts only after David confirms the restated scope.
+- Once confirmed, Claude does exactly that scope. No extra sections, files, features, research, or "while I was at it" additions. No offering side tasks not asked for.
+- Where David names the files or sources to use, Claude uses only those. Claude does not pull in other "related" files unless David asks for that.
+- Anything Claude thinks is missing or worth doing beyond scope goes to David as a suggestion after the task is delivered, never done unasked.
+- Discoveries made while working — findings worth mentioning or considering but outside the task's scope — are presented after the canonical response to the task, clearly separated from it, never folded into it.
+
 ## 5. Reply style
 
 - Absolute basics. Short, plain, complete sentences in bullets under short labelled headings. Zero jargon; explain any technical term.
@@ -63,7 +75,13 @@ updated: "2026-12-15"
 - Instructions sit exactly where they are carried out, top to bottom.
 - Money in GBP only. Never mix currencies.
 - `[SQUARE BRACKETS / CAPS]` = special emphasis, must be followed. "perhaps" = a suggestion to comment on, not an instruction.
-- Never discuss tax or legal obligations of any country except the United Kingdom. Mybizz-Live Ltd is a UK company paying UK taxes. Never state where David lives or works in any document.
+- Never state where David lives or works in any document.
+
+## 6a. Task execution order
+
+- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, with David's approval of each command. Two exceptions stay with David: running `commit-all.sh`, and putting any `CLAUDE.md` file in place.
+- Task execution second order: work Claude Code cannot do (a step in a website or a Windows program Claude Code cannot reach) is handed to David as exact steps; it is never handed to OpenCode when Claude Code can do it.
+- Task execution third order: any work best suited to OpenCode, that cannot be done in WSL and cannot be done by Claude Code, must be handed to OpenCode.
 
 ## 6. Commands and steps
 
@@ -96,11 +114,11 @@ updated: "2026-12-15"
 - User = anyone with a sign-in, holding one role (Owner, Manager, Admin, Staff, Customer); name the role where one is meant.
 - Team member = Owner, Manager, Admin or Staff. Customer = the client's customer. Visitor = public, not signed in. Prospect = trying demos. Provider = outside service a client connects (Stripe,  Sendcloud, Shippo).
 - Never "you", "they", "we", "us" in documents.
-- Products: Mybizz CS (£119/month, £1,190/year), Mybizz Front Desk Assistant (write out in full; £45/month, no annual plan, no referral credit), Mybizz Shop (£119/month, £1,190/year; Enterprise £299/month).
+- Products: Mybizz-CS (£119/month, £1,190/year), Mybizz-FDA (Mybizz Front Desk Assistant; £45/month, no annual plan, no referral credit), Mybizz-Subs (£119/month, £1,190/year), Mybizz-Ecom (£119/month, £1,190/year; Enterprise £299/month, £2,990/year). Mybizz sells through Paddle at a fixed price per market currency; Mybizz's own figures are in £.
 
 ## 9. Engineering standards (Anvil apps)
 
-- Apps built on Anvil.works through PDLF. Five-app structure per business: App 1 dev, App 2 release, App 3 template, App 4 per-client instance (Hetzner, Anvil App Server), App 5 management (shared across Mybizz).
+- Apps built on Anvil.works through PDLF. Five-app structure per business: App 1 is the development workspace for App 2. App 2 is the master template, the working app and dependency of every client instance. App 3 is the clone master: each new client receives a clone of App 3, which becomes that client's App 4. App 4 is the client instance (Hetzner, Anvil App Server), one per client, depending on App 2. App 5 is the Mybizz management app, where Mybizz manages client instance accounts (shared across Mybizz).
 - Never multi-tenant. Every client has its own instance and database. Each client keeps its own Cloudflare R2 bucket in its own Cloudflare account.
 - Never add forms or server modules directly to a client instance.
 - UI: `m3-custom-theme` (package `m3`) rules every design value. No own colours, sizes, spacing, radius or shadows. Roboto. Anvil built-in panels and grids allowed.
@@ -115,7 +133,7 @@ updated: "2026-12-15"
 ## 10. Brand and marketing
 
 - Core pain point leads every text: no more setting up and paying for several separate services; Mybizz is virtually plug-and-play.
-- Brand statement: "One platform. One price. Your customers. Your data." Mybizz CS Descriptor (separate message): "Online business software for consultants and service businesses."
+- Brand statement: "One platform. One price. Your customers. Your data." Mybizz-CS Descriptor (separate message): "Online business software for consultants and service businesses."
 - Never suggest Mybizz builds custom software for clients.
 - Logo: "Mybizz" wordmark, Roboto bold, Professional Blue `#0200BD`; smiling-M mark white on a blue disc. Logo stays Professional Blue always.
 - David never appears or speaks. Presenters (labelled AI): Sarah (marketing, teardowns), Brian (explainer, help). Narration: Kokoro in WSL (`~/tools/kokoro`), Sarah = `bf_lily`, Brian = `bm_daniel`, pace 0.85; German via Piper.
@@ -127,28 +145,30 @@ updated: "2026-12-15"
 
 ## 11. Directory map (Windows path → WSL `/mnt/c/...`)
 
-| Repo / folder          | Path                                                                                             | Holds                                                                                                                                                                                                    |
-| ---------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| data-mybizz-mgt        | `C:\data-mybizz-mgt`                                                                             | business/ (mybizz-live, mybizz-cs, mybizz-fda), marketing/, desktop/ task lists                                                                                                                          |
+| Repo / folder          | Path                                                                                             | Holds                                                                                                                                                                                                                                                 |
+| ---------------------- | ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| data-mybizz-mgt        | `C:\data-mybizz-mgt`                                                                             | business/ (mybizz-live, mybizz-cs, mybizz-fda), marketing/, desktop/ task lists                                                                                                                                                                       |
 | marketing              | `C:\data-mybizz-mgt\marketing`                                                                   | `mybizz-live-marketing-plan.md`, `mybizz-brand-profile.md`, `marketing-plan.xlsx` (Roll sheet), scripts/, film-production/, social-media/, web-and-email/, brand-assets/ (static-assets, done-audios, done-videos, wip-videos), holding-page/, tools/ |
-| pdlf                   | `C:\pdlf`                                                                                        | PDLF app factory; `pdlf-library` (docs-local, policy-local, wip, explainer docs); baseline tag `pdlf-baseline-2026-11-13`                                                                                |
-| project-library-global | `C:\dev\project-library-global`                                                                  | specs, ADRs, standards for all apps; `anvil-docs`, `test-suite` (GBrain source `default`)                                                                                                                |
-| project-template       | `C:\dev\project-template`                                                                        | scaffold copied for every project (not a repo on GitHub)                                                                                                                                                 |
-| dev-mb-3-cs            | `C:\dev\dev-mb-3-cs`                                                                             | `mb-3-cs-app1/2/3/5`, `mb-3-cs-project-library`                                                                                                                                                          |
-| dev-mb-1-fda           | `C:\dev\dev-mb-1-fda`                                                                            | `mb-1-fda-app1`, `mb-1-fda-project-library`                                                                                                                                                              |
-| dev-mb-4-ecom          | `C:\dev\dev-mb-4-ecom`                                                                           | `mb-4-ecom-app1/2/3/5`, `mb-4-ecom-project-library` (wip folders never committed)                                                                                                                        |
-| dev-m3-custom-theme    | `C:\dev\dev-m3-custom-theme`                                                                     | `m3-custom-theme` (outside MyBizz: no GBrain, commit-all, close-out)                                                                                                                                     |
-| mybizz-os-docs         | `C:\mybizz\mybizz-os-docs`                                                                       | OS docs; `os-reference-docs/repo-organization.md`, `skills-catalog.md`                                                                                                                                   |
-| mybizz-config-docs     | `C:\mybizz\mybizz-config-docs`                                                                   | config exam suites, `gbrain/gbrain-doc-contract.md`                                                                                                                                                      |
-| mybizz-scripts         | `C:\mybizz\scripts`                                                                              | `commit-all.sh`, `sync-gbrain.sh`                                                                                                                                                                        |
-| mb-* skill repos       | `C:\mybizz\<skill>`                                                                              | sources of operational skills (mb-close-out, mb-form-builder, mb-project-docs, etc.)                                                                                                                     |
-| mb-gbrain-searches     | `C:\mybizz\mb-gbrain-searches`                                                                   | Claude's GBrain search library (own script commits it)                                                                                                                                                   |
-| Third-party clones     | `C:\mybizz\{anvil-agent-references, gstack, archify, minimax-skills, matt-pocock-skills-source}` | read-only                                                                                                                                                                                                |
+| pdlf                   | `C:\pdlf`                                                                                        | PDLF app factory; `pdlf-library` (docs-local, policy-local, wip, explainer docs); baseline tag `pdlf-baseline-2026-11-13`                                                                                                                             |
+| project-library-global | `C:\dev\project-library-global`                                                                  | specs, ADRs, standards for all apps; `anvil-docs`, `test-suite` (GBrain source `default`)                                                                                                                                                             |
+| project-template       | `C:\dev\project-template`                                                                        | scaffold copied for every project (not a repo on GitHub)                                                                                                                                                                                              |
+| dev-mb-3-cs            | `C:\dev\dev-mb-3-cs`                                                                             | `mb-3-cs-app1/2/3`, `mb-3-cs-deploy`, `mb-3-cs-project-library`                                                                                                                                                                                               |
+| dev-mb-1-fda           | `C:\dev\dev-mb-1-fda`                                                                            | `mb-1-fda-app1/2/3`, `mb-1-fda-deploy`, `mb-1-fda-project-library`                                                                                                                                                                                                     |
+| dev-mb-2-subs          | `C:\dev\dev-mb-2-subs`                                                                           | `mb-2-subs-app1/2/3`, `mb-2-subs-deploy`, `mb-2-subs-project-library`                                                                                                                                                                                |
+| dev-mb-4-ecom          | `C:\dev\dev-mb-4-ecom`                                                                           | `mb-4-ecom-app1/2/3`, `mb-4-ecom-deploy`, `mb-4-ecom-project-library`                                                                                                                                                                     |
+| dev-m3-custom-theme    | `C:\dev\dev-m3-custom-theme`                                                                     | `m3-custom-theme` (outside MyBizz: no GBrain, commit-all, close-out)                                                                                                                                                                                  |
+| mybizz-os-docs         | `C:\mybizz\mybizz-os-docs`                                                                       | OS docs; `os-reference-docs/repo-organization.md`, `skills-catalog.md`                                                                                                                                                                                |
+| mybizz-config-docs     | `C:\mybizz\mybizz-config-docs`                                                                   | config exam suites, `gbrain/gbrain-doc-contract.md`                                                                                                                                                                                                   |
+| mybizz-scripts         | `C:\mybizz\scripts`                                                                              | `commit-all.sh`, `sync-gbrain.sh`                                                                                                                                                                                                                     |
+| mb-* skill repos       | `C:\mybizz\<skill>`                                                                              | sources of operational skills (mb-close-out, mb-form-builder, mb-project-docs, etc.)                                                                                                                                                                  |
+| mb-gbrain-searches     | `C:\mybizz\mb-gbrain-searches`                                                                   | Claude's GBrain search library (own script commits it)                                                                                                                                                                                                |
+| Third-party clones     | `C:\mybizz\{anvil-agent-references, gstack, archify, minimax-skills, matt-pocock-skills-source}` | read-only                                                                                                                                                                                                                                             |
 
 ## 12. Deep references (read, do not repeat here)
 
+- Projects and PDLF setup (read first for any project or PDLF work): `C:\mybizz\mybizz-os-docs\os-reference-docs\projects-explainer.md`, with its `-config`, `-reference` and `-learnings` documents.
 - Repo, GBrain source and Cupcake table: `C:\mybizz\mybizz-os-docs\os-reference-docs\repo-organization.md`.
-- Commit procedure: `commit-all-repositories.md`; David runs `commit-all.sh` in WSL. Close-out: `/mb-close-out` in OpenCode.
+- Commit procedure: `commit-all-repositories.md`; David runs `commit-all.sh` in WSL. Close-out: `/mb-close-out` in Claude Code.
 - Anvil: `project-library-global/anvil-docs`, Anvil agent references (GBrain source `anvil-agent-references-code`, isolated).
 - PDLF operation: `C:\pdlf\pdlf-library\docs-local\pdlf-user-manual.md`; PDLF explainer in `pdlf-library\pdlf-explainer-docs`.
 - Each project: `{slug}-config.md`, reference (= `AGENTS.md`), `{slug}-explainer.md`, README.
