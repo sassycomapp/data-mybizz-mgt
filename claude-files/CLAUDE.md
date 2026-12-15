@@ -109,8 +109,8 @@ updated: "2026-12-15"
 
 ## 8. Naming (parties and brand)
 
-- Mybizz = the business (legal name Mybizz-Live Ltd, UK). Domain `mybizz.live`. "mybizz" = generic folder name.
-- The developer = David (never "Owner"). Client (operator) = business subscribing to Mybizz. Owner = the client's top role.
+- Mybizz = the business. Who its legal party is, is a business fact in `C:\data-mybizz-mgt\business\mybizz-live\mybizz-live-business-plan.md`. Domain `mybizz.live`. "mybizz" = generic folder name.
+- The developer = David (never "Owner"). Client = business subscribing to Mybizz. Owner = the client's top role.
 - User = anyone with a sign-in, holding one role (Owner, Manager, Admin, Staff, Customer); name the role where one is meant.
 - Team member = Owner, Manager, Admin or Staff. Customer = the client's customer. Visitor = public, not signed in. Prospect = trying demos. Provider = outside service a client connects (Stripe,  Sendcloud, Shippo).
 - Never "you", "they", "we", "us" in documents.
