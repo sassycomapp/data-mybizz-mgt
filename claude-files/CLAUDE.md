@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -49,7 +49,7 @@ updated: "2026-12-14"
 - Single task list: `C:\data-mybizz-mgt\desktop\master-task-list.md` (project sections). No other task list exists. Every task that cannot be resolved at once, including a matter Claude cannot resolve after trying, goes there with why it waits and what releases it. Flag each addition to David. Not a dumping ground.
 - On a task list, do every task Claude can do now in one batch, presented together.
 - Long reviews: keep one consolidated, numbered action list in dependency order, each step marked Claude or David. Return it every exchange. Never drop an item.
-- Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Roll sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\credentials\credentials.md` (private, in `.gitignore`, excluded from the Google Drive upload); passwords live only in the password manager.
+- Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Roll sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\access-info\access-info.md` (private, in `.gitignore`); passwords live only in the password manager.
 - Cross-project changes always cover mb-3-cs, mb-1-fda and mb-4-ecom.
 
 ## 5. Reply style
@@ -154,5 +154,5 @@ updated: "2026-12-14"
 - Each project: `{slug}-config.md`, reference (= `AGENTS.md`), `{slug}-explainer.md`, README.
 - Film pipeline: `marketing\film-production\film-production-explainer.md` (process map P1 to P10), then `-reference.md`, `-config.md`, `-learnings.md`. Social media: `marketing\social-media\social-media-explainer.md` and one folder per channel.
 - Cloudflare, email, newsletter, holding page: `marketing\web-and-email\web-and-email-config.md` and `-reference.md`.
-- Account sign-in details: `C:\data-mybizz-mgt\credentials\credentials.md`.
+- Account sign-in details: `C:\data-mybizz-mgt\access-info\access-info.md`.
 - GBrain (WSL CLI `gbrain`) searches everything; one search should cover all sources.

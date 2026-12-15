@@ -2,7 +2,7 @@
 
 title: "developers-duties"
 doc-id: "mb-85e657ca"
-updated: "2026-12-14"
+updated: "2026-12-15"
 
 ---
 
@@ -14,7 +14,7 @@ The duties only the developer can carry out. Each one says when it applies, what
 
 ### Runs by itself: nothing to do
 
-- **Morning Tasks, at every logon:** the daily copy, the OpenCode clean-up, the weekly backup and the monthly Ubuntu export. How it works: [[[mybizz-os-docs:operating-procedures/morning-tasks-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/morning-tasks-explainer.md).
+- **Morning Tasks, at every logon:** the OpenCode clean-up and the weekly backup to Google Drive. How it works: [[[mybizz-os-docs:operating-procedures/morning-tasks-explainer]]](C:/mybizz/mybizz-os-docs/operating-procedures/morning-tasks-explainer.md).
 - **commit-all, every time it runs:** copies each changed MyBizz skill into its installed OpenCode copy, rebuilds gstack's OpenCode skills when gstack's sources changed, and refreshes the graph of each app repository committed since its last graph.
 
 ### Your duties

@@ -14,8 +14,8 @@ Models/models 24 sept.xlsx
 /mybizz-fda/temp/
 __pycache__/
 
-# Credentials stay on the PC only
-/credentials/
+# Account access information stays off GitHub
+/access-info/
 
 # Archive of originals before edits stays on the PC only
 /archive/
