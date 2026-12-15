@@ -33,6 +33,7 @@ The one task list of Mybizz. It holds only tasks that cannot be resolved at once
    
    - At the start, while `concept-locked` is reopened: business and marketing content moves out of `mb-3-cs-concept.md` (sections 3, 6, 9 and 12) to `C:\data-mybizz-mgt\business` or `C:\data-mybizz-mgt\marketing`.
    - After Step 22, before Step 23: the financial realignment. The pending entry of `schema-migration-log.md` (with task 1's tables) goes into `mb-3-cs-app1/anvil.yaml` through the `anvil-yaml` skill, then David's Resolve; the Step 19 ticket list and the flow diagrams for onboarding, settings, booking payment and cancellation, invoicing and credit notes, Stripe checkout and webhooks, and accounts export are refreshed; `DC-05`, `DC-10`, `DC-16` and `PR-01` are re-run; a new Step 22 receipt is written, with the ledger note in `docs-local\b16-financial-realignment.md`. The App 2 master template takes the local currencies, the three policy tables and the Mybizz Enterprise plan.
+   - During the re-run, every document the re-run touches uses the glossary's terms: meeting type (never "delivery mode"), team member, Staff and user as `GLOSSARY.md` defines them, and broadcast (never "newsletter"). When the onboarding flow is redrawn, the flow-51 card's step-1 label ("Password / FIDO2 enrol") is corrected.
    - **Why it waits:** PDLF runs one step per session in the Projects-CS workspace, after task 1.
    - **Released by:** David starting `/pdlf-init` in Projects-CS.
 
@@ -86,13 +87,9 @@ The one task list of Mybizz. It holds only tasks that cannot be resolved at once
 
 8. **Finish PDLF:** review PDLF as a whole; David backs up `C:\pdlf\` in full; the design of a step module, and how `pdlf-init` loads it, is settled with David; then every step's module is written from its proven suite and its build plan deleted.
    
+   - The review includes the two open proving-run findings of Step 16 (`mb-3-cs-b16-app1-receipt.md`, "Proving-run findings" 1 and 2): no rule yet for a change David authorises after a later step's approval, and the architecture renderer has no README with a layout budget.
    - **Why it waits:** it needs `mb-3-cs` through every phase.
    - **Released by:** the end of the `mb-3-cs` run.
-
-9. **Make the project template general after each project:** every item a project's design marked `common` that is not yet in the template is made general and placed there (adr-common-and-trade-modules).
-   
-   - **Why it waits:** it follows each finished project.
-   - **Released by:** each project's end, first `mb-3-cs`.
 
 ## OpenCode
 
