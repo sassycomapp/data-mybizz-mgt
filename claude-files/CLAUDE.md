@@ -112,7 +112,7 @@ updated: "2026-12-15"
 - Mybizz = the business. Who its legal party is, is a business fact in `C:\data-mybizz-mgt\business\mybizz-live\mybizz-live-business-plan.md`. Domain `mybizz.live`. "mybizz" = generic folder name.
 - The developer = David (never "Owner"). Client = business subscribing to Mybizz. Owner = the client's top role.
 - User = anyone with a sign-in, holding one role (Owner, Manager, Admin, Staff, Customer); name the role where one is meant.
-- Team member = Owner, Manager, Admin or Staff. Customer = the client's customer. Visitor = public, not signed in. Prospect = trying demos. Provider = outside service a client connects (Stripe,  Sendcloud, Shippo).
+- Team member = Owner, Manager, Admin or Staff. Customer = the client's customer. Visitor = public, not signed in. Prospect = trying demos. Provider = outside service a client connects (Stripe, Easyship).
 - Never "you", "they", "we", "us" in documents.
 - Products: Mybizz-CS (£119/month, £1,190/year), Mybizz-FDA (Mybizz Front Desk Assistant; £45/month, no annual plan, no referral credit), Mybizz-Subs (£119/month, £1,190/year), Mybizz-Ecom (£119/month, £1,190/year; Enterprise £299/month, £2,990/year). Mybizz sells through Paddle at a fixed price per market currency; Mybizz's own figures are in £.
 

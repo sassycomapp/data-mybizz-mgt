@@ -39,7 +39,7 @@ The one task list of Mybizz. It holds only tasks that cannot be resolved at once
 
 ## mb-1-fda, mb-2-subs, mb-4-ecom
 
-1. **Enter each project into PDLF,** each in its own workspace (Projects-FDA, Projects-Ecom, Projects-Subs), by `/pdlf-init` at entry point 03 (`new-app-with-context`), because each project's concept already exists. None of the three has a PDLF run yet. Each project builds every global feature from its one design in `project-library-global`. For `mb-4-ecom`, Step 11 refiles its documents by the approved refile map and moves its Medusa material from `wip\` into `reference-platform-local\` (`source\`, `reference\`, `notes\`) with David's permission.
+1. **Enter each project into PDLF,** each in its own workspace (Projects-FDA, Projects-Ecom, Projects-Subs), by `/pdlf-init` at entry point 03 (`new-app-with-context`), because each project's concept already exists. None of the three has a PDLF run yet. Each project builds every global feature from its one design in `project-library-global`. For `mb-4-ecom`, Step 11 refiles its documents by the approved refile map and moves its Medusa material from `wip\` into `reference-platform-local\` (`source\`, `reference\`, `notes\`), which git and GBrain ignore, so Medusa stays outside the project's context, with David's permission.
    - **Why it waits:** David decides when each project starts; that is a business decision.
    - **Released by:** David starting the project's run.
 
