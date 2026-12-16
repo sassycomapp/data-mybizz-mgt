@@ -118,7 +118,7 @@ updated: "2026-12-16"
 
 ## 9. Engineering standards (Anvil apps)
 
-- Apps built on Anvil.works through PDLF. Five-app structure per business: App 1 is the development workspace for App 2. App 2 is the master template, the working app and dependency of every client instance. App 3 is the clone master: each new client receives a clone of App 3, which becomes that client's App 4. App 4 is the client instance (Hetzner, Anvil App Server), one per client, depending on App 2. App 5 is the Mybizz management app, where Mybizz manages client instance accounts (shared across Mybizz).
+- Apps built on Anvil.works through PDLF. Five-app structure per business: App 1 is the development workspace for App 2. App 2 is the master template, the working app and dependency of every client instance. App 3 is the clone master: each new client receives a clone of App 3, which becomes that client's App 4. App 4 is the client instance (Hetzner, Anvil App Server), one per client, depending on App 2. App 5 is the Mybizz management app, `mb-5-mgmt`, where Mybizz manages client instance accounts (shared across Mybizz).
 - Never multi-tenant. Every client has its own instance and database. Each client keeps its own Cloudflare R2 bucket in its own Cloudflare account.
 - Never add forms or server modules directly to a client instance.
 - UI: `m3-custom-theme` (package `m3`) rules every design value. No own colours, sizes, spacing, radius or shadows. Roboto. Anvil built-in panels and grids allowed.
