@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
-updated: "2026-12-13"
+updated: "2026-12-16"
 ---
 # Web and Email — Configuration
 
@@ -30,9 +30,9 @@ A DNS record is one line of the domain's address book: it tells the internet whe
 | # | Type | Name | Content | Proxy status | Purpose | Set by | Change rule |
 |---|---|---|---|---|---|---|---|
 | 1 | A | `mb-3-cs-app1` | `52.56.203.177` | Proxied | Mybizz-CS App 1 on Anvil | PDLF build | Never change from marketing work |
-| 2 | A | `mb-3-cs-app5` | `52.56.203.177` | Proxied | Mybizz-CS App 5 on Anvil | PDLF build | Never change from marketing work |
+| 2 | A | `mb-3-cs-app5` | `52.56.203.177` | Proxied | Mybizz-CS Mgmt on Anvil | PDLF build | Never change from marketing work |
 | 3 | A | `mb-4-ecom-app1` | `52.56.203.177` | Proxied | mb-4-ecom App 1 on Anvil | PDLF build | Never change from marketing work |
-| 4 | A | `mb-4-ecom-app5` | `52.56.203.177` | Proxied | mb-4-ecom App 5 on Anvil | PDLF build | Never change from marketing work |
+| 4 | A | `mb-4-ecom-app5` | `52.56.203.177` | Proxied | mb-4-ecom Mgmt on Anvil | PDLF build | Never change from marketing work |
 | 5 | CNAME | `mybizz.live` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |
 | 6 | CNAME | `www` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |
 | 7 | MX | `mybizz.live` | `route1.mx.cloudflare.net` (priority 42) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |

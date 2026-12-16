@@ -1,6 +1,6 @@
 ---
 title: "fda-operations-plan"
-updated: "2026-12-13"
+updated: "2026-12-16"
 doc-id: "mb-458de800"
 ---
 # Mybizz-FDA — Operations Plan
@@ -11,13 +11,13 @@ How Mybizz-FDA is run day to day: what runs by itself, what the developer does b
 
 ## 1. What Runs by Itself
 
-The Mybizz management app (App 5) and scheduled jobs on each client's copy do this work. App 5 sends the developer one daily summary and an immediate message only when a decision is needed.
+The Mybizz management app (Mgmt) and scheduled jobs on each client's copy do this work. Mgmt sends the developer one daily summary and an immediate message only when a decision is needed.
 
 The schedules, limits and alerts are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-architecture-reference]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-architecture-reference.md) sections 4 and 5.
 
 | Area | How often | Done by | What happens |
 |---|---|---|---|
-| Releases | Each approved release | App 5 | Test client first, then every client; a failed health check rolls the client back |
+| Releases | Each approved release | Mgmt | Test client first, then every client; a failed health check rolls the client back |
 
 ---
 
@@ -25,7 +25,7 @@ The schedules, limits and alerts are in [[[mb-1-fda-project-library:docs-local/m
 
 - Approve each release.
 - Answer support emails within one working day; within four hours when a client cannot work at all.
-- Act on reports to `abuse@mybizz.live`, using App 5's Suspend action.
+- Act on reports to `abuse@mybizz.live`, using Mgmt's Suspend action.
 - Keep the outreach going: the teardown routine in [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) section 8.
 
 ---

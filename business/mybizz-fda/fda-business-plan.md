@@ -1,6 +1,6 @@
 ---
 title: "fda-business-plan"
-updated: "2026-12-15"
+updated: "2026-12-16"
 doc-id: "mb-0defdbae"
 ---
 # Mybizz-FDA — Business Plan
@@ -26,7 +26,7 @@ The problem Mybizz-FDA solves is in [[[mb-1-fda-project-library:docs-local/mb-1-
 
 ## 3. The Product
 
-The product, its hard rules and its channels are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) sections 5 and 6. The client-facing list of features is [[[mb-1-fda-project-library:docs-local/mb-1-fda-feature-list]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-feature-list.md).
+The product, its hard rules and its channels are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) sections 5 and 6. The client-facing list of features is [[[data-mybizz-mgt:business/mybizz-fda/mb-1-fda-feature-list]]](C:/data-mybizz-mgt/business/mybizz-fda/mb-1-fda-feature-list.md).
 
 ---
 

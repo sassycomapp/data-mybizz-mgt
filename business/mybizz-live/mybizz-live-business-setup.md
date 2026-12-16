@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-business-setup"
 doc-id: "mb-2119df24"
-updated: "2026-12-13"
+updated: "2026-12-16"
 ---
 # Mybizz-Live Business Setup
 
@@ -69,7 +69,7 @@ Every step is David's. The steps run in this order.
 | 9 | Set up FreeAgent | Subscribe to FreeAgent's limited company plan. Enter the company number, VAT number, Corporation Tax reference and year end. Connect the Wise GBP balance as a bank feed. | £33 a month |
 | 10 | Enter the VAT number on every supplier account | Add the VAT number to Hetzner, Ubicloud, Anvil, AWS, Cloudflare, Groq, Paddle and every other supplier, so overseas suppliers charge no VAT and the VAT of UK suppliers is reclaimed. | Free |
 | 11 | Become a Paddle seller | Set up Paddle as section 5 describes. | Paddle's fee per payment only |
-| 12 | Connect FreeAgent to App 5 | In FreeAgent, create a separate user for App 5 at the lowest access level that reads the tax timeline. Approve App 5's connection to FreeAgent through that user. Enter the confirmation statement date in App 5. App 5 only reads from FreeAgent and never changes anything there. | Free |
+| 12 | Connect FreeAgent to Mgmt | In FreeAgent, create a separate user for Mgmt at the lowest access level that reads the tax timeline. Approve Mgmt's connection to FreeAgent through that user. Enter the confirmation statement date in Mgmt. Mgmt only reads from FreeAgent and never changes anything there. | Free |
 
 ## 5. Paddle
 
@@ -84,7 +84,7 @@ Paddle carries the work and the legal liability for sales taxes in every country
 | Runs the checkout, takes payment, and renews each subscription every month | Provides the Mybizz service, onboarding and all product support |
 | Charges each client the sales tax of the client's country, and files and pays that tax | Answers support requests and points billing questions to Paddle's buyer portal |
 | Accepts a client's business tax number at checkout, or later from the receipt email, and reissues the receipt | Sets prices and decides refunds |
-| Issues and emails every invoice and receipt, under Paddle's name with the Mybizz logo | Acts on Paddle's notifications through App 5 |
+| Issues and emails every invoice and receipt, under Paddle's name with the Mybizz logo | Acts on Paddle's notifications through Mgmt |
 | Handles fraud checks, chargebacks and failed payment retries | |
 | Pays Mybizz-Live Ltd each month, less Paddle's fee | |
 
@@ -108,8 +108,8 @@ These steps make up step 11 of section 4.
 | 4 | Set the payout account to the Wise GBP account, with payouts in GBP. |
 | 5 | Create the Mybizz-FDA subscription at £45 a month, with the fixed local prices in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 7. Create the Mybizz-CS subscription with two prices, £119 a month and £1,190 a year, and assisted setup as a one-off price of £119, each with the fixed local prices in the other currencies of the billing specification. |
 | 6 | Brand the checkout and the receipts with the Mybizz logo and colours. |
-| 7 | Point Paddle's notifications (webhooks) at App 5, which acts on each new subscription, renewal, failed payment and cancellation, including suspension on day 7 and exit on day 37 after a failed payment, and applies each referral credit as a discount on the referring client's next annual renewal. |
-| 8 | Make one test purchase in Paddle's test environment, and check that App 5 records it and that the receipt arrives. |
+| 7 | Point Paddle's notifications (webhooks) at Mgmt, which acts on each new subscription, renewal, failed payment and cancellation, including suspension on day 7 and exit on day 37 after a failed payment, and applies each referral credit as a discount on the referring client's next annual renewal. |
+| 8 | Make one test purchase in Paddle's test environment, and check that Mgmt records it and that the receipt arrives. |
 
 ## 6. Recurring Obligations
 
@@ -122,9 +122,9 @@ These steps make up step 11 of section 4.
 | Corporation Tax payment | 9 months and 1 day after the year end | Paid from the Wise account | The tax due |
 | ICO fee | Every year | Direct debit | £47 a year |
 | Address package | Every year | Provider renewal of the registered office and director's service address | About £60 a year |
-| Wise bank feed consent | Every 90 days | David renews the consent in FreeAgent when App 5's reminder arrives, so Wise transactions keep arriving | Free |
+| Wise bank feed consent | Every 90 days | David renews the consent in FreeAgent when Mgmt's reminder arrives, so Wise transactions keep arriving | Free |
 
-App 5 reads every tax and accounts deadline from FreeAgent's tax timeline each day and reminds David 30 days before each one. App 5 holds the confirmation statement date itself, because that filing is made at Companies House. App 5 also checks daily that Wise transactions are still arriving in FreeAgent, and messages David when none has arrived for 7 days.
+Mgmt reads every tax and accounts deadline from FreeAgent's tax timeline each day and reminds David 30 days before each one. Mgmt holds the confirmation statement date itself, because that filing is made at Companies House. Mgmt also checks daily that Wise transactions are still arriving in FreeAgent, and messages David when none has arrived for 7 days.
 
 The year end is the last day of the month in which the company was registered, so a company registered in March has its year end on the last day of March each year.
 

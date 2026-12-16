@@ -1,6 +1,6 @@
 ---
 title: "mybizz-live-business-plan"
-updated: "2026-12-13"
+updated: "2026-12-16"
 doc-id: "mb-4f3aa19d"
 ---
 # Mybizz-Live — Business Plan
@@ -67,7 +67,7 @@ The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in 
 ---
 
 ## 4. Company Tasks Done by Hand
-- Renew access keys once a year when App 5 prompts (about 10 minutes).
+- Renew access keys once a year when Mgmt prompts (about 10 minutes).
 - Keep a valid payment card on Hetzner, Ubicloud, Anvil, Amazon Web Services, Groq and Cloudflare.
 - Keep two hardware security keys: one carried daily, one stored safely.
 - Publish the legal texts on mybizz.live and keep them in the operator's current name.
@@ -83,7 +83,7 @@ The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in 
 ### Stage 2 — Mybizz-Live Ltd
 3. **Company:** register Mybizz-Live Ltd from Mybizz-FDA's income, open Wise Business and set up accounting.
 4. **Paddle and legal texts:** move Paddle and every legal text to Mybizz-Live Ltd.
-5. **WhatsApp:** verify Mybizz-Live Ltd with Meta as a Tech Provider; switch WhatsApp on for every client from App 5.
+5. **WhatsApp:** verify Mybizz-Live Ltd with Meta as a Tech Provider; switch WhatsApp on for every client from Mgmt.
 
 The banking, tax and transition detail is in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-launch-and-banking-guide]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-launch-and-banking-guide.md).
 

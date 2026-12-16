@@ -34,7 +34,7 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
    - **Why it waits:** only David can act in the account.
 5. **Anvil:** in App 1's Users service of each project, "Require 2-factor authentication" is on; switch on "Allow 2-factor reset by email".
    - **Why it waits:** only David works in the Anvil editor.
-6. **Easyship:** open a free Easyship account (no card) and read the four points of [[[default:docs-platform/mybizz-easyship-research|Mybizz Easyship Research]]](C:/dev/project-library-global/docs-platform/mybizz-easyship-research.md), section 3; Claude then adds them to its section 1. Before Phase E.
+6. **Easyship:** open a free Easyship account (no card) and read the four points of [[[default:shared-features/shared-f-042/research|Mybizz Easyship Research]]](C:/dev/project-library-global/shared-features/shared-f-042/research.md), section 3; Claude then adds them to its section 1. Before Phase E.
    - **Why it waits:** only David can open the account.
 7. **PostgreSQL clean-up:** Windows has a duplicate `PostgreSQL` service, a `pgvector_user` role and leftover test databases; the WSL databases have never been listed in full. The ledger (`pdlf`, Windows, port 5433) and GBrain (`gbrain`, WSL, port 5432) are the only databases in use. Claude gives a read-only census of both servers, then the removals David approves.
    - **Why it waits:** removals on the database servers are David's to run.
