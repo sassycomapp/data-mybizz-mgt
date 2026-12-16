@@ -42,7 +42,7 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
    - **Why it waits:** tied to incorporation.
 9. **ICO:** register Mybizz-Live Ltd with the Information Commissioner's Office and pay its data protection fee, before launch.
    - **Why it waits:** tied to launch.
-10. **Cyber Essentials:** when the certificate is issued (before 1 April 2027), Claude adds the statement and badge to the marketing website and to each business's client service agreement (`C:\data-mybizz-mgt\business\mybizz-cs\client-service-agreement.md` and the template's copy), with the certificate number and expiry date.
+10. **Cyber Essentials:** when the certificate is issued (before 1 April 2027), Claude adds the statement and badge to the marketing website and to each business's client service agreement (`C:\data-mybizz-mgt\business\mybizz-cs\client-service-agreement.md`), with the certificate number and expiry date.
     - **Why it waits:** the badge may be shown only once the certificate exists.
 11. **Run the governance proof test again in each project workspace** (Projects-FDA, Projects-Subs, Projects-CS, Projects-Ecom), with that project's business folder in tests 5 and 7 ([[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md), "Governance proof test"). Every test must pass before the project's next PDLF run.
     - **Why it waits:** `~/.claude/settings.json` changed on 2026-12-15 (Windows programs allowed with approval, three folders added to the sandbox), and the test runs in a new session in each workspace.
