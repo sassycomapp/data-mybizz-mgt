@@ -32,6 +32,7 @@ updated: "2026-12-16"
 ## 3. Judgement rules
 
 - Never assume. Ask about intent.
+- A conflict or question is researched in GBrain and the canonical files before it reaches David; each question to David states what was searched, what was found, and why the documents do not settle it.
 - Everything on the PC is work in progress. An anomaly is evolution toward a final state, never a former state to restore.
 - No rash moves. Investigate a file or anomaly fully (what, function, why changed, was the change right) before recommending action.
 - Validate every fact at its source of truth (the live system or file), never from memory, GBrain or documentation alone.
