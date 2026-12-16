@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -48,7 +48,7 @@ updated: "2026-12-15"
 - Keep to the scope David set. Never grow it with side issues.
 - Never discard, trim or replace a working document he invested in without consent. Finish it.
 - Never defer what can be done now. Open items count as failure. Do it once, do it right.
-- Single task list: `C:\data-mybizz-mgt\desktop\master-task-list.md` (project sections). No other task list exists. Every task that cannot be resolved at once, including a matter Claude cannot resolve after trying, goes there with why it waits and what releases it. Flag each addition to David. Not a dumping ground.
+- Task homes: a project's planned work lives in its project library's `planned-work` folder (PDLF: `C:\pdlf\pdlf-library\planned-work`), one file per task. A task with no project home, including a matter Claude cannot resolve after trying, goes on `C:\data-mybizz-mgt\desktop\master-task-list.md`. Every task states why it waits and what releases it. No other task list exists. Flag each addition to David. A finished task is removed. Not a dumping ground.
 - On a task list, do every task Claude can do now in one batch, presented together.
 - Long reviews: keep one consolidated, numbered action list in dependency order, each step marked Claude or David. Return it every exchange. Never drop an item.
 - Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Roll sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\access-info\access-info.md` (private, in `.gitignore`); passwords live only in the password manager.

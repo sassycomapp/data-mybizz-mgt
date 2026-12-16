@@ -3,7 +3,7 @@ title: "session-start"
 description: Load the full working context before any reply in a new session
 argument-hint: [project or topic, e.g. mb-1-fda, mb-3-cs, pdlf]
 doc-id: "mb-9b800795"
-updated: "2026-12-15"
+updated: "2026-12-16"
 ---
 
 # Session start
@@ -30,10 +30,10 @@ Read only. Write, edit or run nothing that changes anything until David gives th
 5. The learnings are standing rules. A document that contradicts a learning is wrong: follow the learning and report the contradiction.
 6. Hold these principles:
    - Each project is a separate application with its own design, developed in its own App 1 and deployed as its own App 2. Projects share nothing.
-   - A feature shared by two or more projects is designed once in `project-library-global`, as a module, and each project builds its own instance from it (L12). A project's own variations live in its own library (L13).
+   - A feature shared by two or more projects is designed once in `project-library-global`, as a module, and each project builds its own instance from it (L12). A project's adaptation of a global feature lives in its own library: scope in `docs-local`, specification in `specifications-local`, never as an ADR (L13).
    - Which project is built or launched first is a business decision. It never makes one project depend on another (L14), and it appears in no development document.
    - One fact, one home. A second copy of a fact drifts; point to the home instead.
-7. For a project topic, read that project's `AGENTS.md` and `{slug}-config.md` in `{slug}-project-library`, and its section of `/mnt/c/data-mybizz-mgt/desktop/master-task-list.md`. A file that does not exist yet is reported under State.
+7. For a project topic, read that project's `AGENTS.md` and `{slug}-config.md` in `{slug}-project-library`, and the files in its `planned-work` folder. A file that does not exist yet is reported under State.
 8. For a project topic, read the project's step states from the ledger with this command, written exactly so and run on its own, with no `cd` or other command before it (any other form runs inside the sandbox, where the ledger cannot be reached):
    `bash /mnt/c/mybizz/scripts/pdlf-sql.sh "SELECT step_number, status FROM steps WHERE project_slug='<slug>' ORDER BY sort_order"`
    No rows means the project has no PDLF run yet; State says so plainly.
