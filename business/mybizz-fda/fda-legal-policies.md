@@ -1,6 +1,6 @@
 ---
 title: "fda-legal-policies"
-updated: "2026-12-16"
+updated: "2026-12-17"
 doc-id: "mb-8d2cb103"
 ---
 # Mybizz-FDA — Mybizz's Legal Policies
@@ -114,8 +114,8 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 |---|---|---|
 | Hetzner Online GmbH | Hosting of client instances and databases | EU (Germany, Finland) |
 | Anvil (The Tuesday Project Ltd) | Hosting of the Mybizz management app | UK |
-| Amazon Web Services (Amazon SES) | Receiving and sending email | EU (Ireland) |
-| Groq, Inc. | Voice transcription and natural voice | United States |
+| Amazon Web Services (Amazon SES, Amazon Polly) | Receiving and sending email; spoken replies | EU (Ireland) |
+| Groq, Inc. | Voice transcription | United States |
 | Paddle.com Market Ltd | Checkout, billing, tax | UK |
 | Cloudflare, Inc. | DNS for mybizz.live | Global |
 

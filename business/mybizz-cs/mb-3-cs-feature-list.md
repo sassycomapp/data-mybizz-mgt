@@ -1,7 +1,7 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-16"
+updated: "2026-12-17"
 ---
 # Mybizz-CS — Feature List
 
@@ -218,7 +218,7 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 - Ask questions and hear the answers: bookings, payments, tasks, customers, and navigation ("Show me unpaid invoices").
 - Spoken morning briefing of 20 to 30 seconds, switchable on or off.
 - Follow-up questions within one conversation.
-- A natural-sounding voice.
+- A natural-sounding voice that speaks your chosen language: English, French, German, Spanish or Italian.
 - Voice form filling: say "New booking — Sarah Johnson, Swedish massage, Friday 2pm" and the form fills itself. Nothing is saved until the user confirms. This works for bookings, contacts, invoices, tasks, quotes and deals.
 - Business intelligence by voice: ask about best services, top clients, clients who haven't booked in 60 days, retention, the best campaign, the busiest days or popular time slots, or whether the business is on track. Answers are worked out from the client's own figures, and no customer name is ever sent to the AI.
 
