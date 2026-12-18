@@ -217,7 +217,7 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 - Spoken morning briefing of 20 to 30 seconds, switchable on or off.
 - Follow-up questions within one conversation.
 - A natural-sounding voice that speaks your chosen language: English, French, German, Spanish or Italian.
-- Voice form filling: say "New booking — Sarah Johnson, Swedish massage, Friday 2pm" and the form fills itself. Nothing is saved until the user confirms. This works for bookings, contacts, invoices, tasks, quotes and deals.
+- Voice form filling: say "New booking — Sarah Johnson, Swedish massage, Friday 2pm" and the form fills itself. Nothing is saved until the user confirms. This works for bookings, contacts, invoices, tasks and quotes.
 - Business intelligence by voice: ask about best services, top clients, clients who haven't booked in 60 days, retention, the best campaign, the busiest days or popular time slots, or whether the business is on track. Answers are worked out from the client's own figures, and no customer name is ever sent to the AI.
 
 ## 23. Sample data (f-015)
