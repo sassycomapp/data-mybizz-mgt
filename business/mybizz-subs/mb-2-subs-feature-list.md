@@ -122,7 +122,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 ## 13. Sales (f-017)
 
-- Deals pipeline: sales stages from lead to won or lost, with values and owners.
+- Sales pipeline: one board following each sale from enquiry to won or lost, with values and owners.
 - Companies: a business customer with several contacts, for corporate memberships and retainers.
 - Quotes: a priced quote that the customer accepts online, which becomes an invoice.
 

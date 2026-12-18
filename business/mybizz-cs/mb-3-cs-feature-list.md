@@ -112,7 +112,7 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 
 ## 12. Sales (f-017)
 
-- Deals pipeline: sales stages from lead to won or lost, with values and owners.
+- Sales pipeline: one board following each sale from enquiry to won or lost, with values and owners.
 - Companies: a business customer with several contacts.
 - Quotes: a priced quote that the customer accepts online, which becomes an invoice.
 
