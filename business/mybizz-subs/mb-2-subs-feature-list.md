@@ -152,7 +152,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - A Team Inbox inside Mybizz, with Inbox, Drafts, Sent, Archive, Spam and Trash; reply, reply all and forward; sort, filter and search.
 - Every email from a known contact appears on that contact's timeline. An unknown sender becomes a lead in one click.
 - Confirmations, reminders, invoices, receipts, card-update links and box tracking links sent from the client's own domain.
-- Broadcasts and ready-made sequences, sent to segments, with open and click tracking: welcome sequences for new members and win-back sequences for former members.
+- Broadcasts and ready-made sequences, sent to segments, with click tracking: welcome sequences for new members and win-back sequences for former members.
 - One-click unsubscribe, with bounces and complaints blocked automatically.
 - Every email signed (DKIM) so it reaches the inbox. Mybizz sets up the domain automatically.
 - No email account to set up and no email bill.

@@ -148,7 +148,7 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 - Spam and virus filtering on every incoming email.
 - The Team Inbox works in the phone browser, from the same home-screen shortcut as voice.
 - Confirmations, reminders, invoices and receipts sent from the client's own domain.
-- Broadcasts and ready-made sequences, sent to segments, with open and click tracking.
+- Broadcasts and ready-made sequences, sent to segments, with click tracking.
 - One-click unsubscribe, with bounces and complaints blocked automatically.
 - Every email signed (DKIM) so it reaches the inbox, not spam. Mybizz sets up the domain automatically.
 - Old emails kept in the client's own storage, searchable, and part of the client's data on exit.
