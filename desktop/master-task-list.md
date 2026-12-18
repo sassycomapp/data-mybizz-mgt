@@ -47,6 +47,9 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
 11. **Run the governance proof test again in each project workspace** (Projects-FDA, Projects-Subs, Projects-CS, Projects-Ecom), with that project's business folder in tests 5 and 7 ([[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md), "Governance proof test"). Every test must pass before the project's next PDLF run.
     - **Why it waits:** `~/.claude/settings.json` changed on 2026-12-15 (Windows programs allowed with approval, three folders added to the sandbox), and the test runs in a new session in each workspace.
     - **Released by:** David opening a new session in each project workspace.
+12. **Google Cloud:** create Mybizz's Google Cloud project and OAuth client for calendar connection (f-031 specification 1.8 step 1), with the redirect `https://connect.mybizz.live/google/callback`, and submit the app for Google's verification for `calendar.freebusy` and `calendar.events`. Without verification, users see an unverified-app warning and the app is limited to 100 users; verification is a go-live prerequisite.
+    - **Why it waits:** Google's consent screen must link a Mybizz privacy notice that describes the Google Calendar data used, so `mybizz.live/privacy.html` gains that section first; only David can create the Google Cloud project.
+    - **Released by:** the privacy notice section published, then Google approving the verification.
 
 ## Mybizz-Live
 
