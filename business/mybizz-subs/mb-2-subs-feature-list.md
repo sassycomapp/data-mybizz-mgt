@@ -1,6 +1,6 @@
 ---
 title: "mb-2-subs-feature-list"
-updated: "2026-12-16"
+updated: "2026-12-18"
 doc-id: "mb-48d16e39"
 ---
 # Mybizz-Subs — Feature List
@@ -19,7 +19,6 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 ## 2. Trying Mybizz-Subs before buying (f-014)
 
 - A demo app: a full working membership business loaded with sample data.
-- A try app: an empty Mybizz-Subs for exploring setup.
 - Both apps reset every night, so visitors can change or break anything.
 - Demo emails are really sent, and every one goes to the visitor's own email address.
 - Payments run in Stripe's test mode, so visitors join a plan with a test card and watch the whole membership flow without any real money moving.

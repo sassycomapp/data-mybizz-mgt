@@ -1,7 +1,7 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-17"
+updated: "2026-12-18"
 ---
 # Mybizz-CS — Feature List
 
@@ -18,9 +18,7 @@ Every feature a client of Mybizz-CS receives, by category. This is the client-fa
 
 ## 2. Trying Mybizz before buying (f-014)
 
-- Demo app (`demo.mybizz.live`): a full working business loaded with sample data.
-- Try app (`try.mybizz.live`): an empty Mybizz for exploring setup.
-- Both apps reset every night, so visitors can change or break anything.
+- Demo app (`demo-cs.mybizz.live`): a full working business loaded with sample data, reset every night, so visitors can change or break anything.
 - Demo emails are really sent, and every one goes to the visitor's own email address, so visitors see exactly what their customers would receive.
 - Payments run in Stripe's test mode, so visitors pay with a test card and watch the whole flow without any real money moving.
 
