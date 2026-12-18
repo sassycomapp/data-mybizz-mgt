@@ -1,7 +1,7 @@
 ---
 title: "mybizz-cs-business-plan"
 doc-id: "mb-a926628b"
-updated: "2026-12-16"
+updated: "2026-12-18"
 ---
 # Mybizz-CS — Business Plan
 
@@ -12,7 +12,7 @@ The revenue, the cost per client, the market timing, the competitive positioning
 ## 1. Cash Flow
 
 - Every client pays in advance, for the month or the year ahead.
-- Hetzner, Ubicloud, Amazon SES and Groq charge Mybizz after use, on one bill at the end of each month.
+- Hetzner, Ubicloud, Amazon Web Services (SES and Polly) and Groq charge Mybizz after use, on one bill at the end of each month.
 - Each client's payment therefore reaches Mybizz before that client's costs fall due.
 
 ## 2. Per Client
@@ -24,12 +24,14 @@ The revenue, the cost per client, the market timing, the competitive positioning
 | Paid out to Mybizz | £112.67 |
 | Amazon SES: email sent and received | −£1.00 |
 | Groq: voice £0.25 and AI writing £0.50 | −£0.75 |
+| Amazon Polly: spoken answers and briefings | −£5.76 |
 | Hetzner: application servers, at 45 clients | −£6.22 |
-| Left toward the shared database and Mybizz-Live Ltd's fixed costs | £104.70 |
+| Left toward the shared database and Mybizz-Live Ltd's fixed costs | £98.94 |
 
 - An annual-plan client pays £1,190 once a year, less Paddle's fee of £59.88, and leaves £94.18 a month before costs.
 - **Amazon SES at £1.00:** 2 broadcasts to 2,000 contacts, 1,000 business emails sent and 1,000 emails received each month, with room for almost double that volume.
 - **Groq voice at £0.25:** 5 team members giving 20 voice commands a day on 22 working days, each billed at Groq's 10-second minimum.
+- **Amazon Polly at £5.76:** the same 2,200 voice answers a month at about 200 characters each (440,000 characters, £5.24), and one morning briefing of about 400 characters for each of 5 team members on 22 working days (44,000 characters, £0.52), at $16 per million characters.
 
 ## 3. Hosting
 

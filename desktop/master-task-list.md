@@ -1,7 +1,7 @@
 ---
 title: "master-task-list"
 doc-id: "mb-3052265b"
-updated: "2026-12-16"
+updated: "2026-12-18"
 ---
 # Master Task List
 
@@ -53,3 +53,6 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
 1. **Bring the production of marketing material under management:** a maintained plan of what is produced, in which language, for which channel.
    - **Why it waits:** its scope is not yet set; David sets it.
    - **Released by:** David's scoping session.
+2. **Per-client cost tables in the Mybizz-Subs and Mybizz-Ecom business plans**, including AI and voice (Groq, and Amazon Polly for spoken answers and briefings), costed as in the Mybizz-CS business plan section 2.
+   - **Why it waits:** neither plan has a per-client cost table yet; costs and margins are David's business figures.
+   - **Released by:** David settling those plans' cost tables.
