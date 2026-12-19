@@ -1,7 +1,7 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-18"
+updated: "2026-12-19"
 ---
 # Mybizz-CS — Feature List
 
@@ -51,7 +51,7 @@ Every feature a client of Mybizz-CS receives, by category. This is the client-fa
 
 - Pages: Home, About, Contact, Services listing and detail, Blog, Privacy Policy, Terms and Conditions, Cookie Policy.
 - Contact form feeds straight into the CRM, with an optional Google Maps location.
-- Homepage templates: Classic, Services, Booking, Minimalist and more.
+- Homepage templates: Classic, Services, Booking and Minimalist.
 - Parallax hero, carousels, and video from YouTube, Vimeo, Dailymotion or a direct link.
 - Mobile-friendly, search-engine optimised, with clean web addresses.
 - Runs on the client's own domain.
