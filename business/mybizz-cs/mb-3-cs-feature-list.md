@@ -1,7 +1,7 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-19"
+updated: "2026-12-22"
 ---
 # Mybizz-CS — Feature List
 
@@ -268,8 +268,8 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 ## 29. Support (f-007)
 
 - A Help button in every app sends a ticket or feedback straight to Mybizz.
-- Response within 24 hours on business days.
-- A problem that stops the business is acknowledged within 4 business hours.
+- Response within 24 hours, every day.
+- A problem that stops the business is acknowledged within 4 business hours (09:00 to 17:00 UK time, every day).
 - Mybizz is alerted when a client goes quiet (14 days with no team-member sign-in, or 30 days with no bookings), so the founder can step in.
 
 ## 30. Plan, billing and referrals (f-013)

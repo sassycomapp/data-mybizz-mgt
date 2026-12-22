@@ -1,6 +1,6 @@
 ---
 title: "mb-2-subs-feature-list"
-updated: "2026-12-18"
+updated: "2026-12-22"
 doc-id: "mb-48d16e39"
 ---
 # Mybizz-Subs — Feature List
@@ -242,7 +242,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 - Each client runs in its own app with its own database, hosted by Mybizz; improvements reach every client automatically.
 - The Enterprise plan, £299 a month or £2,990 a year, runs the client on a dedicated server.
-- A Help button in every screen sends a ticket or feedback straight to Mybizz: response within 24 hours on business days, and a problem that stops the business acknowledged within 4 business hours.
+- A Help button in every screen sends a ticket or feedback straight to Mybizz: response within 24 hours, every day, and a problem that stops the business acknowledged within 4 business hours (09:00 to 17:00 UK time, every day).
 
 ## 30. Plan, billing and referrals (f-013)
 
