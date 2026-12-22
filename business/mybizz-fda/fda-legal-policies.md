@@ -32,7 +32,7 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 
 **1.5 Price and billing.** The Service costs one fixed monthly price per client, shown at checkout in the client's market currency, with every team member included. Paddle.com is Mybizz's online reseller and the merchant of record for every order: Paddle handles checkout, sales tax and VAT, and billing enquiries. Subscriptions renew monthly until cancelled.
 
-**1.6 Non-payment.** If a payment fails, the client is warned at once. If it is still unpaid after 7 days, the team area is suspended; the channels that serve the client's customers keep working until day 30 and stop from day 31. If it is still unpaid after 37 days, all the client's data is copied to the client's own storage, and the instance is removed once the client confirms the copy, or 14 days after the copy is made and checked. The client's data is never withheld.
+**1.6 Non-payment.** If a payment fails, the client is warned at once. If it is still unpaid after 7 days, the team area is suspended; the channels that serve the client's customers keep working until day 30 and stop from day 31. If it is still unpaid after 37 days, all the client's data is copied to the client's own storage, and the instance is removed once the client confirms the copy, or 14 days after the copy is made and checked. The client's data is never withheld. A payment taken back through the client's bank (a chargeback) is treated as a failed payment.
 
 **1.7 Data ownership.** The client owns all data it puts into the Service. The client may export its data at any time. Backups (7 daily and 4 weekly) are written to the client's own Cloudflare storage, which the client keeps when it leaves.
 
