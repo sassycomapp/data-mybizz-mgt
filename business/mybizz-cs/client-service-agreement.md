@@ -1,7 +1,7 @@
 ---
 title: "client-service-agreement"
 doc-id: "mb-d77a1bda"
-updated: "2026-12-17"
+updated: "2026-12-22"
 ---
 # Mybizz Consulting Services — Client Service Agreement
 
@@ -71,5 +71,5 @@ If Mybizz becomes aware of a breach of security affecting the personal data held
 - The monthly plan runs month to month, with no contract and no minimum period. The annual plan runs for one year and renews each year.
 - The client may cancel at any time. The cancellation takes effect at the end of the paid month or year. No refund is given for part of a month or a year.
 - If a renewal payment fails, the service continues for 7 days while Paddle retries the payment. If the payment is still not made, the service is suspended until the client pays. If the client has not paid 37 days after the failed payment, the subscription ends and the client exit runs.
-- The client's data is never withheld. Every night, the client's data is copied into the client's own storage, and at exit the client receives all its data there.
+- The client's data is never withheld. Every night, the client's data is copied into the client's own storage, and at exit the client receives all its data there. The Owner is asked to confirm the copy; the service's instance is removed on that confirmation, or 14 days after the copy is made and checked.
 
