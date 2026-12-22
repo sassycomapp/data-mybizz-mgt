@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-business-setup"
 doc-id: "mb-2119df24"
-updated: "2026-12-16"
+updated: "2026-12-22"
 ---
 # Mybizz-Live Business Setup
 
@@ -69,7 +69,7 @@ Every step is David's. The steps run in this order.
 | 9 | Set up FreeAgent | Subscribe to FreeAgent's limited company plan. Enter the company number, VAT number, Corporation Tax reference and year end. Connect the Wise GBP balance as a bank feed. | £33 a month |
 | 10 | Enter the VAT number on every supplier account | Add the VAT number to Hetzner, Ubicloud, Anvil, AWS, Cloudflare, Groq, Paddle and every other supplier, so overseas suppliers charge no VAT and the VAT of UK suppliers is reclaimed. | Free |
 | 11 | Become a Paddle seller | Set up Paddle as section 5 describes. | Paddle's fee per payment only |
-| 12 | Connect FreeAgent to Mgmt | In FreeAgent, create a separate user for Mgmt at the lowest access level that reads the tax timeline. Approve Mgmt's connection to FreeAgent through that user. Enter the confirmation statement date in Mgmt. Mgmt only reads from FreeAgent and never changes anything there. | Free |
+| 12 | Connect FreeAgent to Mgmt | In FreeAgent, create a separate user for Mgmt at the lowest access level that reads the tax timeline. Register Mgmt as an app on FreeAgent's developer dashboard, with Mgmt's address ending `/_/api/freeagent/callback` as its redirect URI, and put the app's identifier and secret in Mgmt's Vault. Approve Mgmt's connection to FreeAgent through that user. Enter the confirmation statement date in Mgmt. Mgmt only reads from FreeAgent and never changes anything there. | Free |
 
 ## 5. Paddle
 
