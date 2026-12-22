@@ -35,7 +35,7 @@ Every client instance shares its database service, its application server, its e
 | Email reputation | The email service's warning level | The email service's pause level for bounces or complaints | The client's sending pauses until the cause is fixed |
 | AI and natural voice | £5.60 of use in a month | £16.80 of use in a month | AI and natural voice pause until the next month; spoken answers continue in the device's own voice, in the client's language |
 | AI requests | — | 20 a minute | Further requests wait |
-| Data transfer | 150 GB a month | 500 GB a month | Mybizz contacts the client to agree a way forward |
+| Data transfer | 150 GB a month | 500 GB a month | Mybizz contacts the client to agree a way forward; if none is agreed, Mybizz may suspend the client instance 14 days after giving written notice |
 
 Mybizz tells the client by email when it reaches a notice level and when it reaches a limit.
 
