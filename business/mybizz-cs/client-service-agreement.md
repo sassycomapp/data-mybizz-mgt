@@ -1,7 +1,7 @@
 ---
 title: "client-service-agreement"
 doc-id: "mb-d77a1bda"
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 # Mybizz Consulting Services — Client Service Agreement
 
@@ -33,7 +33,7 @@ Every client instance shares its database service, its application server, its e
 | Marketing email | 20,000 a month | 25,000 a month | Marketing sends pause until the next month; booking, invoice and sign-in emails continue |
 | All email | 40,000 a month | 50,000 a month | All sending except sign-in email pauses until the next month |
 | Email reputation | The email service's warning level | The email service's pause level for bounces or complaints | The client's sending pauses until the cause is fixed |
-| AI and natural voice | £5.60 of use in a month | £16.80 of use in a month | AI and natural voice pause until the next month; spoken answers continue in the device's own voice, in the client's language |
+| AI and natural voice | £5.60 of use in a month | £16.80 of use in a month | AI and natural voice pause until the next month; spoken answers continue in the device's own voice, in the same language |
 | AI requests | — | 20 a minute | Further requests wait |
 | Data transfer | 150 GB a month | 500 GB a month | Mybizz contacts the client to agree a way forward; if none is agreed, Mybizz may suspend the client instance 14 days after giving written notice |
 

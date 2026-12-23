@@ -45,9 +45,10 @@ Everything a Mybizz-FDA client gets for £45 a month, with every team member inc
 ## Easy to use
 
 - **f-003 Setup in under 30 minutes:** a guided setup wizard.
-- **f-006 Help on every screen:** tooltips and short help videos; the Help button opens a support ticket with Mybizz.
+- **f-006 Help on every screen:** tooltips and short help videos.
+- **f-007 Help button:** opens a support ticket with Mybizz.
 - **f-026 Your own policies:** write your Privacy Policy and Terms in the Clause Builder; they are published on your own public pages and linked from your form and chat.
-- **Palettes:** choose your colours from eight palettes, in light or dark mode.
+- **f-010 Palettes:** choose your colours from eight palettes, in light or dark mode.
 
 ## Always
 
