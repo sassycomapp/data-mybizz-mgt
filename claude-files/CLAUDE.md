@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-16"
+updated: "2026-12-23"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -152,7 +152,6 @@ updated: "2026-12-16"
 | marketing              | `C:\data-mybizz-mgt\marketing`                                                                   | `mybizz-live-marketing-plan.md`, `mybizz-brand-profile.md`, `marketing-plan.xlsx` (Roll sheet), scripts/, film-production/, social-media/, web-and-email/, brand-assets/ (static-assets, done-audios, done-videos, wip-videos), holding-page/, tools/ |
 | pdlf                   | `C:\pdlf`                                                                                        | PDLF app factory; `pdlf-library` (docs-local, policy-local, wip, explainer docs); baseline tag `pdlf-baseline-2026-11-13`                                                                                                                             |
 | project-library-global | `C:\dev\project-library-global`                                                                  | specs, ADRs, standards for all apps; `anvil-docs`, `test-suite` (GBrain source `default`)                                                                                                                                                             |
-| project-template       | `C:\dev\project-template`                                                                        | scaffold copied for every project (GitHub repository, committed by commit-all.sh, no commit hook)                                                                                                                                                     |
 | dev-mb-3-cs            | `C:\dev\dev-mb-3-cs`                                                                             | `mb-3-cs-app1/2/3`, `mb-3-cs-deploy`, `mb-3-cs-project-library`                                                                                                                                                                                               |
 | dev-mb-1-fda           | `C:\dev\dev-mb-1-fda`                                                                            | `mb-1-fda-app1/2/3`, `mb-1-fda-deploy`, `mb-1-fda-project-library`                                                                                                                                                                                                     |
 | dev-mb-2-subs          | `C:\dev\dev-mb-2-subs`                                                                           | `mb-2-subs-app1/2/3`, `mb-2-subs-deploy`, `mb-2-subs-project-library`                                                                                                                                                                                |

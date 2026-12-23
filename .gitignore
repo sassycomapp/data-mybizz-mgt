@@ -22,3 +22,6 @@ __pycache__/
 
 # Obsolete material stays on the PC only
 /business/mybizz-live/obsolete/
+
+# Desktop temporary files stay on the PC only
+/desktop/temp/
