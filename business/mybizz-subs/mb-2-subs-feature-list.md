@@ -1,11 +1,11 @@
 ---
 title: "mb-2-subs-feature-list"
-updated: "2026-12-22"
+updated: "2026-12-23"
 doc-id: "mb-48d16e39"
 ---
 # Mybizz-Subs — Feature List
 
-Every feature a client of Mybizz-Subs receives, by category. This is the client-facing list of what Mybizz-Subs offers. Feature numbers are those of the suite feature register, `project-library-global/project-suite-scope/mybizz-feature-register.md`, which leads the build to each feature's folder.
+Every feature a client of Mybizz-Subs receives, by category. This is the client-facing list of what Mybizz-Subs offers. Feature numbers are those of the suite feature register, `project-library-global/docs-platform/project-suite-scope/mybizz-feature-register.md`, which leads the build to each feature's folder.
 
 ## 1. Price and terms
 

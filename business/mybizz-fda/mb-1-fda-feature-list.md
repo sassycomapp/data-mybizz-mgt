@@ -1,11 +1,11 @@
 ---
 title: "mb-1-fda-feature-list"
-updated: "2026-12-16"
+updated: "2026-12-23"
 doc-id: "mb-c49f951a"
 ---
 # Mybizz-FDA — Feature List
 
-Everything a Mybizz-FDA client gets for £45 a month, with every team member included. Feature numbers are those of the suite feature register, `project-library-global/project-suite-scope/mybizz-feature-register.md`, which leads the build to each feature's folder.
+Everything a Mybizz-FDA client gets for £45 a month, with every team member included. Feature numbers are those of the suite feature register, `project-library-global/docs-platform/project-suite-scope/mybizz-feature-register.md`, which leads the build to each feature's folder.
 
 ---
 

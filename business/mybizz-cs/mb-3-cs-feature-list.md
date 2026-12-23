@@ -1,11 +1,11 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-22"
+updated: "2026-12-23"
 ---
 # Mybizz-CS — Feature List
 
-Every feature a client of Mybizz-CS receives, by category. This is the client-facing list of what Mybizz-CS offers. Feature numbers are those of the suite feature register, `project-library-global/project-suite-scope/mybizz-feature-register.md`, which leads the build to each feature's folder.
+Every feature a client of Mybizz-CS receives, by category. This is the client-facing list of what Mybizz-CS offers. Feature numbers are those of the suite feature register, `project-library-global/docs-platform/project-suite-scope/mybizz-feature-register.md`, which leads the build to each feature's folder.
 
 ## 1. Price and terms
 
