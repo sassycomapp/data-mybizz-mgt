@@ -1,6 +1,6 @@
 ---
 title: "mb-1-fda-feature-list"
-updated: "2026-12-23"
+updated: "2026-12-24"
 doc-id: "mb-c49f951a"
 ---
 # Mybizz-FDA — Feature List
@@ -40,7 +40,7 @@ Everything a Mybizz-FDA client gets for £45 a month, with every team member inc
 - **f-001 Your team:** every team member included, each with their own role and two-step sign-in.
 - **f-008 Your data, your storage:** 7 daily and 4 weekly backups to your own Cloudflare storage. Export everything at any time. Leave whenever you like and keep your data.
 - **f-022 Your AI, your budget:** use your own OpenRouter key with a monthly spending ceiling.
-- **f-006 Languages:** replies in your customer's language when that is English, French, German, Spanish or Italian, and in English otherwise; screens in English, with French, German, Spanish and Italian to follow.
+- **f-006 Languages:** replies in your customer's language when that is English, French, German, Spanish or Italian, and in English otherwise; screens in English, French, German, Spanish and Italian.
 
 ## Easy to use
 

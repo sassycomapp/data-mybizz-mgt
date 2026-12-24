@@ -64,7 +64,8 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - Failed payments are retried by Stripe; the member receives a link to update the card; overdue members show on the dashboard and in a list.
 - A membership still unpaid after the client's grace period is paused, and its access with it.
 - Team members upgrade, downgrade, pause and resume a membership; a plan change is charged pro rata.
-- Members who pay by bank transfer or cash receive a Mybizz invoice at each renewal, and a team member records the payment.
+- Existing members are uploaded straight onto a plan; a member who has paid ahead is not invoiced until the paid time ends.
+- Members who pay by bank transfer or cash receive an invoice in the client's name at each renewal, and a team member records the payment.
 - Every membership keeps its full history: joined, renewed, failed, recovered, paused, resumed, changed plan, cancelled.
 
 ## 7. Member access (f-052)
@@ -128,7 +129,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 ## 14. Invoicing and payments (f-032 to f-037)
 
-- Membership charges invoiced by Stripe; every other sale invoiced by Mybizz: products, one-off sessions, accepted quotes and memberships paid by bank transfer or cash.
+- Membership charges invoiced by Stripe; every other sale invoiced in the client's name by Mybizz-Subs: products, one-off sessions, accepted quotes and memberships paid by bank transfer or cash.
 - Payment terms, overdue reminders and sequential numbering.
 - Lifecycle: draft, sent, partly paid, paid, overdue; only a draft can be cancelled; corrections by Credit Note.
 - Tax calculated by Stripe Tax on every sale, with business tax numbers and reverse charge.
