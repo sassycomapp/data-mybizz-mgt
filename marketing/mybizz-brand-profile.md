@@ -384,7 +384,7 @@ Facts: [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-concept]]](C:/dev/dev-m
 
 ## 5. Mybizz-Subs
 
-Facts: [[[mb-2-subs-project-library:docs-local/mb-2-subs-concept]]](C:/dev/dev-mb-2-subs/mb-2-subs-project-library/docs-local/mb-2-subs-concept.md).
+Facts: [[[mb-2-subs-project-library:docs-local/mb-2-subs-concept]]](C:/dev/dev-mb-2-subs/mb-2-subs-project-library/docs-local/mb-2-subs-concept.md). Competition and the cost comparison: [[[data-mybizz-mgt:business/mybizz-subs/mybizz-subs-market-position]]](C:/data-mybizz-mgt/business/mybizz-subs/mybizz-subs-market-position.md).
 
 ### 5.1 Snapshot
 
