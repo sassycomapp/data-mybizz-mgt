@@ -1,11 +1,11 @@
 ---
 title: "mybizz-live-business-plan"
-updated: "2026-12-16"
+updated: "2026-12-24"
 doc-id: "mb-4f3aa19d"
 ---
 # Mybizz-Live — Business Plan
 
-The company plan of Mybizz: the operator, how the business is funded, the company budget, and the company tasks and risks. Each product has its own plan: [[[data-mybizz-mgt:business/mybizz-fda/fda-business-plan]]](C:/data-mybizz-mgt/business/mybizz-fda/fda-business-plan.md) and [[[data-mybizz-mgt:business/mybizz-cs/mybizz-cs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-cs/mybizz-cs-business-plan.md).
+The company plan of Mybizz: the operator, how the business is funded, the company budget, and the company tasks and risks. Each product has its own plan: [[[data-mybizz-mgt:business/mybizz-fda/fda-business-plan]]](C:/data-mybizz-mgt/business/mybizz-fda/fda-business-plan.md), [[[data-mybizz-mgt:business/mybizz-subs/mybizz-subs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-subs/mybizz-subs-business-plan.md), [[[data-mybizz-mgt:business/mybizz-cs/mybizz-cs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-cs/mybizz-cs-business-plan.md) and [[[data-mybizz-mgt:business/mybizz-ecom/mybizz-ecom-business-plan]]](C:/data-mybizz-mgt/business/mybizz-ecom/mybizz-ecom-business-plan.md).
 
 ---
 
@@ -15,7 +15,7 @@ The company plan of Mybizz: the operator, how the business is funded, the compan
 |---|---|
 | Operator | David trading as Mybizz, a sole proprietor, until Mybizz-Live Ltd is registered; Mybizz-Live Ltd from then on |
 | Brand and web address | Mybizz, mybizz.live |
-| Products | Mybizz-FDA (Front Desk Assistant) and Mybizz-CS (consulting and services) |
+| Products | Mybizz-FDA (Front Desk Assistant), Mybizz-Subs (subscription businesses), Mybizz-CS (consulting and services) and Mybizz-Ecom (shops) |
 | Merchant of record | Paddle (checkout, sales tax and VAT, invoices) |
 | Banking | Wise |
 | Hosting of client instances | Mybizz's own Hetzner Cloud servers in the EU, with the databases in Ubicloud's managed service in Germany |
@@ -28,7 +28,7 @@ The founder's story is in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C
 
 ## 2. Funding
 
-Mybizz-FDA's sales fund Mybizz-Live Ltd and the build of Mybizz-CS. There is no loan and no start-up capital, so every step is paid for by the step before it.
+Mybizz-FDA's sales fund Mybizz-Live Ltd, the build of Mybizz-CS and the marketing of Mybizz-Subs, Mybizz-CS and Mybizz-Ecom. There is no loan and no start-up capital, so every step is paid for by the step before it.
 
 - About **9 clients** cover Mybizz-FDA's fixed monthly costs.
 - The forecast (the Forecast sheet of `mybizz-live-budget.xlsx`) reaches about **42 clients** and about **£12,300** of cash by Month 16.
@@ -37,7 +37,7 @@ Mybizz-FDA's sales fund Mybizz-Live Ltd and the build of Mybizz-CS. There is no 
 
 ## 3. Budget
 
-The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in it recalculates when its inputs change, and the workbook is the single source of the company's figures.
+The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in it recalculates when its inputs change, and the workbook is the single source of the company's figures. The workbook holds figures for Mybizz-FDA and Mybizz-CS; it holds none for Mybizz-Subs or Mybizz-Ecom.
 
 | Sheet | Covers |
 |---|---|

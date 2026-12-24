@@ -1,11 +1,11 @@
 ---
 title: "mybizz-live-launch-and-banking-guide"
-updated: "2026-12-13"
+updated: "2026-12-24"
 doc-id: "mb-c48c9917"
 ---
 # Mybizz-Live — Launch and Banking Guide (Sole Proprietor to Mybizz-Live Ltd)
 
-**Purpose:** A practical reference explaining how to legally sell **Mybizz-FDA** globally from South Africa as a sole proprietor, pass **Paddle** verification, handle **Wise** banking, and stay compliant with **SARS** and **SARB** before incorporating **Mybizz-Live Ltd** in the UK.
+**Purpose:** A practical reference explaining how to legally sell **Mybizz-FDA** from South Africa, to clients in Mybizz's markets (United Kingdom, United States, Canada and European Union), as a sole proprietor, pass **Paddle** verification, handle **Wise** banking, and stay compliant with **SARS** and **SARB** before incorporating **Mybizz-Live Ltd** in the UK.
 
 ---
 
