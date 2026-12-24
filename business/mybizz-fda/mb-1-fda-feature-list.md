@@ -1,6 +1,6 @@
 ---
 title: "mb-1-fda-feature-list"
-updated: "2026-12-24"
+updated: "2026-12-25"
 doc-id: "mb-c49f951a"
 ---
 # Mybizz-FDA — Feature List
@@ -19,10 +19,11 @@ Everything a Mybizz-FDA client gets for £45 a month, with every team member inc
 ## Your channels
 
 - **f-018 Email:** forward your business email; replies go from your own address.
+- **f-018 Email wording:** change the wording of your automatic emails, such as booking confirmations and reminders.
 - **f-020 Website enquiry form:** paste one line of code into your website.
 - **f-044 Website chat:** a chat bubble on every page of your website.
 - **f-045 Voice chat:** customers can speak to your website chat and hear the answer.
-- **f-046 WhatsApp:** your WhatsApp Business number, on Meta's official service.
+- **f-046 WhatsApp:** your WhatsApp Business number, on Meta's official service, once Meta has verified Mybizz.
 - **f-047 SMS:** your own phone and number, through the SMSGate app.
 
 ## Your customers and bookings

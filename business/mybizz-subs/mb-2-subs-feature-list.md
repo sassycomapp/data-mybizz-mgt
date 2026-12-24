@@ -1,6 +1,6 @@
 ---
 title: "mb-2-subs-feature-list"
-updated: "2026-12-24"
+updated: "2026-12-25"
 doc-id: "mb-48d16e39"
 ---
 # Mybizz-Subs — Feature List
@@ -11,16 +11,18 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 - £119 a month, or £1,190 a year on the annual plan, one flat price.
 - Unlimited team members at no extra cost.
-- Month-to-month, with no contract; cancel at any time, effective at the end of the paid month.
-- No add-ons: memberships, AI, voice, email, accounts and hosting are all included.
-- No Mybizz transaction fee: the client pays only Stripe's own fees on each payment.
-- The client can leave at any time with all its data.
+- Monthly plan: month to month, with no contract. Annual plan: one year, renewed each year. Cancel at any time, effective at the end of the paid month or paid year, with no refund for part of one.
+- No add-ons: memberships, AI, voice, email, accounts and hosting are all included, within fair use.
+- Fair use limits are part of the client agreement. Among them, each month: 25,000 marketing emails and 50,000 emails in all, £16.80 of AI and natural voice use, and 500 GB of data transfer; and in all, 500 website images and a 2 GiB database.
+- No Mybizz transaction fee: Stripe charges its own fees on each payment.
+- Outside the Mybizz price, the client pays Meta for WhatsApp messages, its own phone plan for SMS, couriers for labels bought through Easyship, and Cloudflare for any storage above 10 GB.
+- The client can leave at any time with its data. Images in the website's media library are not part of the export.
 
 ## 2. Trying Mybizz-Subs before buying (f-014)
 
 - A demo app: a full working membership business loaded with sample data.
-- The demo app resets every night, so visitors can change or break anything.
-- Demo emails are really sent, and every one goes to the visitor's own email address.
+- The demo app resets every night, so visitors can try the day-to-day work freely. Users, the Vault, the domain, the plan, the business profile and the setup wizard can be viewed but not changed.
+- Emails caused by the visitor's own actions are really sent, to the visitor's own email address, marked "Demo". Reminders and sequences are not sent. AI and voice run within a daily allowance.
 - Payments run in Stripe's test mode, so visitors join a plan with a test card and watch the whole membership flow without any real money moving.
 
 ## 3. Getting started (f-003)
@@ -29,14 +31,15 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - An onboarding wizard takes the client through setup one step at a time, with a progress indicator and a help video on every step. The steps, in order:
   1. App language
   2. Business profile
-  3. Brand palette
-  4. System currency
-  5. Legal acknowledgement
-  6. Payment gateway
-  7. Connect the client's domain, for the website and for email
-  8. Import existing contacts and members from any CSV file, with ready-made column matching
+  3. Front desk replies: how they are approved, and the promise to use the front desk for one-to-one replies only
+  4. Brand palette
+  5. System currency
+  6. Legal acknowledgement
+  7. Payment gateway
+  8. Connect the client's domain, for the website and for email
+  9. Import existing contacts and members from any CSV file, by matching its columns
 - Setup can be left and resumed without losing progress.
-- The client's Cloudflare R2 storage is connected automatically during registration.
+- During registration the client opens a free Cloudflare account, switches on R2 storage, adds the domain and invites Mybizz, with a video to guide; Mybizz then connects the storage.
 - AI writes the first website text from the business profile.
 - Assisted setup, where Mybizz takes the Owner through the setup wizard on a call, costs one month's subscription, once.
 
@@ -98,7 +101,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - SEO settings per post, draft, scheduled, published and archived statuses, categories and view counts.
 - Any post can be made members-only.
 - Comment moderation, switchable on or off.
-- A Share button on every public post sends it to Facebook, LinkedIn, WhatsApp or Instagram with an AI-written caption; readers share posts too.
+- A Share button on every public post copies an AI-written caption and opens the share window of Facebook, LinkedIn, WhatsApp or Instagram, ready for the client to post; readers share posts too.
 
 ## 11. Classes and bookings (f-031)
 
@@ -135,8 +138,8 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - Tax calculated by Stripe Tax on every sale, with business tax numbers and reverse charge.
 - PDF invoices, sent by email.
 - Ways to pay: online by Stripe Checkout; at the counter by a QR code that opens Stripe Checkout on the customer's phone; Direct Debit for memberships; cash or bank transfer to the client's own account, recorded by hand.
-- Refunds, and Stripe disputes followed in one place.
-- Consumer protection rules for each customer's country, so notice periods and cancellation rights are always lawful.
+- Refunds, and Stripe disputes followed in one place: a card dispute comes with an evidence pack ready to send; a Direct Debit claim is shown and recorded, with no response to send except to a US bank's authorisation inquiry.
+- Consumer rights: the minimum rules of the United Kingdom, the European Union, the United States and Canada are built in and applied wherever something is sold.
 - One system currency for the books, reports and tax returns; the website shows the system currency, one nominated currency, or the currency of the customer's region.
 
 ## 15. CRM and contacts (f-016)
@@ -149,6 +152,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 ## 16. Email (f-018, f-019)
 
+- Email is set up in one of two ways, chosen in setup and changeable later: keep the existing mailbox and forward enquiries to Mybizz, or move the domain's email into the Mybizz Team Inbox. The next two points come with the Team Inbox.
 - Unlimited email addresses on the client's own domain: personal and desk addresses.
 - A Team Inbox inside Mybizz, with Inbox, Drafts, Sent, Archive, Spam and Trash; reply, reply all and forward; sort, filter and search.
 - Every email from a known contact appears on that contact's timeline. An unknown sender becomes a lead in one click.
@@ -156,7 +160,8 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - Broadcasts and ready-made sequences, sent to segments, with click tracking: welcome sequences for new members and win-back sequences for former members.
 - One-click unsubscribe, with bounces and complaints blocked automatically.
 - Every email signed (DKIM) so it reaches the inbox. Mybizz sets up the domain automatically.
-- No email account to set up and no email bill.
+- No email bill. With the Team Inbox there is no email account to set up either.
+- Owners and Managers can change the wording of the automatic emails, such as confirmations, reminders and invoices.
 
 ## 17. Lead capture and funnels (f-020)
 
@@ -168,6 +173,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 - Manual tasks linked to contacts.
 - Automatic tasks, such as "call a member whose payment failed" or "welcome a new member".
+- When a customer goes quiet, a short follow-up is drafted on the same channel, under the same approval rule; follow-ups stop on any reply or opt-out.
 - Automation rules: when an event happens and conditions are met, Mybizz creates a task, sends an email or enrols a contact in a sequence. Membership events (joined, payment failed, paused, cancelled) are triggers.
 
 ## 19. Reviews and legal pages (f-024, f-026)
@@ -175,12 +181,12 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - An email asks members for a star rating and a comment.
 - The client approves each review before it shows on the website, and can type in testimonials the business already has.
 - Clause Builder: the client writes its own Privacy Policy, Terms and Cookie Policy from pre-written clauses, published instantly, with every published version kept.
-- Members accept the Terms and the Privacy Policy with a tick box at joining, booking, buying, paying and signing up.
+- At joining, booking, buying, paying and signing up, members tick one box, never ticked in advance, to accept the published Terms and confirm they have read the published Privacy Policy. Policies are optional, and the box shows only for published ones.
 - A cookie banner asks every visitor before any map or video sets its cookies, and every choice is recorded.
 
 ## 20. Customer portal (f-025)
 
-- Members sign in to see My Dashboard, My Membership, Membership Card, My Bookings, My Content, My Orders, My Invoices, My Reviews and Account.
+- Members sign in to see My Dashboard, My Membership, Membership Card, My Bookings, My Content, My Orders, My Quotes, My Invoices, My Reviews and Account.
 - Each member updates the card or Direct Debit, views the member's invoices and cancels the membership online, as easily as joining.
 - Each member books classes, follows courses, tracks boxes and updates the member's own details.
 
@@ -200,22 +206,22 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 
 ## 23. Voice (f-023)
 
-- Works from any phone browser, saved as a home-screen shortcut. No app to install.
+- Works from any phone or computer browser; on a phone, saved as a home-screen shortcut. No app to install.
 - Speak to any AI assist instead of typing, create tasks by voice, and ask questions and hear the answers ("How many members renew this week?").
 - Spoken morning briefing, switchable on or off.
 - Voice form filling, with nothing saved until the user confirms.
 
 ## 24. Sample data (f-015)
 
-- A new client starts with three months of sample data for a membership business in the client's own trade, so every report, AI assist and voice question shows results from day one.
+- A new client starts with three months of sample data for a membership business in the client's own trade group, so every report, AI assist and voice question shows results from day one.
 - A banner on every screen shows when sample data is present; the Owner clears it with one button, and everything the client created stays.
 - Sample data never sends an email, takes a payment or appears in the client's accounts export.
 
 ## 25. Accounts (f-035)
 
-- Built-in accounts: membership charges, invoices, payments, refunds and expenses in one place, with a photo of every receipt.
+- Built-in accounts: membership charges, invoices, payments, refunds and expenses in one place, with an optional photo of each receipt.
 - Reports: profit and loss by month, outstanding invoices, tax collected and tax paid, and customer statements.
-- One-click export to Wave, Xero or QuickBooks.
+- One-click export to Wave, Xero or QuickBooks: one button for each, downloading the period's books as files to import. Wave needs its Connect add-on for invoices, and a US QuickBooks company with automated sales tax cannot import invoices from a file.
 - No accounting subscription needed.
 
 ## 26. Data ownership and backups (f-008)
@@ -223,33 +229,34 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - Backups, history, emails and attachments are kept in the client's own Cloudflare R2 storage.
 - Backups run daily: the last 7 daily and 4 weekly backups are kept.
 - All data exports as CSV at any time.
-- On leaving, the client gets a full export and the decrypted Vault in its own R2 storage.
+- On leaving, the client gets a full export of its data (website media library images are not included) and the decrypted Vault in its own R2 storage.
 
 ## 27. Security and compliance (f-002, f-009)
 
-- The Vault: an encrypted store for every credential. Each view needs an authenticator-app code, and the Owner is emailed on every access.
+- The Vault: an encrypted store for every key the client enters for its own outside accounts. Each view needs an authenticator-app code, and the Owner is emailed on every access.
 - Full audit trail of every significant action.
 - Each client is in its own app with its own database, completely separate from every other client.
 - Card details never reach Mybizz; Stripe handles every card.
+- Requests from people about their data are recorded with their deadline, and the person's data is gathered into one file.
 - Aligned with the UK GDPR, the client's own privacy law and PCI DSS.
 
 ## 28. Design and ease of use (f-006, f-010)
 
 - Material Design 3, eight brand palettes, dark mode on every screen, on every screen size.
 - Every feature has a tooltip and a short help video.
-- The client chooses the app's language: English, French, German, Spanish or Italian. English is available at launch, and the other languages follow one at a time.
+- English, French, German, Spanish or Italian. The business language covers the website and documents; each user chooses the language of their own screens, emails and help videos. English is available at launch, and the other languages follow one at a time.
 
 ## 29. Hosting, updates and support (f-007, f-011, f-012)
 
 - Each client runs in its own app with its own database, hosted by Mybizz; improvements reach every client automatically.
 - The Enterprise plan, £299 a month or £2,990 a year, runs the client on a dedicated server.
-- A Help button in every screen sends a ticket or feedback straight to Mybizz: response within 24 hours, every day, and a problem that stops the business acknowledged within 4 business hours (09:00 to 17:00 UK time, every day).
+- A Help button in every screen sends a ticket or feedback straight to Mybizz. Response target: within 24 hours, every day; a problem that stops the business is to be acknowledged within 4 business hours (09:00 to 17:00 UK time, every day).
 
 ## 30. Plan, billing and referrals (f-013)
 
-- A Plan and billing tab in Settings shows the plan, the next renewal date and a mock-up of the next invoice.
+- A Plan and billing tab in Settings shows the plan and the next renewal date; on the annual plan it also shows a mock-up of the next annual invoice.
 - On the annual plan, every business that joins on the annual plan through the client's referral link takes one month off the client's next renewal, up to 5 months.
-- A ready-made referral kit: social posts, an email banner, and a website badge and pop-up the client can switch on.
+- On the annual plan, a ready-made referral kit: social posts, an email banner, and a website badge and pop-up the client can switch on.
 
 ## 31. Front desk (f-043 to f-049)
 
@@ -258,7 +265,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - An action queue of the things that need the team that day.
 - A chat bubble on the client's website that answers from the client's approved knowledge at any hour.
 - Customers can speak to the website chat and hear the answer.
-- WhatsApp on the client's own WhatsApp Business account and number; the client pays Meta directly for messages.
+- WhatsApp on the client's own WhatsApp Business account and number, once Meta has verified Mybizz; the client pays Meta directly for messages.
 - SMS from the client's own Android phone and number, through the SMSGate app; the client pays only its phone plan.
 - Approved FAQs and saved replies; a new answer can be saved for next time with one click.
 

@@ -1,7 +1,7 @@
 ---
 title: "master-task-list"
 doc-id: "mb-3052265b"
-updated: "2026-12-18"
+updated: "2026-12-25"
 ---
 # Master Task List
 
@@ -26,7 +26,7 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
 
 1. **In claude.ai, set each connector in use to ask for approval before acting** (Settings, Connectors, "Needs approval").
    - **Why it waits:** only David can change his claude.ai account settings.
-2. **Amazon SES:** open Mybizz's AWS account and request SES production access.
+2. **Amazon SES:** open Mybizz's AWS account, set SES pricing to à la carte (not the default Essentials plan) and request SES production access.
    - **Why it waits:** only David can open the account.
 3. **Cloudflare:** set up Mybizz's Cloudflare user, which clients invite with the roles Cloudflare R2 Admin and DNS.
    - **Why it waits:** only David can act in the account.
@@ -47,9 +47,26 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
 11. **Run the governance proof test again in each project workspace** (Projects-FDA, Projects-Subs, Projects-CS, Projects-Ecom), with that project's business folder in tests 5 and 7 ([[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md), "Governance proof test"). Every test must pass before the project's next PDLF run.
     - **Why it waits:** `~/.claude/settings.json` changed on 2026-12-15 (Windows programs allowed with approval, three folders added to the sandbox), and the test runs in a new session in each workspace.
     - **Released by:** David opening a new session in each project workspace.
-12. **Google Cloud:** create Mybizz's Google Cloud project and OAuth client for calendar connection (f-031 specification 1.8 step 1), with the redirect `https://connect.mybizz.live/google/callback`, and submit the app for Google's verification for `calendar.freebusy` and `calendar.events`. Without verification, users see an unverified-app warning and the app is limited to 100 users; verification is a go-live prerequisite.
+12. **Google Cloud:** create Mybizz's Google Cloud project and OAuth client for calendar connection (f-031 specification 1.8 step 1), with the redirect `https://connect.mybizz.live/_/api/google/callback`, and submit the app for Google's verification for `calendar.freebusy` and `calendar.app.created`. Without verification, users see an unverified-app warning and the app is limited to 100 users; verification is a go-live prerequisite.
     - **Why it waits:** Google's consent screen must link a Mybizz privacy notice that describes the Google Calendar data used, so `mybizz.live/privacy.html` gains that section first; only David can create the Google Cloud project.
     - **Released by:** the privacy notice section published, then Google approving the verification.
+13. **Provider account checks:** Claude runs the checks in section 3 of the `research.md` of each shared feature, for Amazon, Cloudflare, Stripe, Paddle, OpenRouter, Groq, Google, Meta, SMSGate and the Facebook and LinkedIn share windows.
+    - **Why it waits:** the provider accounts are not set up.
+    - **Released by:** David opening each account.
+14. **Paddle prices in other currencies:** set the fixed price of each product in each market currency (US dollars, Canadian dollars and euros where that product is sold).
+    - **Why it waits:** the Paddle account is not set up; the figures are David's.
+    - **Released by:** David opening the Paddle account and settling the figures.
+15. **Help video address:** create Mybizz's Cloudflare R2 media bucket, published at `media.mybizz.live` with no cookie-setting Cloudflare feature (f-006 specification); Claude then reads the address's cookies.
+    - **Why it waits:** no help video exists yet; only David can act in the account.
+    - **Released by:** the first help video being ready to publish.
+16. **Cloudflare: remove the two old management addresses.** Steps, in the Cloudflare website:
+    1. Sign in and open the domain `mybizz.live`.
+    2. Open DNS, then Records.
+    3. On the row named `mb-3-cs-app5`, choose Edit, then Delete, and confirm.
+    4. On the row named `mb-4-ecom-app5`, choose Edit, then Delete, and confirm.
+    5. Tell Claude. Claude then takes the two addresses out of `web-and-email-config.md` and `web-and-email-explainer.md`.
+    - **To put one back:** add a record of type A, the same name, content `52.56.203.177`, Proxied.
+    - **Why it waits:** only David can act in the account.
 
 ## Mybizz-Live
 

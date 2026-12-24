@@ -1,6 +1,6 @@
 ---
 title: "fda-business-plan"
-updated: "2026-12-16"
+updated: "2026-12-25"
 doc-id: "mb-0defdbae"
 ---
 # Mybizz-FDA — Business Plan
@@ -32,7 +32,7 @@ The product, its hard rules and its channels are in [[[mb-1-fda-project-library:
 
 ## 4. Target Market
 
-Who Mybizz-FDA serves, and its markets, are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 3. The local prices are in section 7.
+Who Mybizz-FDA serves, and its markets, are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 3. The price is in section 7; the price in each other market currency is fixed in Paddle.
 
 ---
 

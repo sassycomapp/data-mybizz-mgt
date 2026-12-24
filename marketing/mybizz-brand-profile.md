@@ -1,7 +1,7 @@
 ---
 title: "mybizz-brand-profile"
 doc-id: "mb-100d7e3c"
-updated: "2026-12-13"
+updated: "2026-12-25"
 ---
 # Mybizz — Brand Profile
 
@@ -17,7 +17,7 @@ The brand of Mybizz and of each product: who Mybizz is, how each product speaks,
 | Brand | Mybizz |
 | Domain | mybizz.live |
 | Brand statement | One platform. One price. Your customers. Your data. |
-| Products | Mybizz Front Desk Assistant (Mybizz-FDA), Mybizz-CS, Mybizz-Ecom |
+| Products | Mybizz Front Desk Assistant (Mybizz-FDA), Mybizz-CS, Mybizz-Subs, Mybizz-Ecom |
 | Corporate colour | Professional Blue |
 
 **Domain.** The domain is the brand statement: *my business, live.* Online. Operational. Running. The .live TLD does functional work — it communicates that a business on Mybizz is active, present and open.
@@ -330,4 +330,109 @@ Mybizz-FDA uses Professional Blue as its default palette and Roboto as its type 
 
 ## 4. Mybizz-Ecom
 
-Mybizz-Ecom has no brand profile yet, because its concept document is not written. The section is added when the concept exists.
+Facts: [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-concept]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-concept.md). Competition and the cost comparison: [[[data-mybizz-mgt:business/mybizz-ecom/mybizz-ecom-market-position]]](C:/data-mybizz-mgt/business/mybizz-ecom/mybizz-ecom-market-position.md).
+
+### 4.1 Snapshot
+
+| Item | Value |
+|---|---|
+| Product | Mybizz-Ecom |
+| What it is | An online shop and complete back office for businesses that sell goods |
+| Primary message | Your whole shop, one monthly price, no add-on apps. |
+| Billing | Paddle, as merchant of record |
+
+**One-line definition:** Mybizz-Ecom runs the shop, the customers, the marketing, the email and the books in one place, with nothing extra to buy.
+
+### 4.2 The Problem Mybizz-Ecom Solves
+
+- A shop pays for a shop platform and then for a stack of add-on apps, which often cost more than the platform.
+- The apps do not share one customer record.
+- Shop platforms add their own charge to every sale paid through Stripe.
+- Business customers who pay on invoice terms are poorly served.
+- Leaving the platform means losing the history.
+
+### 4.3 Who It Is For
+
+- Businesses that sell physical or digital goods online, in the UK, Europe, the USA and Canada.
+- Sellers to private customers, to business customers, or both.
+- Typically a business on a shop platform with a stack of paid apps that wants one system the whole team runs.
+
+### 4.4 Personality and Tone of Voice
+
+- **Character:** direct, practical, confident about costs: a plain-speaking shopkeeper's partner.
+- **Say:** one price, no add-on apps, no Mybizz transaction fee, your customers, your data.
+- **Avoid:** technical jargon, hype, attacks on a named competitor, promises about sales figures.
+- **Promises the brand keeps:** no add-ons, no feature tiers, no per-user charges; Mybizz takes nothing from a sale; Mybizz never holds the client's money; the client owns its data.
+
+### 4.5 Messages
+
+- **Primary:** Your whole shop, one monthly price, no add-on apps.
+- **Fees:** Mybizz takes nothing from your sales; you pay only your providers' own fees.
+- **One record:** Every order, email and invoice for a customer in one place.
+- **Trade customers:** Sell to businesses on invoice terms as well as to shoppers.
+- **Ownership:** Your customers and your data stay yours.
+- **Price:** £119 a month or £1,190 a year, your whole team included.
+
+### 4.6 Ownership and Trust Promises
+
+- Each client has its own copy of Mybizz-Ecom with its own database; no data is shared between clients.
+- The client's files and backups are kept in the client's own Cloudflare storage.
+- Payments, tax calculation and shipping labels run on accounts the client owns.
+- Tax registration, returns and payment remain the client's own responsibility; no message suggests otherwise.
+
+---
+
+## 5. Mybizz-Subs
+
+Facts: [[[mb-2-subs-project-library:docs-local/mb-2-subs-concept]]](C:/dev/dev-mb-2-subs/mb-2-subs-project-library/docs-local/mb-2-subs-concept.md).
+
+### 5.1 Snapshot
+
+| Item | Value |
+|---|---|
+| Product | Mybizz-Subs |
+| What it is | A complete online business platform for memberships and subscriptions |
+| Primary message | Run your whole membership business from one place. |
+| Billing | Paddle, as merchant of record |
+
+**One-line definition:** Mybizz-Subs runs the members, their payments, their access, the marketing and the books, with nothing extra to buy.
+
+### 5.2 The Problem Mybizz-Subs Solves
+
+- A membership business pays for a membership tool, then a website, an email tool, a booking tool, accounting and business email, and links them by hand.
+- Membership tools take a share of every payment on top of the payment provider's fee.
+- Failed card payments go unnoticed for months.
+- Members' details, payments and attendance sit in different systems.
+- Leaving the tool means losing the history.
+
+### 5.3 Who It Is For
+
+- Gyms, fitness and yoga studios, martial arts and dance schools.
+- Clubs and associations with membership fees.
+- Membership communities, online courses and paid members-only content.
+- Subscription box businesses.
+- Service businesses billed on a monthly retainer.
+- One person to a team of about fifty, in the UK, the European Union, the United States and Canada.
+
+### 5.4 Personality and Tone of Voice
+
+- **Character:** warm, organised, dependable: the person at the desk who knows every member.
+- **Say:** members, renewals, failed payments followed up, easy to join, easy to cancel.
+- **Avoid:** technical jargon, hype, lock-in language, promises about member numbers or recovered money.
+- **Promises the brand keeps:** cancelling is as easy as joining; Mybizz takes nothing from a payment; Mybizz never holds the client's money or sees card details; the client owns its data.
+
+### 5.5 Messages
+
+- **Primary:** Run your whole membership business from one place.
+- **Payments:** Members pay by card or Direct Debit into your own Stripe account.
+- **Fees:** Mybizz takes nothing from your members' payments; you pay only Stripe's own fees.
+- **Failed payments:** See who is overdue; access follows payment.
+- **Ownership:** Your members and your data stay yours.
+- **Price:** £119 a month or £1,190 a year, your whole team included.
+
+### 5.6 Ownership and Trust Promises
+
+- Each client has its own copy of Mybizz-Subs with its own database; no data is shared between clients.
+- The client's files and backups are kept in the client's own Cloudflare storage.
+- A membership is ended, never deleted, so the history stays.
+- Tax registration, returns and payment remain the client's own responsibility; no message suggests otherwise.
