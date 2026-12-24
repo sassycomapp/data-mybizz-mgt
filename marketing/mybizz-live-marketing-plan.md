@@ -1,26 +1,29 @@
 ---
 title: "mybizz-live-marketing-plan"
 doc-id: "mb-64967da9"
-updated: "2026-12-13"
+updated: "2026-12-24"
 ---
 # Mybizz-Live — Marketing Plan
 
-The marketing plan of Mybizz for every Mybizz product: Mybizz-FDA and Mybizz-CS. It sets out what is marketed, to whom, where, when, with which videos and messages, how each video is made, and how results are measured.
+The marketing plan of Mybizz for every Mybizz product: Mybizz-FDA, Mybizz-Subs, Mybizz-CS and Mybizz-Ecom. It sets out what is marketed, to whom, where, when, with which videos and messages, how each video is made, and how results are measured.
 
 Product facts (features, prices, markets) live in each product's concept document, and messages and visual identity live in each product's brand profile. This plan links to them and never restates them.
 
 | Product | Concept | Brand profile |
 |---|---|---|
 | Mybizz-FDA | [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) | [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) |
+| Mybizz-Subs | [[[mb-2-subs-project-library:docs-local/mb-2-subs-concept]]](C:/dev/dev-mb-2-subs/mb-2-subs-project-library/docs-local/mb-2-subs-concept.md) | Not yet written |
 | Mybizz-CS | [[[mb-3-cs-project-library:docs-local/mb-3-cs-concept]]](C:/dev/dev-mb-3-cs/mb-3-cs-project-library/docs-local/mb-3-cs-concept.md) | [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) |
+| Mybizz-Ecom | [[[mb-4-ecom-project-library:docs-local/mb-4-ecom-concept]]](C:/dev/dev-mb-4-ecom/mb-4-ecom-project-library/docs-local/mb-4-ecom-concept.md) | Not yet written |
 
 ---
 
 ## 1. Strategy
 
-- **One plan, two separate products.** Mybizz-FDA and Mybizz-CS are marketed under the one Mybizz brand, each with its own videos, pages and messages.
+- **One plan, four separate products.** Mybizz-FDA, Mybizz-Subs, Mybizz-CS and Mybizz-Ecom are marketed under the one Mybizz brand, each with its own videos, pages and messages.
+- **All five apps work first.** All five Mybizz apps are built, set up and tested before any marketing starts.
 - **Mybizz-FDA is sold first.** Mybizz-FDA is the smaller product, complete on its own, and the easier first purchase.
-- **Mybizz-CS is the next step up.** Mybizz-CS launches when it is ready and is offered to Mybizz-FDA clients whose business has grown, and to new clients directly.
+- **Three launch together.** Once Mybizz-FDA's income has funded Mybizz-Live Ltd, Mybizz-Subs, Mybizz-CS and Mybizz-Ecom launch in the same month. Each is the next step up, offered to Mybizz-FDA clients whose business has grown, and to new clients directly.
 - **Problem first.** Every piece of marketing starts from the client's problem and shows Mybizz's answer to it. Marketing never tells the history of how Mybizz was built.
 - **Personal selling, broadcast proof.** Clients are won by personal one-to-one outreach (teardowns, section 8). Videos, posts and email build the trust and proof that make that outreach work.
 
@@ -50,11 +53,12 @@ Months count from **Month 1**, the first operating month in `mybizz-live-budget.
 |---|---|
 | **Now** | Reserve the handle `mybizzlive` on YouTube, Instagram, TikTok and Facebook, and create the Mybizz-Live company page on LinkedIn. Set up the free tools (section 7). Put the mybizz.live holding page live with the email sign-up form (section 9). Nothing is published yet. |
 | **Preparation** (starts as soon as the end of the Mybizz-FDA and Mybizz-CS App 1 builds is in sight) | Build the presenter library (section 6.3). Make the problem-focused marketing videos that show no app screens, and bank at least four weeks of Shorts before publishing starts. |
-| **Month −3** (at the latest) | Publishing starts on the content calendar (section 10). The first email goes to the list. |
+| **Month −4** | The builds are finished, and all five apps are tested and certified correct. |
+| **Month −3** | Publishing starts on the content calendar (section 10), once all five apps work and are fully tested. The first email goes to the list. |
 | **Month −2** | Make the Mybizz-FDA explainer videos once the Mybizz-FDA screens are final. Make the Mybizz-FDA help videos as each feature passes its tests. |
 | **Month −1** | Release the Mybizz-FDA explainer videos. Create the teardown tracker. Research and score the first 50 prospects. |
 | **Month 1** | Mybizz-FDA launch email to the list. Teardowns start (section 8). |
-| **Mybizz-CS Month −3 to Mybizz-CS Month 1** | The same sequence for Mybizz-CS, counted from the Mybizz-CS launch month (section 12). |
+| **Launch Month −3 to Launch Month 1** | The same sequence for Mybizz-Subs, Mybizz-CS and Mybizz-Ecom together, counted from their shared launch month (section 12). The launch month is set on the Forecast B sheet of `mybizz-live-budget.xlsx`. |
 
 ---
 
@@ -217,7 +221,7 @@ A video that shows no app screens is made during Preparation. A video that shows
 
 ## 8. Teardowns
 
-A teardown is a 60–75 second recording of one prospect's own website. The recording shows where that business's enquiries are lost and how Mybizz-FDA answers them; from the Mybizz-CS launch month, a teardown may instead show how Mybizz-CS answers the gaps it finds. Each prospect receives one teardown, once.
+A teardown is a 60–75 second recording of one prospect's own website. The recording shows where that business's enquiries are lost and how Mybizz-FDA answers them; from the shared launch month, a teardown may instead show how Mybizz-Subs, Mybizz-CS or Mybizz-Ecom answers the gaps it finds. Each prospect receives one teardown, once.
 
 ### 8.1 Who receives a teardown
 
@@ -263,9 +267,9 @@ The teardown tracker is a spreadsheet in this folder, `teardown-tracker.xlsx`, w
 
 | Page | Purpose |
 |---|---|
-| Home | The problem each product solves, in one line each, with links to both products |
+| Home | The problem each product solves, in one line each, with links to every product |
 | Mybizz-FDA | What Mybizz-FDA does, its explainer video, its price, and "try it now" |
-| Mybizz-CS | The same for Mybizz-CS, live from the Mybizz-CS launch month |
+| Mybizz-Subs, Mybizz-CS, Mybizz-Ecom | The same, one page for each, live from the shared launch month |
 | Try it | Mybizz-FDA: send an enquiry to Mybizz's own front desk and receive the reply. Mybizz-CS: the demo apps |
 | Videos | The explainer videos of each product |
 | Join the list | The email sign-up form |
@@ -320,16 +324,16 @@ A content angle that brings no subscribers, enquiries or replies for eight weeks
 
 ---
 
-## 12. Mybizz-CS Launch Sequence and Growth
+## 12. Launch Sequence and Growth for Mybizz-Subs, Mybizz-CS and Mybizz-Ecom
 
-- Mybizz-CS runs the same timeline (section 4), counted from the Mybizz-CS launch month.
-- Mybizz-FDA clients receive the Mybizz-CS launch email first.
+- The three products run the same timeline (section 4) together, counted from their shared launch month.
+- Mybizz-FDA clients receive the three launch emails first.
 - Mybizz-CS marketing videos follow the Mybizz-CS key messages in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) section 2.6.
 - The Mybizz-CS demo apps are the "try it" route for Mybizz-CS.
 
 ### 12.1 Growth by client count
 
-Mybizz-CS launches with no marketing budget. Marketing is founder-led and personal, built on honest proof rather than paid reach, and starts in the United Kingdom.
+The three products launch with no marketing budget. Mybizz-Subs and Mybizz-Ecom follow the phases below with the same client counts, each counted on its own clients and aimed at the audience in its concept document; the examples in the table are those of Mybizz-CS. Marketing is founder-led and personal, built on honest proof rather than paid reach, and starts in the United Kingdom.
 
 | Phase | Clients | Aim | Work |
 |---|---|---|---|
@@ -339,7 +343,7 @@ Mybizz-CS launches with no marketing budget. Marketing is founder-led and person
 
 ### 12.2 Markets beyond the United Kingdom
 
-Clients in the other markets named in the Mybizz-CS concept document are won through content and search: a consulting or service business owner searching for a complete booking and website platform finds Mybizz-CS. Search content is written in the five languages of section 2.
+Clients in the other markets named in the Mybizz-CS concept document are won through content and search: a consulting or service business owner searching for a complete booking and website platform finds Mybizz-CS. Search content is written in the five languages of section 2. Mybizz-Subs and Mybizz-Ecom reach the markets in their concept documents the same way.
 
 ---
 

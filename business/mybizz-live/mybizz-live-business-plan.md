@@ -28,41 +28,45 @@ The founder's story is in [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C
 
 ## 2. Funding
 
-Mybizz-FDA's sales fund Mybizz-Live Ltd, the build of Mybizz-CS and the marketing of Mybizz-Subs, Mybizz-CS and Mybizz-Ecom. There is no loan and no start-up capital, so every step is paid for by the step before it.
+All five Mybizz apps are built, set up and tested before any marketing starts. Mybizz-FDA is then marketed first, by a sole proprietor. Mybizz-FDA's sales fund Mybizz-Live Ltd and the launch of Mybizz-Subs, Mybizz-CS and Mybizz-Ecom, which launch together. There is no loan and no start-up capital, so every step is paid for by the step before it.
 
 - About **9 clients** cover Mybizz-FDA's fixed monthly costs.
-- The forecast (the Forecast sheet of `mybizz-live-budget.xlsx`) reaches about **42 clients** and about **£12,300** of cash by Month 16.
+- The forecast (the Forecast sheet of `mybizz-live-budget.xlsx`) reaches about **42 clients** and about **£11,200** of cash by Month 16.
+- The company budget (the Forecast B sheet) reaches the cash reserve in **Month 10**, registers Mybizz-Live Ltd in **Month 11** and launches the three products in **Month 12**. At Month 12 each of the three has **2 clients** and cash is about **£9,200**.
+- Costs before any income (Months −4 to −1) are about **£2,100**. Cash is below zero until Month 8 and lowest, about **−£3,000**, in Month 3.
 
 ---
 
 ## 3. Budget
 
-The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in it recalculates when its inputs change, and the workbook is the single source of the company's figures. The workbook holds figures for Mybizz-FDA and Mybizz-CS; it holds none for Mybizz-Subs or Mybizz-Ecom.
+The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in it recalculates when its inputs change, and the workbook is the single source of the company's figures. Mybizz-Subs and Mybizz-Ecom carry the same prices, client numbers and costs as Mybizz-CS; shared costs are counted once.
 
 | Sheet | Covers |
 |---|---|
-| Assumptions and Forecast | Mybizz-FDA alone, Month 1 – Month 16 |
-| Assumptions B | Every creditor of Mybizz-Live, Mybizz-FDA and Mybizz-CS, with fees and the basis of each cost estimate |
-| Forecast B | The company budget: Mybizz-FDA and Mybizz-CS together, Month 1 – Month 12 |
+| Assumptions and Forecast | Mybizz-FDA alone, Month −4 – Month 16 |
+| Assumptions B | Every creditor of Mybizz-Live and of the four products, with fees and the basis of each cost estimate |
+| Forecast B | The company budget: all four products together, Month −4 – Month 12 |
 
-### Forecast sheet (Mybizz-FDA alone, Month 1 – Month 16)
+Month 1 is the first month of expected income. Month −4, the month in which the builds are finished, tested and certified, is the first month of the budget.
+
+### Forecast sheet (Mybizz-FDA alone, Month −4 – Month 16)
 #### Assumptions
 - New clients: 6 a month in Months 1 to 3, 5 a month in Months 4 to 6, 3 in Months 7 and 8, then 2 a month.
 - Monthly churn: 3%.
 - Paddle fees: 5% plus £0.38 per payment.
 - Per-client costs: £6.33 a month (a £5.83 share of a Hetzner application server, and £0.50 for email and voice), plus 20% non-recoverable VAT.
-- Fixed costs: the Ubicloud database service £116.22 a month and Anvil, domain and accounting £121.73 a month, each plus 20% non-recoverable VAT.
-- Mybizz-Live Ltd registration and bank set-up: £150 plus VAT in Month 2, paid from Mybizz-FDA's income.
+- Fixed costs: the Ubicloud database service £116.22 a month and Anvil, domain and accounting £121.73 a month, each plus 20% non-recoverable VAT, from Month −4.
+- Mybizz-Live Ltd registration and bank set-up: £150 plus VAT in Month 11, paid from Mybizz-FDA's income.
 - No marketing spend and no founder salary.
 
 #### Results
 | Figure | Value |
 |---|---|
-| Lowest month-end cash | −£131, in Month 2; positive from Month 3 |
+| Lowest month-end cash | about −£1,200, in Month 1; positive from Month 5 |
 | Active clients at Month 16 | about 42 |
 | Revenue over 16 months | about £22,100 |
-| Net profit over 16 months | about £12,500 |
-| Cash at Month 16 | about £12,300 |
+| Net profit to Month 16 | about £11,300 |
+| Cash at Month 16 | about £11,200 |
 
 ---
 
@@ -76,14 +80,17 @@ The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in 
 
 ## 5. Company Launch Steps
 
+All five Mybizz apps are built, set up and tested before marketing starts.
+
 ### Stage 1 — Trading as a sole proprietor
 1. **Security:** hardware security keys on Hetzner, Ubicloud, Cloudflare, GitHub, Anvil, Amazon Web Services, Groq and Paddle.
 2. **Paddle:** publish the legal texts on mybizz.live and complete Paddle's sole-proprietor verification.
 
 ### Stage 2 — Mybizz-Live Ltd
-3. **Company:** register Mybizz-Live Ltd from Mybizz-FDA's income, open Wise Business and set up accounting.
+3. **Company:** register Mybizz-Live Ltd once Mybizz-FDA's income reaches the cash reserve in the budget, open Wise Business and set up accounting.
 4. **Paddle and legal texts:** move Paddle and every legal text to Mybizz-Live Ltd.
 5. **WhatsApp:** verify Mybizz-Live Ltd with Meta as a Tech Provider; switch WhatsApp on for every client from Mgmt.
+6. **Launch:** launch Mybizz-Subs, Mybizz-CS and Mybizz-Ecom together.
 
 The banking, tax and transition detail is in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-launch-and-banking-guide]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-launch-and-banking-guide.md).
 
