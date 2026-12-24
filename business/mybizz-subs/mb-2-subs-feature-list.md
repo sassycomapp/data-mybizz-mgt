@@ -116,7 +116,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - A catalogue of physical and digital products, with options such as size and colour, images and categories.
 - Stock counted per location, with a low-stock alert and a history of every change.
 - A retail shelf sold at the counter by team members, and online for collection or as downloads, on one order or invoice together with a membership.
-- Each member receives the plan's product discount automatically.
+- Each member receives the plan's product discount automatically when signed in, and on orders the team builds for the member.
 - Subscription boxes: each renewal of a box plan creates that period's box order, taking its products from stock.
 - The team packs each box and buys the label through the client's own Easyship account; the subscriber receives the tracking link by email and follows the parcel in the customer portal.
 - Product orders can be posted the same way.
