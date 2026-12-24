@@ -38,7 +38,7 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - Setup can be left and resumed without losing progress.
 - The client's Cloudflare R2 storage is connected automatically during registration.
 - AI writes the first website text from the business profile.
-- Assisted setup, where Mybizz configures everything, costs one month's subscription, once.
+- Assisted setup, where Mybizz takes the Owner through the setup wizard on a call, costs one month's subscription, once.
 
 ## 4. Team, roles and access (f-001)
 
@@ -251,7 +251,18 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - On the annual plan, every business that joins on the annual plan through the client's referral link takes one month off the client's next renewal, up to 5 months.
 - A ready-made referral kit: social posts, an email banner, and a website badge and pop-up the client can switch on.
 
-## 31. Not included
+## 31. Front desk (f-043 to f-049)
+
+- One place for every enquiry, from email, the website form, website chat, WhatsApp and SMS, each with a drafted reply on the channel it came in on, in the customer's language (English, French, German, Spanish or Italian; English for any other language).
+- Nothing goes out without the team's approval until the Owner or a Manager chooses otherwise; only texts the client has approved are ever sent automatically.
+- An action queue of the things that need the team that day.
+- A chat bubble on the client's website that answers from the client's approved knowledge at any hour.
+- Customers can speak to the website chat and hear the answer.
+- WhatsApp on the client's own WhatsApp Business account and number; the client pays Meta directly for messages.
+- SMS from the client's own Android phone and number, through the SMSGate app; the client pays only its phone plan.
+- Approved FAQs and saved replies; a new answer can be saved for next time with one click.
+
+## 32. Not included
 
 - No shopping cart, storefront, discount codes, returns of shipped goods, product feeds or gift cards: those are Mybizz-Ecom features.
 - No quizzes, grading or certificates.

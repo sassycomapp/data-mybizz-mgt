@@ -1,7 +1,7 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-23"
+updated: "2026-12-24"
 ---
 # Mybizz-CS — Feature List
 
@@ -38,7 +38,7 @@ Every feature a client of Mybizz-CS receives, by category. This is the client-fa
 - The client's Cloudflare R2 storage is connected automatically during registration.
 - AI writes the first website text from the business profile.
 - Every step of setup has a short help video, opened from its tooltip in a pop-up, so the client sets everything up without help.
-- Assisted setup, where Mybizz configures everything, costs one month's subscription, once.
+- Assisted setup, where Mybizz takes the Owner through the setup wizard on a call, costs one month's subscription, once.
 
 ## 4. Team, roles and access (f-001)
 
@@ -97,7 +97,7 @@ Every feature a client of Mybizz-CS receives, by category. This is the client-fa
 
 - Prepaid session packages, with the remaining balance visible to both the client and the customer.
 - Fixed-price orders, paid online, tracked as ordered, in progress or delivered.
-- Time tracking per practitioner, customer and service. Billable time turns into invoice lines.
+- Time tracking per team member, customer and service. Billable time turns into invoice lines.
 
 ## 11. Products and counter sales (f-038 to f-041)
 
@@ -192,20 +192,22 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 ## 21. AI assistant (f-022)
 
 - One AI helper on every relevant page, in a floating window.
-- Ten assists:
+- Twelve assists:
   - bio and profile writer
   - service descriptions
   - FAQs
-  - proposals
+  - quotes
   - blog drafts
   - email replies
   - invoice messages
   - terms explained in plain language
-  - client sentiment summary
-  - booking and availability insights
+  - customer sentiment summary
+  - booking insights
+  - availability insights
+  - product descriptions
 - AI also writes website text in edit mode and social media captions for every published post.
 - Every result can be copied, edited and inserted into its form.
-- Client sentiment and booking insights work from the first day on sample data, and on the client's own data once the sample data is cleared.
+- Customer sentiment, booking insights and availability insights work from the first day on sample data, and on the client's own data once it has three months of it.
 - The application never depends on the AI.
 
 ## 22. Voice (WhatsUp) (f-023)
@@ -277,3 +279,14 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 - A Plan and billing tab in Settings shows the plan, the next renewal date and a mock-up of the next annual invoice.
 - On the annual plan, every business that joins on the annual plan through the client's referral link takes one month off the client's next renewal, up to 5 months. Further referrals are kept for the renewal after.
 - A ready-made referral kit: social posts for LinkedIn, Facebook, X and WhatsApp, an email banner, and a website badge and pop-up the client can switch on.
+
+## 31. Front desk (f-043 to f-049)
+
+- One place for every enquiry, from email, the website form, website chat, WhatsApp and SMS, each with a drafted reply on the channel it came in on, in the customer's language (English, French, German, Spanish or Italian; English for any other language).
+- Nothing goes out without the team's approval until the Owner or a Manager chooses otherwise; only texts the client has approved are ever sent automatically.
+- An action queue of the things that need the team that day.
+- A chat bubble on the client's website that answers from the client's approved knowledge at any hour.
+- Customers can speak to the website chat and hear the answer.
+- WhatsApp on the client's own WhatsApp Business account and number; the client pays Meta directly for messages.
+- SMS from the client's own Android phone and number, through the SMSGate app; the client pays only its phone plan.
+- Approved FAQs and saved replies; a new answer can be saved for next time with one click.
