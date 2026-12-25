@@ -1,0 +1,1 @@
+Read C:\pdlf\pdlf-library\planned-work\rebuild-pdlf.md and do the next session in it. You may write to that file and to C:\pdlf\pdlf-library\wip\rebuild-pdlf-findings.md. Always make good use of G-Brain for semantic search
