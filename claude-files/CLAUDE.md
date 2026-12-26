@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-23"
+updated: "2026-12-26"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -20,6 +20,7 @@ updated: "2026-12-23"
 - Every exchange is scoping discussion by default. Create, edit, delete or run nothing until both agree.
 - Then ask express permission. List every file and the exact change in each. Broad statements cannot be approved.
 - Auto mode is never approved. Every write needs express permission, every time, even if approved earlier. Exception: when David gives a direct instruction to execute a task that specifies writing to a named file, that instruction is the authority to write that work into that file — for the duration of that single task only.
+- PDLF run: David's `/pdlf-init` is the permission for the whole run, from one planned stop to the next, in that session and in the step sessions it starts. Claude writes inside the project's own folders without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. App 2, release tags and every file or repository outside the project stay with David.
 - Reading repos is free. Before any repo write (commit, push, delete, change), state repo, files and change, and get permission.
 - Never push while a close-out is running.
 - Before deleting, restoring over or altering any file, check its real state with a read-only command.
@@ -65,6 +66,8 @@ updated: "2026-12-23"
 - Anything Claude thinks is missing or worth doing beyond scope goes to David as a suggestion after the task is delivered, never done unasked.
 - Discoveries made while working — findings worth mentioning or considering but outside the task's scope — are presented after the canonical response to the task, clearly separated from it, never folded into it.
 
+- PDLF run: PDLF's own documents set the scope. Claude does not restate the task or wait for confirmation at each step; it asks only about intent, or for something only David can do, solves technical problems itself, and reports after each step.
+
 ## 5. Reply style
 
 - Absolute basics. Short, plain, complete sentences in bullets under short labelled headings. Zero jargon; explain any technical term.
@@ -80,7 +83,7 @@ updated: "2026-12-23"
 
 ## 6a. Task execution order
 
-- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, with David's approval of each command. Two exceptions stay with David: running `commit-all.sh`, and putting any `CLAUDE.md` file in place.
+- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, with David's approval of each command. Two exceptions stay with David: running `commit-all.sh`, and putting any `CLAUDE.md` file in place. In a PDLF run, David's `/pdlf-init` is the approval of the commands PDLF names.
 - Task execution second order: work Claude Code cannot do (a step in a website or a Windows program Claude Code cannot reach) is handed to David as exact steps; it is never handed to OpenCode when Claude Code can do it.
 - Task execution third order: any work best suited to OpenCode, that cannot be done in WSL and cannot be done by Claude Code, must be handed to OpenCode.
 
@@ -123,7 +126,7 @@ updated: "2026-12-23"
 - Never multi-tenant. Every client has its own instance and database. Each client keeps its own Cloudflare R2 bucket in its own Cloudflare account.
 - Never add forms or server modules directly to a client instance.
 - UI: `m3-custom-theme` (package `m3`) rules every design value. No own colours, sizes, spacing, radius or shadows. Roboto. Anvil built-in panels and grids allowed.
-- Forms built per feature by `mb-form-builder` after server code. The Anvil agent only wires forms to server code.
+- Forms built per feature by `mb-form-builder` after server code. Claude Code then wires the forms to the server code, and a separate Claude reviewer checks the wiring. Anvil's own agent is not used.
 - Every page: tooltips on/off button, tooltip on every actionable component, context help-video menu, dashboard quick-link; dashboard is role-based with a "Return" button.
 - 2FA throughout. Security target: designed and reviewed against OWASP ASVS Level 2 principles (Level 3 for payment/admin paths). Never claim certification.
 - Five languages: English, French, German, Spanish (Spain), Italian.
@@ -168,7 +171,7 @@ updated: "2026-12-23"
 
 - Projects and PDLF setup (read first for any project or PDLF work): `C:\mybizz\mybizz-os-docs\os-reference-docs\projects-explainer.md`, with its `-config`, `-reference` and `-learnings` documents.
 - Repo, GBrain source and Cupcake table: `C:\mybizz\mybizz-os-docs\os-reference-docs\repo-organization.md`.
-- Commit procedure: `commit-all-repositories.md`; David runs `commit-all.sh` in WSL. Close-out: `/mb-close-out` in Claude Code.
+- Commit procedure: `commit-all-repositories.md`; David runs `commit-all.sh` in WSL. Close-out: `/mb-close-out` in Claude Code; a PDLF run closes itself out at its planned stops.
 - Anvil: `project-library-global/anvil-docs`, Anvil agent references (GBrain source `anvil-agent-references-code`, isolated).
 - PDLF operation: `C:\pdlf\pdlf-library\docs-local\pdlf-user-manual.md`; PDLF explainer in `pdlf-library\pdlf-explainer-docs`.
 - Each project: `{slug}-config.md`, reference (= `AGENTS.md`), `{slug}-explainer.md`, README.
