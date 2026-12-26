@@ -1,7 +1,7 @@
 ---
 title: "adr-business-insurance"
 doc-id: "mb-e72ca98e"
-updated: "2026-12-25"
+updated: "2026-12-26"
 ---
 # Business Insurance
 
@@ -25,7 +25,7 @@ Mybizz-Live Ltd hosts every client's business on its own platform. A fault, an o
 | Cyber liability | £250,000 | £500,000 | Incident response through the insurer's 24-hour line, data restoration, lost income, client notification, regulatory investigation, and claims from affected people |
 | Public liability | £1m | £1m | Injury to a person or damage to property in connection with Mybizz's business |
 
-2. **The Cyber Essentials cover is kept as well.** Whole-organisation Cyber Essentials certification includes £25,000 of cyber liability insurance with incident response, which Mybizz-Live Ltd opts into ([[[default:security-global/compliance/sec-cyber-essentials-compliance]]](C:/dev/project-library-global/security-global/compliance/sec-cyber-essentials-compliance.md)).
+2. **From the date of certification, the Cyber Essentials cover is kept as well.** Whole-organisation Cyber Essentials certification includes £25,000 of cyber liability insurance with incident response, which Mybizz-Live Ltd opts into ([[[default:security-global/compliance/sec-cyber-essentials-compliance]]](C:/dev/project-library-global/security-global/compliance/sec-cyber-essentials-compliance.md)).
 
 3. **Employers' liability.** The law does not require it while David is the sole director, owns more than half the shares and no one else works for Mybizz. Employers' liability of at least £5m is bought before anyone other than David works for Mybizz, paid or unpaid.
 

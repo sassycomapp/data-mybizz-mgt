@@ -1,6 +1,6 @@
 ---
 title: "mybizz-live-business-plan"
-updated: "2026-12-24"
+updated: "2026-12-26"
 doc-id: "mb-4f3aa19d"
 ---
 # Mybizz-Live — Business Plan
@@ -47,7 +47,7 @@ The company budget is `mybizz-live-budget.xlsx` in this folder. Every figure in 
 | Assumptions B | Every creditor of Mybizz-Live and of the four products, with fees and the basis of each cost estimate |
 | Forecast B | The company budget: all four products together, Month −4 – Month 12 |
 
-Month 1 is the first month of expected income. Month −4, the month in which the builds are finished, tested and certified, is the first month of the budget.
+Month 1 is the first month of expected income. Month −4, the month in which the builds are finished and tested, is the first month of the budget.
 
 ### Forecast sheet (Mybizz-FDA alone, Month −4 – Month 16)
 #### Assumptions
@@ -57,6 +57,7 @@ Month 1 is the first month of expected income. Month −4, the month in which th
 - Per-client costs: £6.33 a month (a £5.83 share of a Hetzner application server, and £0.50 for email and voice), plus 20% non-recoverable VAT.
 - Fixed costs: the Ubicloud database service £116.22 a month and Anvil, domain and accounting £121.73 a month, each plus 20% non-recoverable VAT, from Month −4.
 - Mybizz-Live Ltd registration and bank set-up: £150 plus VAT in Month 11, paid from Mybizz-FDA's income.
+- Cyber Essentials (£320 plus VAT) falls in Month 1.
 - No marketing spend and no founder salary.
 
 #### Results

@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
-updated: "2026-12-16"
+updated: "2026-12-26"
 ---
 # Web and Email — Configuration
 
@@ -30,24 +30,37 @@ A DNS record is one line of the domain's address book: it tells the internet whe
 | # | Type | Name | Content | Proxy status | Purpose | Set by | Change rule |
 |---|---|---|---|---|---|---|---|
 | 1 | A | `mb-3-cs-app1` | `52.56.203.177` | Proxied | Mybizz-CS App 1 on Anvil | PDLF build | Never change from marketing work |
-| 2 | A | `mb-3-cs-app5` | `52.56.203.177` | Proxied | Mybizz-CS Mgmt on Anvil | PDLF build | Never change from marketing work |
-| 3 | A | `mb-4-ecom-app1` | `52.56.203.177` | Proxied | mb-4-ecom App 1 on Anvil | PDLF build | Never change from marketing work |
-| 4 | A | `mb-4-ecom-app5` | `52.56.203.177` | Proxied | mb-4-ecom Mgmt on Anvil | PDLF build | Never change from marketing work |
-| 5 | CNAME | `mybizz.live` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |
-| 6 | CNAME | `www` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |
-| 7 | MX | `mybizz.live` | `route1.mx.cloudflare.net` (priority 42) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |
-| 8 | MX | `mybizz.live` | `route2.mx.cloudflare.net` (priority 28) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |
-| 9 | MX | `mybizz.live` | `route3.mx.cloudflare.net` (priority 25) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |
-| 10 | TXT | `cf2024-1._domainkey` | `v=DKIM1; h=sha256; k=rsa; p=…` | DNS only, locked | Cloudflare's mail signature | Email Routing | Locked by Cloudflare |
-| 11 | TXT | `mybizz.live` | `v=spf1 include:_spf.mx.cloudflare.net ~all` | DNS only | SPF: the servers allowed to handle mybizz.live mail | Email Routing | Exactly one SPF record exists for mybizz.live |
-| 12 | TXT | `mybizz.live` | `brevo-code:24c7a7846433b9af4cf47…` | DNS only | Proves to Brevo that Mybizz owns mybizz.live | Brevo set-up | Keep while Brevo sends Mybizz mail |
-| 13 | CNAME | `brevo1._domainkey` | `b1.mybizz-live.dkim.brevo.com` | DNS only | Brevo's mail signature (DKIM) | Brevo set-up | Must stay DNS only |
-| 14 | CNAME | `brevo2._domainkey` | `b2.mybizz-live.dkim.brevo.com` | DNS only | Brevo's mail signature (DKIM) | Brevo set-up | Must stay DNS only |
-| 15 | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com` | DNS only | DMARC: tells receiving servers how to treat mail that fails the checks | Brevo set-up | Exactly this content. Services that offer to add DNS records automatically may try to replace it with a shorter DMARC record; the replacement is refused |
-| 16 | CNAME | `eo._domainkey` | `eo._domainkey.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus's mail signature (DKIM) | EmailOctopus set-up | Must stay DNS only |
-| 17 | CNAME | `eom` | `eom.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus sending (return path) | EmailOctopus set-up | Must stay DNS only |
-| 18 | CNAME | `eot` | `eot.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus link and open tracking | EmailOctopus set-up | Must stay DNS only |
-| 19 | CNAME | `119406118` | `119406118.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus domain verification | EmailOctopus set-up | Must stay DNS only |
+| 2 | A | `mb-4-ecom-app1` | `52.56.203.177` | Proxied | mb-4-ecom App 1 on Anvil | PDLF build | Never change from marketing work |
+| 3 | CNAME | `mybizz.live` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |
+| 4 | CNAME | `www` | `mybizz-holding.pages.dev` | Proxied | Holding page | Cloudflare Pages (custom domain) | Changed only by the steps in the reference, section 2 |
+| 5 | MX | `mybizz.live` | `route1.mx.cloudflare.net` (priority 42) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |
+| 6 | MX | `mybizz.live` | `route2.mx.cloudflare.net` (priority 28) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |
+| 7 | MX | `mybizz.live` | `route3.mx.cloudflare.net` (priority 25) | DNS only, locked | Receives mybizz.live mail | Email Routing | Locked by Cloudflare |
+| 8 | TXT | `cf2024-1._domainkey` | `v=DKIM1; h=sha256; k=rsa; p=…` | DNS only, locked | Cloudflare's mail signature | Email Routing | Locked by Cloudflare |
+| 9 | TXT | `mybizz.live` | `v=spf1 include:_spf.mx.cloudflare.net ~all` | DNS only | SPF: the servers allowed to handle mybizz.live mail | Email Routing | Exactly one SPF record exists for mybizz.live |
+| 10 | TXT | `mybizz.live` | `brevo-code:24c7a7846433b9af4cf47…` | DNS only | Proves to Brevo that Mybizz owns mybizz.live | Brevo set-up | Keep while Brevo sends Mybizz mail |
+| 11 | CNAME | `brevo1._domainkey` | `b1.mybizz-live.dkim.brevo.com` | DNS only | Brevo's mail signature (DKIM) | Brevo set-up | Must stay DNS only |
+| 12 | CNAME | `brevo2._domainkey` | `b2.mybizz-live.dkim.brevo.com` | DNS only | Brevo's mail signature (DKIM) | Brevo set-up | Must stay DNS only |
+| 13 | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com` | DNS only | DMARC: tells receiving servers how to treat mail that fails the checks | Brevo set-up | Exactly this content. Services that offer to add DNS records automatically may try to replace it with a shorter DMARC record; the replacement is refused |
+| 14 | CNAME | `eo._domainkey` | `eo._domainkey.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus's mail signature (DKIM) | EmailOctopus set-up | Must stay DNS only |
+| 15 | CNAME | `eom` | `eom.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus sending (return path) | EmailOctopus set-up | Must stay DNS only |
+| 16 | CNAME | `eot` | `eot.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus link and open tracking | EmailOctopus set-up | Must stay DNS only |
+| 17 | CNAME | `119406118` | `119406118.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus domain verification | EmailOctopus set-up | Must stay DNS only |
+| 18 | A | `mb-1-fda-app1` | `52.56.203.177` | Proxied | Mybizz-FDA App 1 on Anvil | PDLF build | Never change from marketing work |
+| 19 | A | `mgmt` | `52.56.203.177` | Proxied | Management app (`mb-5-mgmt`) on Anvil | App set-up | Never change from marketing work |
+
+### 2.1 Web addresses
+
+| Address | Use | State |
+|---|---|---|
+| `mybizz.live` | Website and email | Working |
+| `mgmt.mybizz.live` | Management app: client registration, payment, and the Google and WhatsApp sign-up link | Address working |
+| `demo-cs.mybizz.live` | Mybizz-CS demo app | Not set up |
+| `demo-subs.mybizz.live` | Mybizz-Subs demo app | Not set up |
+| `demo-ecom.mybizz.live` | Mybizz-Ecom demo app | Not set up |
+| `media.mybizz.live` | Help videos, in Cloudflare R2 storage | Not set up |
+
+Client instances use the client's own domain. App 2 and App 3 of each project have no web address.
 
 ## 3. Cloudflare
 
@@ -56,6 +69,7 @@ A DNS record is one line of the domain's address book: it tells the internet whe
 | Account | The Mybizz owner's Google account, signed in with Google and protected by that account's 2-step verification |
 | Domain in the account | `mybizz.live` (the only domain) |
 | Domain registrar | Namecheap holds the registration; Cloudflare manages the DNS records |
+| SSL/TLS encryption mode | Full. Anvil custom domains fail with a certificate error under Full (strict) |
 | Workers | None |
 
 ### 3.1 Email Routing (receiving)
@@ -98,7 +112,7 @@ Cloudflare hides email addresses on Mybizz web pages from robots that collect ad
 
 ## 4. Brevo and Thunderbird
 
-Brevo, free plan, carries Mybizz's own business mail only. Brevo is not part of any Mybizz product. The domain `mybizz.live` is authenticated in Brevo with DNS records 12 to 15. Brevo's two senders:
+Brevo, free plan, carries Mybizz's own business mail only. Brevo is not part of any Mybizz product. The domain `mybizz.live` is authenticated in Brevo with DNS records 10 to 13. Brevo's two senders:
 
 | Sender  | From name      | Address               |
 | ------- | -------------- | --------------------- |
@@ -145,7 +159,7 @@ Each signature has four lines: the signer's name in bold, a link to mybizz.live,
 | Signs in with            | `hello@mybizz.live` and its password (password manager)   |
 | Card or billing          | None                                                      |
 | List                     | Mybizz                                                    |
-| Sending domain           | `mybizz.live`, verified (DNS records 16 to 19, section 2) |
+| Sending domain           | `mybizz.live`, verified (DNS records 14 to 17, section 2) |
 | Sender address           | `hello@mybizz.live`, verified                             |
 | Postal address in emails | Kept out                                                  |
 | 2-step verification      | On, by authentication app                                 |

@@ -1,7 +1,7 @@
 ---
 title: "master-task-list"
 doc-id: "mb-3052265b"
-updated: "2026-12-25"
+updated: "2026-12-26"
 ---
 # Master Task List
 
@@ -42,12 +42,12 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
    - **Why it waits:** tied to incorporation.
 9. **ICO:** register Mybizz-Live Ltd with the Information Commissioner's Office and pay its data protection fee, before launch.
    - **Why it waits:** tied to launch.
-10. **Cyber Essentials:** when the certificate is issued (before 1 April 2027), Claude adds the statement and badge to the marketing website and to each business's client service agreement (`C:\data-mybizz-mgt\business\mybizz-cs\client-service-agreement.md`), with the certificate number and expiry date.
+10. **Cyber Essentials:** when the certificate is issued (obtained from the first client income), Claude adds the statement and badge to the marketing website and to each business's client service agreement (`C:\data-mybizz-mgt\business\mybizz-cs\client-service-agreement.md`), with the certificate number and expiry date.
     - **Why it waits:** the badge may be shown only once the certificate exists.
 11. **Run the governance proof test again in each project workspace** (Projects-FDA, Projects-Subs, Projects-CS, Projects-Ecom), with that project's business folder in tests 5 and 7 ([[[mybizz-config-docs:claude-code/claude-code-reference]]](C:/mybizz/mybizz-config-docs/claude-code/claude-code-reference.md), "Governance proof test"). Every test must pass before the project's next PDLF run.
     - **Why it waits:** `~/.claude/settings.json` changed on 2026-12-15 (Windows programs allowed with approval, three folders added to the sandbox), and the test runs in a new session in each workspace.
     - **Released by:** David opening a new session in each project workspace.
-12. **Google Cloud:** create Mybizz's Google Cloud project and OAuth client for calendar connection (f-031 specification 1.8 step 1), with the redirect `https://connect.mybizz.live/_/api/google/callback`, and submit the app for Google's verification for `calendar.freebusy` and `calendar.app.created`. Without verification, users see an unverified-app warning and the app is limited to 100 users; verification is a go-live prerequisite.
+12. **Google Cloud:** create Mybizz's Google Cloud project and OAuth client for calendar connection (f-031 specification 1.8 step 1), with the redirect `https://mgmt.mybizz.live/_/api/google/callback`, and submit the app for Google's verification for `calendar.freebusy` and `calendar.app.created`. Without verification, users see an unverified-app warning and the app is limited to 100 users; verification is a go-live prerequisite.
     - **Why it waits:** Google's consent screen must link a Mybizz privacy notice that describes the Google Calendar data used, so `mybizz.live/privacy.html` gains that section first; only David can create the Google Cloud project.
     - **Released by:** the privacy notice section published, then Google approving the verification.
 13. **Provider account checks:** Claude runs the checks in section 3 of the `research.md` of each shared feature, for Amazon, Cloudflare, Stripe, Paddle, OpenRouter, Groq, Google, Meta, SMSGate and the Facebook and LinkedIn share windows.
@@ -76,3 +76,6 @@ The one list of Mybizz tasks that have no other home: David's own actions, accou
 2. **Per-client cost tables in the Mybizz-Subs and Mybizz-Ecom business plans**, including AI and voice (Groq, and Amazon Polly for spoken answers and briefings), costed as in the Mybizz-CS business plan section 2.
    - **Why it waits:** neither plan has a per-client cost table yet; costs and margins are David's business figures.
    - **Released by:** David settling those plans' cost tables.
+3. **Public security page on mybizz.live:** test results from Mozilla HTTP Observatory and SSL Labs, the public wording of `ts-method.md` section 1, and suppliers' certificates labelled as the suppliers'.
+   - **Why it waits:** the website is not live.
+   - **Released by:** the website going live.

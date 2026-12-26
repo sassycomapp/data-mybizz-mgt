@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-reference"
 doc-id: "mb-b08c360b"
-updated: "2026-12-08"
+updated: "2026-12-26"
 ---
 # Web and Email — Reference
 
@@ -19,7 +19,7 @@ The steps that repeat or are planned for the Mybizz addresses, website address, 
 
 When the Mybizz website is live on Anvil, `mybizz.live` and `www.mybizz.live` move from the holding page to the website:
 
-1. In **Workers & Pages → mybizz-holding → Custom domains**, remove `mybizz.live` and `www.mybizz.live`. Cloudflare removes records 5 and 6.
+1. In **Workers & Pages → mybizz-holding → Custom domains**, remove `mybizz.live` and `www.mybizz.live`. Cloudflare removes records 3 and 4.
 2. In **mybizz.live → DNS → Records**, add two A records, both **Proxied**:
 
    | Type | Name | Content |
@@ -28,7 +28,7 @@ When the Mybizz website is live on Anvil, `mybizz.live` and `www.mybizz.live` mo
    | A | `www` | `52.56.203.177` |
 
 3. Open `https://mybizz.live` and `https://www.mybizz.live`. Both show the Mybizz website.
-4. Update the configuration: DNS records 5 and 6 become the two A records, and section 3.2 and section 6 describe the website instead of the holding page.
+4. Update the configuration: DNS records 3 and 4 become the two A records, and section 3.2 and section 6 describe the website instead of the holding page.
 
 ## 3. Replace the Brevo SMTP key (Brevo, then Thunderbird)
 

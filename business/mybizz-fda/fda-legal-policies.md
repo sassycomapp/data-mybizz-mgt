@@ -1,11 +1,11 @@
 ---
 title: "fda-legal-policies"
-updated: "2026-12-22"
+updated: "2026-12-26"
 doc-id: "mb-8d2cb103"
 ---
 # Mybizz-FDA — Mybizz's Legal Policies
 
-The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each client at sign-up. The texts below are published as written once the bracketed details are filled in. The notices each client shows its own customers are in [[[mb-1-fda-project-library:docs-local/legal-policies]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/legal-policies.md).
+The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each client at sign-up. The texts below are published as written once the bracketed details are filled in. The notices each client shows its own customers are in [[[mb-1-fda-project-library:legal-local/legal-policies]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/legal-local/legal-policies.md).
 
 **Mybizz:** [full name of the legal party] trading as Mybizz, [address of the legal party], `support@mybizz.live`. Who the legal party is, is a business fact ([[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md)); when it changes, every text below is re-issued in its name.
 
@@ -52,11 +52,13 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 
 **2.2 Opt-out.** The client must respect every opt-out. The Service stops all automatic messages to a person who replies STOP or an equivalent, and the client must not contact that person through the Service again unless the person asks.
 
-**2.3 Prohibited content.** The client must not use the Service to request, send or store payment card numbers, bank credentials, passwords or special category data; to deceive or defraud; or for anything unlawful.
+**2.3 Prohibited content.** The client must not use the Service to request, send or store payment card numbers, bank credentials, passwords or medical records; to deceive or defraud; or for anything unlawful.
 
-**2.4 Platform rules.** The client must follow Meta's WhatsApp Business policies, its phone network's rules and applicable law on electronic marketing and data protection, including UK and EU GDPR and the UK Privacy and Electronic Communications Regulations.
+**2.4 Healthcare providers.** The Service is not for a healthcare provider that must use a medically certified service, such as under HIPAA (United States), HDS (France) or C5 (Germany).
 
-**2.5 Reporting abuse.** Report misuse to `abuse@mybizz.live`.
+**2.5 Platform rules.** The client must follow Meta's WhatsApp Business policies, its phone network's rules and applicable law on electronic marketing and data protection, including UK and EU GDPR and the UK Privacy and Electronic Communications Regulations.
+
+**2.6 Reporting abuse.** Report misuse to `abuse@mybizz.live`.
 
 ---
 
@@ -86,7 +88,7 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 
 ## 4. Data Processing Agreement
 
-**4.1 Roles.** The client is the controller and Mybizz is the processor of the personal data the client's instance processes.
+**4.1 Roles.** The client is the controller and Mybizz is the processor of the personal data the client's instance processes. An enquiry or booking may hold a health detail the customer volunteers; the client is responsible for the lawful basis and condition for processing it.
 
 **4.2 Instructions.** Mybizz processes that data only to provide the Service and on the client's documented instructions, which are these Terms and the client's settings.
 
@@ -113,11 +115,12 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 | Sub-processor | Purpose | Location |
 |---|---|---|
 | Hetzner Online GmbH | Hosting of client instances and databases | EU (Germany, Finland) |
+| Ubicloud, Inc. | Database service | EU (Germany) |
 | Anvil (The Tuesday Project Ltd) | Hosting of the Mybizz management app | UK |
 | Amazon Web Services (Amazon SES, Amazon Polly) | Receiving and sending email; spoken replies | EU (Ireland) |
 | Groq, Inc. | Voice transcription | United States |
 | Paddle.com Market Ltd | Checkout, billing, tax | UK |
-| Cloudflare, Inc. | DNS for mybizz.live | Global |
+| Cloudflare, Inc. | DNS, web traffic protection and firewall for mybizz.live | Global |
 
 Services the client connects with its own account act for the client, not Mybizz: OpenRouter and the AI models it routes to, Meta (WhatsApp), SMSGate, Google (Calendar) and the client's own Cloudflare account.
 
