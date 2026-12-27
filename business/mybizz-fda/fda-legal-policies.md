@@ -1,6 +1,6 @@
 ---
 title: "fda-legal-policies"
-updated: "2026-12-26"
+updated: "2026-12-27"
 doc-id: "mb-8d2cb103"
 ---
 # Mybizz-FDA — Mybizz's Legal Policies
@@ -32,7 +32,7 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 
 **1.5 Price and billing.** The Service costs one fixed monthly price per client, shown at checkout in the client's market currency, with every team member included. Paddle.com is Mybizz's online reseller and the merchant of record for every order: Paddle handles checkout, sales tax and VAT, and billing enquiries. Subscriptions renew monthly until cancelled.
 
-**1.6 Non-payment.** If a payment fails, the client is warned at once. If it is still unpaid after 7 days, the team area is suspended; the channels that serve the client's customers keep working until day 30 and stop from day 31. If it is still unpaid after 37 days, all the client's data is copied to the client's own storage, and the instance is removed once the client confirms the copy, or 14 days after the copy is made and checked. The client's data is never withheld. A payment taken back through the client's bank (a chargeback) is treated as a failed payment.
+**1.6 Non-payment.** If a payment fails, the client is warned at once. If it is still unpaid after 7 days, the team area is suspended; the channels that serve the client's customers keep working until day 30 and stop from day 31. Replies that need a person's approval wait while the team area is suspended. If it is still unpaid after 37 days, all the client's data is copied to the client's own storage, and the instance is removed once the client confirms the copy, or 14 days after the copy is made and checked. The client's data is never withheld. A payment taken back through the client's bank (a chargeback) is treated as a failed payment.
 
 **1.7 Data ownership.** The client owns all data it puts into the Service. The client may export its data at any time. Backups (7 daily and 4 weekly) are written to the client's own Cloudflare storage, which the client keeps when it leaves.
 
@@ -78,7 +78,7 @@ The legal texts Mybizz publishes on mybizz.live for Mybizz-FDA, accepted by each
 
 **3.6 Where data is held.** Client instances run on Hetzner servers in the EU. Backups are held in the client's own Cloudflare account. Sub-processors are listed in section 5.
 
-**3.7 Retention.** Client account records are kept while the subscription is active and for six years after it ends for tax records. Customer data stays in the client's instance while the subscription is active and is deleted when the instance is removed; the client's own backups remain under the client's control.
+**3.7 Retention.** Client account records are kept while the subscription is active and for ten years after it ends, for tax and accounting records. Customer data stays in the client's instance while the subscription is active and is deleted when the instance is removed; the client's own backups remain under the client's control.
 
 **3.8 Rights.** People have the right to access, correct, export, restrict or erase their data, and to object to its use. Clients contact `support@mybizz.live`. A client's customer contacts the client, as controller; Mybizz helps the client respond.
 
