@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-explainer"
 doc-id: "mb-83e32e8f"
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 # Web and Email — Explainer
 
@@ -43,7 +43,7 @@ Mail sent to any other mybizz.live address is refused.
 | The page | `marketing/holding-page/` in `data-mybizz-mgt` | Holds the page (`index.html`), the privacy notice (`privacy.html`) and the icons (`favicon.ico`, `mybizz-smile-mark-disc-800.png`) | Free |
 | Hosting | Cloudflare Pages | Serves the page at `mybizz.live` and `www.mybizz.live` | Free |
 
-- **Only two addresses change:** `mybizz.live` and `www.mybizz.live`. The app addresses (`mb-1-fda-app1`, `mb-3-cs-app1`, `mb-4-ecom-app1`, `mgmt`) and every email record stay unchanged.
+- **Only two addresses change:** `mybizz.live` and `www.mybizz.live`. The app addresses (`mb-1-fda-app1`, `mb-2-subs-app1`, `mb-3-cs-app1`, `mb-4-ecom-app1`, `mgmt`) and every email record stay unchanged.
 - **When the Mybizz website is live:** the two custom domains are removed from the Cloudflare Pages project, and the two A records pointing to `52.56.203.177` (Proxied) are added back.
 
 ## How the newsletter works

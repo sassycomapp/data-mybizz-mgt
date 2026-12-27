@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 # Web and Email — Configuration
 
@@ -48,6 +48,7 @@ A DNS record is one line of the domain's address book: it tells the internet whe
 | 17 | CNAME | `119406118` | `119406118.e9c9bfac02.californicus.eoidentity.com` | DNS only | EmailOctopus domain verification | EmailOctopus set-up | Must stay DNS only |
 | 18 | A | `mb-1-fda-app1` | `52.56.203.177` | Proxied | Mybizz-FDA App 1 on Anvil | PDLF build | Never change from marketing work |
 | 19 | A | `mgmt` | `52.56.203.177` | Proxied | Management app (`mb-5-mgmt`) on Anvil | App set-up | Never change from marketing work |
+| 20 | A | `mb-2-subs-app1` | `52.56.203.177` | Proxied | Mybizz-Subs App 1 on Anvil | PDLF build | Never change from marketing work |
 
 ### 2.1 Web addresses
 
