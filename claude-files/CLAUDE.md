@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -20,7 +20,7 @@ updated: "2026-12-26"
 - Every exchange is scoping discussion by default. Create, edit, delete or run nothing until both agree.
 - Then ask express permission. List every file and the exact change in each. Broad statements cannot be approved.
 - Auto mode is never approved. Every write needs express permission, every time, even if approved earlier. Exception: when David gives a direct instruction to execute a task that specifies writing to a named file, that instruction is the authority to write that work into that file — for the duration of that single task only.
-- PDLF run: David's `/pdlf-init` is the permission for the whole run, from one planned stop to the next, in that session and in the step sessions it starts. Claude writes inside the project's own folders without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. App 2, release tags and every file or repository outside the project stay with David.
+- PDLF run: David's `/pdlf-init` is the permission for the whole run, from one planned stop to the next, in that session and in the step sessions it starts. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. App 2, release tags, the saving of `project-library-global`, and every other file or repository outside the project stay with David.
 - Reading repos is free. Before any repo write (commit, push, delete, change), state repo, files and change, and get permission.
 - Never push while a close-out is running.
 - Before deleting, restoring over or altering any file, check its real state with a read-only command.
