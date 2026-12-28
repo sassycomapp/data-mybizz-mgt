@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
-updated: "2026-12-27"
+updated: "2026-12-28"
 ---
 # Web and Email — Configuration
 
@@ -221,3 +221,8 @@ The holding page at mybizz.live carries an EmailOctopus sign-up form that adds s
 `mybizz.live` and `www.mybizz.live` show one Mybizz page: the white Mybizz logo (smiling M mark and wordmark) on Professional Blue, the line "Online business software for consultants and service businesses – One platform. One price. Your customers. Your data.", "Launching soon", a sign-up form, and a link to `hello@mybizz.live`.
 
 The sign-up form is EmailOctopus's, loaded from EmailOctopus; its settings are in section 5. Below the form, the page carries Google's reCAPTCHA notice and a link to the Mybizz privacy notice, `privacy.html` (mybizz.live/privacy.html). The privacy notice names David, trading as Mybizz, as responsible for the information, with `hello@mybizz.live` as the contact; once Mybizz-Live Ltd is registered, the company replaces him there. The page layout grows with its content, so it scrolls on a phone.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-explainer]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-explainer.md) (why); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-reference]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-reference.md) (steps); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-learnings]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-learnings.md) (faults).
+- **Topics:** marketing; outside services.

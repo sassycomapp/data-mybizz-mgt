@@ -1,6 +1,6 @@
 ---
 title: "mybizz-ecom-market-position"
-updated: "2026-12-14"
+updated: "2026-12-28"
 doc-id: "mb-6d238d39"
 ---
 # Mybizz-Ecom — Market Position
@@ -30,3 +30,8 @@ UK shop owners on Shopify commonly spend a further £50 to £500 a month on apps
 - AI assists and voice across the business.
 - No transaction surcharge for using Stripe.
 - Selling in the customer's own currency, product feeds to Google, Facebook, Instagram and TikTok, and gift cards, all included.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-ecom/mybizz-ecom-business-plan]]](C:/data-mybizz-mgt/business/mybizz-ecom/mybizz-ecom-business-plan.md) (business measures); [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) (brand claims).
+- **Topics:** business; marketing.

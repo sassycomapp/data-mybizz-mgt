@@ -1,6 +1,6 @@
 ---
 title: "mybizz-live-business-plan"
-updated: "2026-12-26"
+updated: "2026-12-28"
 doc-id: "mb-4f3aa19d"
 ---
 # Mybizz-Live — Business Plan
@@ -103,3 +103,8 @@ The banking, tax and transition detail is in [[[data-mybizz-mgt:business/mybizz-
 |---|---|
 | Slow first sales | Fixed costs are about £286 a month including VAT; about 9 clients cover them |
 | The founder's time | Self-service setup with help videos; Mybizz's own front desk answers prospects |
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-cs/mybizz-cs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-cs/mybizz-cs-business-plan.md) (Mybizz-CS plan); [[[data-mybizz-mgt:business/mybizz-ecom/mybizz-ecom-business-plan]]](C:/data-mybizz-mgt/business/mybizz-ecom/mybizz-ecom-business-plan.md) (Ecom plan); [[[data-mybizz-mgt:business/mybizz-fda/fda-business-plan]]](C:/data-mybizz-mgt/business/mybizz-fda/fda-business-plan.md) (Front Desk plan); [[[data-mybizz-mgt:business/mybizz-subs/mybizz-subs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-subs/mybizz-subs-business-plan.md) (Subs plan); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-launch-and-banking-guide]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-launch-and-banking-guide.md) (launch and banking); [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) (the founder story).
+- **Topics:** business.

@@ -1,6 +1,6 @@
 ---
 title: "mybizz-ecom-business-plan"
-updated: "2026-12-17"
+updated: "2026-12-28"
 doc-id: "mb-ed00fcfe"
 ---
 # Mybizz-Ecom — Business Plan
@@ -13,3 +13,8 @@ Mybizz's business measures for Mybizz-Ecom. The product and its prices are in [[
 
 - Paying clients, and the share of clients on the annual plan.
 - Monthly client churn below 3%.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-ecom/mybizz-ecom-market-position]]](C:/data-mybizz-mgt/business/mybizz-ecom/mybizz-ecom-market-position.md) (the market); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) (the company plan).
+- **Topics:** business.

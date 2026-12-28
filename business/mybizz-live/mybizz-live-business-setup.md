@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-business-setup"
 doc-id: "mb-2119df24"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 # Mybizz-Live Business Setup
 
@@ -134,3 +134,8 @@ The year end is the last day of the month in which the company was registered, s
 2. Paddle pays out to the Wise GBP account, less Paddle's fee. The payout carries no VAT, because Paddle accounts for the VAT itself.
 3. Wise sends each transaction to FreeAgent through the bank feed.
 4. Suppliers are paid from the Wise account. With the VAT number on each supplier account, overseas suppliers charge no VAT, and VAT charged by UK suppliers is reclaimed on the quarterly VAT return.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-live/adr-company-compliance]]](C:/data-mybizz-mgt/business/mybizz-live/adr-company-compliance.md) (compliance decision); [[[data-mybizz-mgt:business/mybizz-live/uk-business-tax-and-vat-explainer]]](C:/data-mybizz-mgt/business/mybizz-live/uk-business-tax-and-vat-explainer.md) (taxes); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-launch-and-banking-guide]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-launch-and-banking-guide.md) (launch steps).
+- **Topics:** business; personal data and law.

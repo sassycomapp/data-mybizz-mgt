@@ -1,7 +1,7 @@
 ---
 title: "mybizz-live-marketing-plan"
 doc-id: "mb-64967da9"
-updated: "2026-12-24"
+updated: "2026-12-28"
 ---
 # Mybizz-Live — Marketing Plan
 
@@ -354,3 +354,8 @@ Clients in the other markets named in the Mybizz-CS concept document are won thr
 3. **One home per fact:** prices, features and messages are taken from the concept documents and brand profiles at the time each piece is made.
 4. **Personal outreach only:** no bulk messages, and the contact rules in section 8.3 apply to every prospect.
 5. **Problem first:** every piece of marketing starts from the client's problem.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) (messages and identity); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) (budget); [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md) (making videos); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (channels); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-config]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-config.md) (website and email); [[[default:adr-global/adr-tiers-model]]](C:/dev/project-library-global/adr-global/adr-tiers-model.md) (prices).
+- **Topics:** marketing; business.

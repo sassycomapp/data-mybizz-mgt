@@ -1,7 +1,7 @@
 ---
 title: "youtube-reference"
 doc-id: "mb-b338bf1f"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # YouTube — Reference
 
@@ -41,3 +41,8 @@ Each finished language film ([[[data-mybizz-mgt:marketing/film-production/film-p
 ## 4. Publish a teardown video
 
 A teardown is uploaded as **Unlisted**, and the link goes in one personal email to one prospect. The video follows steps 2 to 5 of section 2.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-config]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-config.md) (the state); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (platform rules); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings).
+- **Topics:** marketing.

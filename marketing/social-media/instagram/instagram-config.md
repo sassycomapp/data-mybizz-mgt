@@ -1,7 +1,7 @@
 ---
 title: "instagram-config"
 doc-id: "mb-85b9c60b"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # Instagram — Configuration
 
@@ -21,3 +21,8 @@ The state of the Mybizz Instagram account. The procedures are in [[[data-mybizz-
 | Banner | None |
 | Meta account | The same Meta account holds the Mybizz Facebook Page. One two-factor authentication setting covers both. |
 | Account label | "AI-generated profile", applied with Meta's account disclosure tool |
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/instagram/instagram-reference]]](C:/data-mybizz-mgt/marketing/social-media/instagram/instagram-reference.md) (procedures); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings); [[[data-mybizz-mgt:marketing/social-media/social-media-explainer]]](C:/data-mybizz-mgt/marketing/social-media/social-media-explainer.md) (why).
+- **Topics:** marketing.

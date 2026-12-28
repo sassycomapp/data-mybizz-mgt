@@ -1,7 +1,7 @@
 ---
 title: "adr-business-insurance"
 doc-id: "mb-e72ca98e"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # Business Insurance
 
@@ -70,3 +70,9 @@ Mybizz-Live Ltd hosts every client's business on its own platform. A fault, an o
 - [[[default:security-global/compliance/sec-cyber-essentials-compliance]]](C:/dev/project-library-global/security-global/compliance/sec-cyber-essentials-compliance.md)
 - [[[data-mybizz-mgt:business/mybizz-live/adr-company-compliance]]](C:/data-mybizz-mgt/business/mybizz-live/adr-company-compliance.md)
 - [[[default:shared-features/shared-f-012/decisions/adr-mybizz-management-visibility]]](C:/dev/project-library-global/shared-features/shared-f-012/decisions/adr-mybizz-management-visibility.md)
+
+## Links
+
+- **Governs:** [[[default:adr-global/adr-dependency-update-model]]](C:/dev/project-library-global/adr-global/adr-dependency-update-model.md) (keeping instances patched).
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-live/adr-company-compliance]]](C:/data-mybizz-mgt/business/mybizz-live/adr-company-compliance.md) (company obligations); [[[default:security-global/compliance/sec-cyber-essentials-compliance]]](C:/dev/project-library-global/security-global/compliance/sec-cyber-essentials-compliance.md) (certification); [[[default:security-global/infrastructure/sec-backup-recovery-integrity]]](C:/dev/project-library-global/security-global/infrastructure/sec-backup-recovery-integrity.md) (recovery).
+- **Topics:** business; security.

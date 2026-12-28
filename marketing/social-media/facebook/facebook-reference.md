@@ -1,7 +1,7 @@
 ---
 title: "facebook-reference"
 doc-id: "mb-c61425e3"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # Facebook — Reference
 
@@ -32,3 +32,8 @@ Meta requires an account label on a Page that regularly features an AI-generated
 3. Use Meta's disclosure tool on every post that carries Sarah or Brian. Meta requires disclosure of photorealistic AI video and realistic AI audio. A post without the label is ineligible for recommendations.
 
 **Success:** the post shows the AI label.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/facebook/facebook-config]]](C:/data-mybizz-mgt/marketing/social-media/facebook/facebook-config.md) (the state); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (platform rules); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings).
+- **Topics:** marketing.

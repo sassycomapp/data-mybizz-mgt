@@ -1,7 +1,7 @@
 ---
 title: "instagram-reference"
 doc-id: "mb-017f9efe"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # Instagram — Reference
 
@@ -39,3 +39,8 @@ Meta requires an account label on an account that regularly features an AI-gener
 5. Use Meta's disclosure tool on every post that carries Sarah or Brian. A post without the label is ineligible for recommendations on Explore, Reels suggestions and Feed.
 
 **Success:** the Reel shows the AI label and plays at full quality. Menu, **Your app and media, Media quality, Upload at highest quality** turned on gives the best quality.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/instagram/instagram-config]]](C:/data-mybizz-mgt/marketing/social-media/instagram/instagram-config.md) (the state); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (platform rules); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings).
+- **Topics:** marketing.

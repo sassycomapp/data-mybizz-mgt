@@ -1,6 +1,6 @@
 ---
 title: "fda-business-plan"
-updated: "2026-12-25"
+updated: "2026-12-28"
 doc-id: "mb-0defdbae"
 ---
 # Mybizz-FDA — Business Plan
@@ -70,3 +70,8 @@ Who Mybizz-FDA serves, and its markets, are in [[[mb-1-fda-project-library:docs-
 | WhatsApp not yet available | Email, website form, website chat and SMS work from day one; WhatsApp is switched on after Meta verification |
 
 The product's own risks and answers are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-concept]]](C:/dev/dev-mb-1-fda/mb-1-fda-project-library/docs-local/mb-1-fda-concept.md) section 15.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-fda/fda-operations-plan]]](C:/data-mybizz-mgt/business/mybizz-fda/fda-operations-plan.md) (operations); [[[data-mybizz-mgt:business/mybizz-fda/mb-1-fda-feature-list]]](C:/data-mybizz-mgt/business/mybizz-fda/mb-1-fda-feature-list.md) (features); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) (the company plan); [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) (marketing).
+- **Topics:** business; marketing.

@@ -1,7 +1,7 @@
 ---
 title: "social-media-config"
 doc-id: "mb-6f585d24"
-updated: "2026-12-15"
+updated: "2026-12-28"
 ---
 # Social Media — Configuration
 
@@ -72,3 +72,8 @@ Each account is recorded on the Accounts sheet of `marketing-plan.xlsx`: address
 | LinkedIn | None | Each post and video description names the presenter as AI |
 
 The sources of these rules are in [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md).
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/social-media-explainer]]](C:/data-mybizz-mgt/marketing/social-media/social-media-explainer.md) (the reasons); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (rules and faults).
+- **Topics:** marketing.

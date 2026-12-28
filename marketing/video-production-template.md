@@ -1,6 +1,6 @@
 ---
 title: david-video-task-list-5
-updated: "2026-12-08"
+updated: "2026-12-28"
 doc-id: "mb-58f306e7"
 ---
 
@@ -178,3 +178,8 @@ Each task below is done once for each of the five videos. The suffix `-FB`, `-Li
 30-it-FB. **Compliance check IT FB.** Claude checks the finished Italian film and its Facebook sheet row against `facebook-mybizz-spec.md` and `facebook-standards.md` in `distribution/standards`, and reports every difference. A difference is corrected in the task that made it.
 30-it-Li. **Compliance check IT Li.** Claude checks the finished Italian film and its LinkedIn sheet row against `linkedin-mybizz-spec.md` and `linkedin-standards.md` in `distribution/standards`, and reports every difference. A difference is corrected in the task that made it.
 30-it-YT. **Compliance check IT YT.** Claude checks the finished Italian film and its YouTube sheet row against `youtube-mybizz-spec.md` and `youtube-standards.md` in `distribution/standards`, and reports every difference. A difference is corrected in the task that made it.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md) (the procedures); [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md) (tools); [[[data-mybizz-mgt:marketing/shorts-production-template]]](C:/data-mybizz-mgt/marketing/shorts-production-template.md) (shorts tasks).
+- **Topics:** marketing; media.

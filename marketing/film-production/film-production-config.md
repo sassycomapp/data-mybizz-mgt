@@ -1,7 +1,7 @@
 ---
 title: "film-production-config"
 doc-id: "mb-567b82db"
-updated: "2026-12-08"
+updated: "2026-12-28"
 ---
 # Film Production — Configuration
 
@@ -326,3 +326,8 @@ Every finished film and Short carries the Mybizz contact lockup. The lockup is o
 | Shown | The first 4 seconds and the last 6 seconds | The last 3 seconds | The last 3 seconds |
 
 The film positions were checked on Sarah's intro and outro clips (2026-12-05): the top right corner is clear of her face and the bookshelf. Brian's clips are checked before the first explainer, and the first portrait Short is checked before the portrait position is fixed. The size and position values are held in the `LOCKUP_PLACE` table of `subtitles.py`, and this section states the same values. A change is made in both places.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/film-production/film-production-explainer]]](C:/data-mybizz-mgt/marketing/film-production/film-production-explainer.md) (the method); [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md) (procedures); [[[data-mybizz-mgt:marketing/film-production/film-production-learnings]]](C:/data-mybizz-mgt/marketing/film-production/film-production-learnings.md) (faults and rules).
+- **Topics:** marketing; media.

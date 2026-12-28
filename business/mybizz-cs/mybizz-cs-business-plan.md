@@ -1,7 +1,7 @@
 ---
 title: "mybizz-cs-business-plan"
 doc-id: "mb-a926628b"
-updated: "2026-12-18"
+updated: "2026-12-28"
 ---
 # Mybizz-CS — Business Plan
 
@@ -142,3 +142,9 @@ Marketplace platforms do one thing: booking and discovery. Businesses using them
 **Cost per client.** Hosting, AI and voice have a real cost per client. The Mybizz management app records each client's hosting, email and AI usage (f-011, f-012), each client has its own container and database, and the cost per client is reviewed every month.
 
 **A problem with no name.** Business owners feel overwhelmed by tools and costs, but do not name the problem. Mybizz-CS marketing names the problem — the five-tool problem — before it sells the features.
+
+## Links
+
+- **Governs:** [[[default:specifications-global/spec-client-instance-hosting]]](C:/dev/project-library-global/specifications-global/spec-client-instance-hosting.md) (hosting behind the cost per client).
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) (the company plan); [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) (marketing).
+- **Topics:** business.

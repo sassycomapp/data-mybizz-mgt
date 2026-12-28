@@ -1,6 +1,6 @@
 ---
 title: "mybizz-subs-business-plan"
-updated: "2026-12-25"
+updated: "2026-12-28"
 doc-id: "mb-4000c2df"
 ---
 # Mybizz-Subs — Business Plan
@@ -12,3 +12,8 @@ Mybizz's business measures for Mybizz-Subs. The product and its prices are in [[
 ## 1. Success Metrics
 
 - Monthly client churn below 3%.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-subs/mybizz-subs-market-position]]](C:/data-mybizz-mgt/business/mybizz-subs/mybizz-subs-market-position.md) (the market); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) (the company plan).
+- **Topics:** business.

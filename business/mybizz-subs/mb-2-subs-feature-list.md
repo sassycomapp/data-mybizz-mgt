@@ -1,6 +1,6 @@
 ---
 title: "mb-2-subs-feature-list"
-updated: "2026-12-25"
+updated: "2026-12-28"
 doc-id: "mb-48d16e39"
 ---
 # Mybizz-Subs — Feature List
@@ -275,3 +275,8 @@ Every feature a client of Mybizz-Subs receives, by category. This is the client-
 - No quizzes, grading or certificates.
 - No turnstiles or door locks: check-in is by QR code.
 - No native mobile apps: Mybizz-Subs runs in the browser on every screen size.
+
+## Links
+
+- **Uses:** [[[default:docs-platform/project-suite-scope/mybizz-feature-register]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-feature-register.md) (feature numbers); [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md) (the suite design).
+- **Topics:** business.

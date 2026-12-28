@@ -1,6 +1,6 @@
 ---
 title: "mybizz-subs-market-position"
-updated: "2026-12-25"
+updated: "2026-12-28"
 doc-id: "mb-e59419a3"
 ---
 # Mybizz-Subs — Market Position
@@ -51,3 +51,8 @@ Glofox, Mindbody and Thrive4 (formerly LoveAdmin) publish no price on the pages 
 - Kajabi: published price guides that agree with each other, for example <https://litextension.com/blog/kajabi-pricing/>; Kajabi's own page was not reached.
 - Membermojo: <https://membermojo.co.uk/pricing> as quoted by search results; the page itself was not reached.
 - Website and booking tool prices: the cost comparison in [[[data-mybizz-mgt:business/mybizz-cs/mybizz-cs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-cs/mybizz-cs-business-plan.md). Accounting software: <https://www.xero.com/uk/pricing-plans/>
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-subs/mybizz-subs-business-plan]]](C:/data-mybizz-mgt/business/mybizz-subs/mybizz-subs-business-plan.md) (business measures); [[[data-mybizz-mgt:marketing/mybizz-brand-profile]]](C:/data-mybizz-mgt/marketing/mybizz-brand-profile.md) (brand claims).
+- **Topics:** business; marketing.

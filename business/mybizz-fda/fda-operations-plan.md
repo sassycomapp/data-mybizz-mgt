@@ -1,6 +1,6 @@
 ---
 title: "fda-operations-plan"
-updated: "2026-12-16"
+updated: "2026-12-28"
 doc-id: "mb-458de800"
 ---
 # Mybizz-FDA — Operations Plan
@@ -52,3 +52,8 @@ The technical safeguards are in [[[mb-1-fda-project-library:docs-local/mb-1-fda-
 7. **Final checks:** run a test enquiry on every launch channel; confirm STOP stops every automatic message; confirm approvals record who gave them.
 
 The WhatsApp channel is switched on for every client once Mybizz-Live Ltd is registered and verified by Meta; the company steps are in [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md).
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-fda/fda-business-plan]]](C:/data-mybizz-mgt/business/mybizz-fda/fda-business-plan.md) (the product plan); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-plan]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-plan.md) (the company plan); [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) (marketing).
+- **Topics:** business; hosting.

@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-learnings"
 doc-id: "mb-ff30c7a8"
-updated: "2026-12-04"
+updated: "2026-12-28"
 ---
 # Web and Email — Learnings
 
@@ -16,3 +16,8 @@ What goes wrong with Mybizz email and DNS, each with the rule that follows. The 
 | 5 | Cloudflare Email Sending is a paid service | Email Sending stays unpurchased. Mybizz sends its own mail through Brevo. |
 | 6 | Mail to an unknown address would otherwise reach the mailbox | The catch-all stays disabled, so mail to any other mybizz.live address is refused. |
 | 7 | A sender name that shows only a brand or only a person is less clear in an inbox | The default sender reads "David from Mybizz", so one glance shows the person and the brand. |
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-config]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-config.md) (current state); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-reference]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-reference.md) (steps).
+- **Topics:** marketing; outside services.

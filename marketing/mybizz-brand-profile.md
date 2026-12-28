@@ -1,7 +1,7 @@
 ---
 title: "mybizz-brand-profile"
 doc-id: "mb-100d7e3c"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 # Mybizz — Brand Profile
 
@@ -436,3 +436,8 @@ Facts: [[[mb-2-subs-project-library:docs-local/mb-2-subs-concept]]](C:/dev/dev-m
 - The client's files and backups are kept in the client's own Cloudflare storage.
 - A membership is ended, never deleted, so the history stays.
 - Tax registration, returns and payment remain the client's own responsibility; no message suggests otherwise.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) (the plan); [[[data-mybizz-mgt:business/mybizz-ecom/mybizz-ecom-market-position]]](C:/data-mybizz-mgt/business/mybizz-ecom/mybizz-ecom-market-position.md) (Ecom market); [[[data-mybizz-mgt:business/mybizz-subs/mybizz-subs-market-position]]](C:/data-mybizz-mgt/business/mybizz-subs/mybizz-subs-market-position.md) (Subs market).
+- **Topics:** marketing; business.

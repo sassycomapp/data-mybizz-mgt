@@ -1,6 +1,6 @@
 ---
 title: "mybizz-live-launch-and-banking-guide"
-updated: "2026-12-24"
+updated: "2026-12-28"
 doc-id: "mb-c48c9917"
 ---
 # Mybizz-Live — Launch and Banking Guide (Sole Proprietor to Mybizz-Live Ltd)
@@ -77,3 +77,8 @@ Once Mybizz-FDA sales build the cash reserve set out in `mybizz-live-budget.xlsx
 4. **Re-issue the legal texts:** publish the Terms of Service, Privacy Policy, Data Processing Agreement and other texts in the name of Mybizz-Live Ltd.
 5. **Meta Tech Provider:** verify Mybizz-Live Ltd with Meta as a Tech Provider, then switch WhatsApp on for every Mybizz-FDA client from the Mybizz management app.
 6. **Cross-Border Tax Check (POEM Rule):** Because you live in South Africa while directing a UK company, consult a South African cross-border tax accountant once revenue scales so you stay compliant with both **HMRC (UK)** and **SARS "Place of Effective Management" (POEM)** rules.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-setup]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-setup.md) (the company formation); [[[data-mybizz-mgt:business/mybizz-live/uk-business-tax-and-vat-explainer]]](C:/data-mybizz-mgt/business/mybizz-live/uk-business-tax-and-vat-explainer.md) (taxes).
+- **Topics:** business; payments.

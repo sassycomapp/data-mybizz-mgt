@@ -1,7 +1,7 @@
 ---
 title: "film-production-learnings"
 doc-id: "mb-0540b80b"
-updated: "2026-12-08"
+updated: "2026-12-28"
 ---
 # Film Production — Learnings
 
@@ -46,3 +46,8 @@ Faults met in making Mybizz films, and the rule that follows from each. The proc
 23. **Roboto is installed before the first burn-in.** Without Roboto, the subtitle filter uses a wider fallback font, so lines look larger than planned. The font check is in config 4.2.
 24. **Full-range pictures are converted before the lockup is overlaid.** video_explainer renders in full colour range (`yuvj420p`), and the presenter clips are in the normal video range. Mixed in one pass, the lockup's white came out grey (235 instead of 255). `subtitles.py burn` converts the picture to the normal range first, and the lockup colours stay exact.
 25. **Shorts are rendered natively in portrait, never cropped from the film.** A frame of the finished film shows scene graphics across the whole width; a 9:16 centre crop keeps about a third of the width and would cut the phone and the company cards. video_explainer's Shorts step renders at 1080 × 1920 from the project.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md) (procedures); [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md) (settings).
+- **Topics:** marketing; media.

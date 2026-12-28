@@ -1,7 +1,7 @@
 ---
 title: "film-production-explainer"
 doc-id: "mb-c6719d85"
-updated: "2026-12-08"
+updated: "2026-12-28"
 ---
 # Film Production — Explainer
 
@@ -83,3 +83,8 @@ Every procedure in [[[data-mybizz-mgt:marketing/film-production/film-production-
 | Tools, versions, patches, voices, paths, subtitle style | [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md) |
 | Procedures and commands | [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md) |
 | Faults and rules | [[[data-mybizz-mgt:marketing/film-production/film-production-learnings]]](C:/data-mybizz-mgt/marketing/film-production/film-production-learnings.md) |
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md) (tools and settings); [[[data-mybizz-mgt:marketing/film-production/film-production-reference]]](C:/data-mybizz-mgt/marketing/film-production/film-production-reference.md) (procedures); [[[data-mybizz-mgt:marketing/film-production/film-production-learnings]]](C:/data-mybizz-mgt/marketing/film-production/film-production-learnings.md) (faults and rules); [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) (which videos).
+- **Topics:** marketing; media.

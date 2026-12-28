@@ -1,7 +1,7 @@
 ---
 title: "linkedin-config"
 doc-id: "mb-ce3a45e0"
-updated: "2026-12-04"
+updated: "2026-12-28"
 ---
 # LinkedIn — Configuration
 
@@ -26,3 +26,8 @@ The state of the Mybizz-Live LinkedIn Page and the personal profile that adminis
 ## David's personal profile
 
 The profile carries the minimum: name, photo, the YouTube banner, a headline beginning "Founder, Mybizz", website `mybizz.live` (type Company), one Experience entry (Founder, Mybizz-Live, self-employed, remote, March 2025 to present) and the About text. The Experience entry links to the Mybizz-Live Page, so the Page logo shows beside the role. Skills, interests and instant messaging stay empty.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/linkedin/linkedin-reference]]](C:/data-mybizz-mgt/marketing/social-media/linkedin/linkedin-reference.md) (procedures); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings); [[[data-mybizz-mgt:marketing/social-media/social-media-explainer]]](C:/data-mybizz-mgt/marketing/social-media/social-media-explainer.md) (why).
+- **Topics:** marketing.

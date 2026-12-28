@@ -1,7 +1,7 @@
 ---
 title: "tiktok-reference"
 doc-id: "mb-2d435998"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # TikTok — Reference
 
@@ -26,3 +26,8 @@ Procedures for the Mybizz TikTok account. The state is in [[[data-mybizz-mgt:mar
 5. Tap **Post**.
 
 **Success:** the video shows the "creator labelled as AI-generated" label. TikTok may also apply an auto-label, and an auto-label cannot be removed.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/tiktok/tiktok-config]]](C:/data-mybizz-mgt/marketing/social-media/tiktok/tiktok-config.md) (the state); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (platform rules); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings).
+- **Topics:** marketing.

@@ -1,7 +1,7 @@
 ---
 title: "social-media-explainer"
 doc-id: "mb-821fba09"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # Social Media — Explainer
 
@@ -46,3 +46,8 @@ The approved profile texts are in [[[data-mybizz-mgt:marketing/brand-assets/prof
 | Account state of one channel | That channel's config document |
 | Procedure for one channel | That channel's reference document |
 | Account creation status | The Plan sheet of `marketing-plan.xlsx`, tasks B1 to B6 |
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (rules); [[[data-mybizz-mgt:marketing/film-production/film-production-explainer]]](C:/data-mybizz-mgt/marketing/film-production/film-production-explainer.md) (the videos); [[[data-mybizz-mgt:marketing/mybizz-live-marketing-plan]]](C:/data-mybizz-mgt/marketing/mybizz-live-marketing-plan.md) (publishing plan).
+- **Topics:** marketing.

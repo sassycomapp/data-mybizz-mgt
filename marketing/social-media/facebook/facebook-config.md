@@ -1,7 +1,7 @@
 ---
 title: "facebook-config"
 doc-id: "mb-11ace46a"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # Facebook — Configuration
 
@@ -20,3 +20,8 @@ The state of the Mybizz Facebook Page. The procedures are in [[[data-mybizz-mgt:
 | Action button | **Learn more**, to `https://mybizz.live` |
 | Meta account | The same Meta account holds the Mybizz Instagram account. One two-factor authentication setting covers both. |
 | Account label | "AI-generated Page", applied with Meta's account disclosure tool |
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/facebook/facebook-reference]]](C:/data-mybizz-mgt/marketing/social-media/facebook/facebook-reference.md) (procedures); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings); [[[data-mybizz-mgt:marketing/social-media/social-media-explainer]]](C:/data-mybizz-mgt/marketing/social-media/social-media-explainer.md) (why).
+- **Topics:** marketing.

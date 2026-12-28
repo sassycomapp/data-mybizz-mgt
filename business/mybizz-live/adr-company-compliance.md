@@ -1,7 +1,7 @@
 ---
 title: "adr-company-compliance"
 doc-id: "mb-9475f979"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 # Company Compliance
 
@@ -59,3 +59,8 @@ Mybizz-Live Ltd is a private company limited by shares, registered in England an
 - [[[mb-5-mgmt-project-library:features/mb-5-mgmt-f-081/decisions/adr-freeagent-integration]]](C:/dev/dev-mb-5-mgmt/mb-5-mgmt-project-library/features/mb-5-mgmt-f-081/decisions/adr-freeagent-integration.md)
 - [[[data-mybizz-mgt:business/mybizz-live/adr-business-insurance]]](C:/data-mybizz-mgt/business/mybizz-live/adr-business-insurance.md)
 - [[[default:shared-features/shared-f-013/specification]]](C:/dev/project-library-global/shared-features/shared-f-013/specification.md)
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-live/adr-business-insurance]]](C:/data-mybizz-mgt/business/mybizz-live/adr-business-insurance.md) (insurance); [[[default:shared-features/shared-f-012/decisions/adr-mybizz-management-visibility]]](C:/dev/project-library-global/shared-features/shared-f-012/decisions/adr-mybizz-management-visibility.md) (what Mybizz sees); [[[default:shared-features/shared-f-013/specification]]](C:/dev/project-library-global/shared-features/shared-f-013/specification.md) (billing); [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-setup]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-setup.md) (the company).
+- **Topics:** business; personal data and law.

@@ -1,7 +1,7 @@
 ---
 title: "youtube-config"
 doc-id: "mb-4f904dc3"
-updated: "2026-12-13"
+updated: "2026-12-28"
 ---
 # YouTube — Configuration
 
@@ -30,3 +30,8 @@ Set in YouTube Studio, Settings, Channel, Basic info, Keywords:
 ```
 Mybizz, Mybizz-FDA, Mybizz-CS, mybizz.live, AI front desk, AI receptionist, small business software, online booking system, booking software, appointment booking, customer enquiries, CRM for small business, email marketing, invoicing software, all-in-one business platform, business website, service business, consultants, own your customer data, small business tips
 ```
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-reference]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-reference.md) (procedures); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings); [[[data-mybizz-mgt:marketing/social-media/social-media-explainer]]](C:/data-mybizz-mgt/marketing/social-media/social-media-explainer.md) (why).
+- **Topics:** marketing.

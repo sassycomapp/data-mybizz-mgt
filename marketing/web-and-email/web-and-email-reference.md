@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-reference"
 doc-id: "mb-b08c360b"
-updated: "2026-12-26"
+updated: "2026-12-28"
 ---
 # Web and Email — Reference
 
@@ -83,3 +83,8 @@ When the Mybizz website is live on Anvil, `mybizz.live` and `www.mybizz.live` mo
  Email marketing rules, notably in the United States, expect a business postal address in every marketing email. Once Mybizz-Live Ltd is registered, its UK registered office address is added in EmailOctopus and switched on for emails. David's home address never appears in an email.
 
 **Check:** a test campaign sent to `hello@mybizz.live` arrives in the **hello** folder, shows the logo, colours and social links, and its footer shows the Mybizz-Live Ltd address.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-config]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-config.md) (current state); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-explainer]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-explainer.md) (why); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-learnings]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-learnings.md) (faults).
+- **Topics:** marketing; outside services.

@@ -1,7 +1,7 @@
 ---
 title: "web-and-email-explainer"
 doc-id: "mb-83e32e8f"
-updated: "2026-12-27"
+updated: "2026-12-28"
 ---
 # Web and Email — Explainer
 
@@ -52,3 +52,8 @@ Mail sent to any other mybizz.live address is refused.
 - The holding page at mybizz.live carries an EmailOctopus sign-up form. Every sign-up confirms by email (double opt-in), so only confirmed addresses join the list.
 - **Why double opt-in:** it keeps mistyped and fake addresses off the list and records each subscriber's consent, as UK and EU rules expect.
 - EmailOctopus sends with the domain mybizz.live, signed so the mail passes the same checks as the Brevo mail.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-config]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-config.md) (settings); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-reference]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-reference.md) (steps); [[[data-mybizz-mgt:marketing/web-and-email/web-and-email-learnings]]](C:/data-mybizz-mgt/marketing/web-and-email/web-and-email-learnings.md) (faults).
+- **Topics:** marketing; outside services.

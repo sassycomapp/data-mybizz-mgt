@@ -1,7 +1,7 @@
 ---
 title: "linkedin-reference"
 doc-id: "mb-5093b949"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # LinkedIn — Reference
 
@@ -27,3 +27,8 @@ LinkedIn requires a verified workplace before an account creates a Page, and Lin
 5. LinkedIn may limit how many posts a Page can make in a given period.
 
 **Success:** the post shows the Mybizz-Live Page as its author.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/linkedin/linkedin-config]]](C:/data-mybizz-mgt/marketing/social-media/linkedin/linkedin-config.md) (the state); [[[data-mybizz-mgt:marketing/social-media/social-media-learnings]]](C:/data-mybizz-mgt/marketing/social-media/social-media-learnings.md) (platform rules); [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (shared settings).
+- **Topics:** marketing.

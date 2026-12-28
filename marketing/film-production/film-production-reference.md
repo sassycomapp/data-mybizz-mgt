@@ -1,7 +1,7 @@
 ---
 title: "film-production-reference"
 doc-id: "mb-3224c307"
-updated: "2026-12-08"
+updated: "2026-12-28"
 ---
 # Film Production — Reference
 
@@ -464,3 +464,8 @@ cd /mnt/c/data-mybizz-mgt/marketing/brand-assets/done-videos && ffprobe -v error
 3. **File size.** The file size is compared with the channel specification (about 45 MB for a film). A file far above that size is recorded in the learnings file, and the quality setting is reviewed.
 
 **Success:** the subtitled film or Short is in `done-videos`, the format check matches the channel specification, and the visual check passes.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/film-production/film-production-explainer]]](C:/data-mybizz-mgt/marketing/film-production/film-production-explainer.md) (process map); [[[data-mybizz-mgt:marketing/film-production/film-production-config]]](C:/data-mybizz-mgt/marketing/film-production/film-production-config.md) (tools and voices); [[[data-mybizz-mgt:marketing/film-production/film-production-learnings]]](C:/data-mybizz-mgt/marketing/film-production/film-production-learnings.md) (faults); [[[data-mybizz-mgt:marketing/social-media/youtube/youtube-reference]]](C:/data-mybizz-mgt/marketing/social-media/youtube/youtube-reference.md) (publishing).
+- **Topics:** marketing; media.

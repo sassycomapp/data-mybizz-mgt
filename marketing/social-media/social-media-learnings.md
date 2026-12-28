@@ -1,7 +1,7 @@
 ---
 title: "social-media-learnings"
 doc-id: "mb-56314ba6"
-updated: "2026-12-03"
+updated: "2026-12-28"
 ---
 # Social Media — Learnings
 
@@ -29,3 +29,8 @@ These rules were read from the official pages listed here on 2026-12-03. A platf
 13. **Instagram signs in with the username `mybizzlive` and its password.** A Google sign-in or a saved account is never chosen, and a security key prompt is cancelled. A first sign-in on a new device asks for approval from a signed-in device: on the computer, instagram.com shows the request, and approving the request with the matching number lets the new device in.
 14. **LinkedIn and Facebook suspend personal accounts that are named after a business.** Each personal profile therefore carries David's real name, and each Page is created from that profile.
 15. **TikTok offers the Mybizz account no free switch to a business account.** Posting works without one, and TikTok's paid verified business account is not used.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:marketing/social-media/social-media-config]]](C:/data-mybizz-mgt/marketing/social-media/social-media-config.md) (settings); [[[data-mybizz-mgt:marketing/social-media/social-media-explainer]]](C:/data-mybizz-mgt/marketing/social-media/social-media-explainer.md) (why).
+- **Topics:** marketing.

@@ -1,7 +1,7 @@
 ---
 title: "uk-business-tax-and-vat-explainer"
 doc-id: "mb-6450d886"
-updated: "2026-11-19"
+updated: "2026-12-28"
 ---
 # UK Business Tax and VAT Explainer
 
@@ -94,3 +94,8 @@ A client who forgets the number at checkout adds it from the receipt email, and 
 ### What Mybizz-Live Ltd records
 
 Mybizz-Live Ltd records one sale per Paddle payout, less Paddle's fee, with no VAT. FreeAgent receives each payout through the Wise bank feed.
+
+## Links
+
+- **Uses:** [[[data-mybizz-mgt:business/mybizz-live/mybizz-live-business-setup]]](C:/data-mybizz-mgt/business/mybizz-live/mybizz-live-business-setup.md) (setup and deadlines); [[[data-mybizz-mgt:business/mybizz-live/adr-company-compliance]]](C:/data-mybizz-mgt/business/mybizz-live/adr-company-compliance.md) (compliance).
+- **Topics:** business; personal data and law.

@@ -1,7 +1,7 @@
 ---
 title: "mb-3-cs-feature-list"
 doc-id: "mb-46a56ee7"
-updated: "2026-12-25"
+updated: "2026-12-28"
 ---
 # Mybizz-CS — Feature List
 
@@ -302,3 +302,8 @@ The global selling module (f-038 to f-041). Products are collected or downloaded
 - WhatsApp on the client's own WhatsApp Business account and number, once Meta has verified Mybizz; the client pays Meta directly for messages.
 - SMS from the client's own Android phone and number, through the SMSGate app; the client pays only its phone plan.
 - Approved FAQs and saved replies; a new answer can be saved for next time with one click.
+
+## Links
+
+- **Uses:** [[[default:docs-platform/project-suite-scope/mybizz-feature-register]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-feature-register.md) (feature numbers); [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md) (the suite design).
+- **Topics:** business.

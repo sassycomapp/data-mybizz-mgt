@@ -1,6 +1,6 @@
 ---
 title: "mb-1-fda-feature-list"
-updated: "2026-12-25"
+updated: "2026-12-28"
 doc-id: "mb-c49f951a"
 ---
 # Mybizz-FDA — Feature List
@@ -57,3 +57,8 @@ Everything a Mybizz-FDA client gets for £45 a month, with every team member inc
 - Never handles payments or card details.
 - STOP means stop, at once, on every channel.
 - Your website chat always says it is an AI assistant.
+
+## Links
+
+- **Uses:** [[[default:docs-platform/project-suite-scope/mybizz-feature-register]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-feature-register.md) (feature numbers); [[[default:docs-platform/project-suite-scope/mybizz-suite-design]]](C:/dev/project-library-global/docs-platform/project-suite-scope/mybizz-suite-design.md) (the suite design).
+- **Topics:** business.
