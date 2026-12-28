@@ -1,7 +1,7 @@
 ---
 title: "README"
 doc-id: "mb-d5d10319"
-updated: "2026-10-30"
+updated: "2026-12-28"
 ---
 # Video Explainer System
 

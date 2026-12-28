@@ -1,7 +1,7 @@
 ---
 title: "README"
 doc-id: "mb-8436565e"
-updated: "2026-11-17"
+updated: "2026-12-28"
 ---
 # data-mybizz-mgt — README
 
@@ -20,7 +20,7 @@ the control surface the skills and agents read from and write to.
 | `security/` | Security and legal compliance briefs |
 | `desktop/` | Operating documents: master task list, developer's duties |
 | `assets/` | Images |
-| `README.md` | This file |
+| `data-mybizz-mgt-readme.md` | This file |
 
 Documents for building an app live in that app's project library, not here. Each fact has one home: product, brand and build facts live in the app's project library, and business and marketing facts live here. A document that needs a fact from the other side links to the fact's source document as `[[source-id:page-name]]` and never restates it. Finished marketing material, such as a post or an outreach message, is the one exception: it is written from the source when it is made and is never used as a source.
 
