@@ -2,6 +2,8 @@
 title: "data-processing-agreement"
 doc-id: "mb-28010133"
 updated: "2026-12-16"
+type: business
+aliases: ["mb-28010133"]
 ---
 # Mybizz Consulting Services — Data Processing Agreement
 

@@ -2,6 +2,8 @@
 title: "profile-texts"
 doc-id: "mb-37416aed"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-37416aed"]
 ---
 # Mybizz Profile Texts
 

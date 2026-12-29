@@ -4,6 +4,8 @@ description: Produce the German, Spanish, French and Italian versions of an appr
 argument-hint: <script file name without .md>
 doc-id: "mb-fcaccda3"
 updated: "2026-12-04"
+type: record
+aliases: ["mb-fcaccda3"]
 ---
 # Marketing translate
 

@@ -2,6 +2,9 @@
 title: "mybizz-live-business-setup"
 doc-id: "mb-2119df24"
 updated: "2026-12-28"
+type: business
+tags: ["business", "personal data and law"]
+aliases: ["mb-2119df24"]
 ---
 # Mybizz-Live Business Setup
 

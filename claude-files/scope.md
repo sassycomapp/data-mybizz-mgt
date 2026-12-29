@@ -4,6 +4,8 @@ description: Run a scoping discussion and end with an exact change list for appr
 argument-hint: <subject to scope>
 doc-id: "mb-4ebaf6e2"
 updated: "2026-11-30"
+type: record
+aliases: ["mb-4ebaf6e2"]
 ---
 # Scope
 

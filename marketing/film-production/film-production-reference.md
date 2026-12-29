@@ -2,6 +2,9 @@
 title: "film-production-reference"
 doc-id: "mb-3224c307"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "media"]
+aliases: ["mb-3224c307"]
 ---
 # Film Production — Reference
 

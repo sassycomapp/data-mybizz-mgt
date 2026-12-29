@@ -4,6 +4,8 @@ description: Scope one Mybizz feature by its register number, to docstd-feature-
 argument-hint: <f-nnn>
 doc-id: "mb-cff98d10"
 updated: "2026-12-23"
+type: record
+aliases: ["mb-cff98d10"]
 ---
 # Plan feature
 

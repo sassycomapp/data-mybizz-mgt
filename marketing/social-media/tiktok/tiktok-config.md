@@ -2,6 +2,9 @@
 title: "tiktok-config"
 doc-id: "mb-a19c81fa"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-a19c81fa"]
 ---
 # TikTok — Configuration
 

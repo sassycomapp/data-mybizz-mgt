@@ -2,6 +2,8 @@
 title: "fda-1-the-five-minute-rule-it"
 doc-id: "mb-6096ae43"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-6096ae43"]
 ---
 # Script — FDA-1 The Five-Minute Rule (Italian)
 

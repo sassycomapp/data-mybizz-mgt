@@ -2,6 +2,8 @@
 title: "shared-clip-scripts"
 doc-id: "mb-86e1cdc8"
 updated: "2026-12-08"
+type: marketing
+aliases: ["mb-86e1cdc8"]
 ---
 # Scripts — Shared Clips
 

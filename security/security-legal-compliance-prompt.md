@@ -2,6 +2,8 @@
 title: "security-legal-compliance-prompt"
 doc-id: "mb-979bfd46"
 updated: "2026-11-13"
+type: security-rule
+aliases: ["mb-979bfd46"]
 ---
 # Security and Legal Compliance – Due Diligence
 

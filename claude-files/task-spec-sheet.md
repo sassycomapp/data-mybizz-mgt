@@ -4,6 +4,8 @@ description: Create or update a documentation suite (explainer, config, referenc
 argument-hint: <subject>
 doc-id: "mb-6ead75e7"
 updated: "2026-12-08"
+type: record
+aliases: ["mb-6ead75e7"]
 ---
 # Documentation suite
 

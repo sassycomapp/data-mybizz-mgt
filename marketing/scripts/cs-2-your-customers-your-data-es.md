@@ -2,6 +2,8 @@
 title: "cs-2-your-customers-your-data-es"
 doc-id: "mb-b9655280"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-b9655280"]
 ---
 # Script — CS-2 Your Customers, Your Data (Spanish)
 

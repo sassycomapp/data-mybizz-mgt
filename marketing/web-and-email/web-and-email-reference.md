@@ -2,6 +2,9 @@
 title: "web-and-email-reference"
 doc-id: "mb-b08c360b"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "outside services"]
+aliases: ["mb-b08c360b"]
 ---
 # Web and Email — Reference
 

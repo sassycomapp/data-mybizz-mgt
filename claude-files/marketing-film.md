@@ -4,6 +4,8 @@ description: Give the narration-to-finished-film step list for one video
 argument-hint: <video code, e.g. fda-2>
 doc-id: "mb-430259fb"
 updated: "2026-12-08"
+type: record
+aliases: ["mb-430259fb"]
 ---
 # Marketing film
 

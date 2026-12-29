@@ -2,6 +2,8 @@
 title: Facebook specifications
 updated: "2026-12-08"
 doc-id: "mb-c38fd1b9"
+type: marketing
+aliases: ["mb-c38fd1b9"]
 ---
 
 # Facebook specifications

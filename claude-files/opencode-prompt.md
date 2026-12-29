@@ -4,6 +4,8 @@ description: Write one OpenCode prompt for David to relay, in plan or build mode
 argument-hint: <plan|build> <task>
 doc-id: "mb-3c24ec21"
 updated: "2026-11-30"
+type: record
+aliases: ["mb-3c24ec21"]
 ---
 # OpenCode prompt
 

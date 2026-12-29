@@ -2,6 +2,8 @@
 title: "cybersecurity-hardening-prompt"
 doc-id: "mb-5da6987c"
 updated: "2026-11-16"
+type: security-rule
+aliases: ["mb-5da6987c"]
 ---
 # Cybersecurity Hardening – Defensive Security Due Diligence
 

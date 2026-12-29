@@ -4,6 +4,8 @@ description: Write a Mybizz video script (English master) to the house format
 argument-hint: <video code, e.g. fda-5 or cs-5> <title> <category>
 doc-id: "mb-15f93b08"
 updated: "2026-12-08"
+type: record
+aliases: ["mb-15f93b08"]
 ---
 # Marketing script
 

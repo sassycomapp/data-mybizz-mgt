@@ -2,6 +2,9 @@
 title: "web-and-email-explainer"
 doc-id: "mb-83e32e8f"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "outside services"]
+aliases: ["mb-83e32e8f"]
 ---
 # Web and Email — Explainer
 

@@ -2,6 +2,8 @@
 title: Distribution strategy
 updated: "2026-12-08"
 doc-id: "mb-7e4dae6c"
+type: marketing
+aliases: ["mb-7e4dae6c"]
 ---
 
 # Distribution strategy

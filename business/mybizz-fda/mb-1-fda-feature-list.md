@@ -2,6 +2,9 @@
 title: "mb-1-fda-feature-list"
 updated: "2026-12-28"
 doc-id: "mb-c49f951a"
+type: business
+tags: ["business"]
+aliases: ["mb-c49f951a"]
 ---
 # Mybizz-FDA — Feature List
 

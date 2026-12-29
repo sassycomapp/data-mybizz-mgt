@@ -2,6 +2,9 @@
 title: "mybizz-live-marketing-plan"
 doc-id: "mb-64967da9"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "business"]
+aliases: ["mb-64967da9"]
 ---
 # Mybizz-Live — Marketing Plan
 

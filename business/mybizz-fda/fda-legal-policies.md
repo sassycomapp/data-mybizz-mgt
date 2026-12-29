@@ -2,6 +2,8 @@
 title: "fda-legal-policies"
 updated: "2026-12-27"
 doc-id: "mb-8d2cb103"
+type: business
+aliases: ["mb-8d2cb103"]
 ---
 # Mybizz-FDA — Mybizz's Legal Policies
 

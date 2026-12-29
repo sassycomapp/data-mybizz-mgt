@@ -4,6 +4,8 @@ description: Draft social posts or profile texts for Mybizz channels
 argument-hint: <channel(s)> <topic or source video code>
 doc-id: "mb-e054f90d"
 updated: "2026-12-04"
+type: record
+aliases: ["mb-e054f90d"]
 ---
 # Marketing post
 

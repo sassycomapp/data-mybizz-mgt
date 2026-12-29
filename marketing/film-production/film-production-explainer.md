@@ -2,6 +2,9 @@
 title: "film-production-explainer"
 doc-id: "mb-c6719d85"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "media"]
+aliases: ["mb-c6719d85"]
 ---
 # Film Production — Explainer
 

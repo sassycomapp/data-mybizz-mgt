@@ -2,6 +2,9 @@
 title: "mybizz-subs-business-plan"
 updated: "2026-12-28"
 doc-id: "mb-4000c2df"
+type: business
+tags: ["business"]
+aliases: ["mb-4000c2df"]
 ---
 # Mybizz-Subs — Business Plan
 

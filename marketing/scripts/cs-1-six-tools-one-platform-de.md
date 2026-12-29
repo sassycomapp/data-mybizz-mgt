@@ -2,6 +2,8 @@
 title: "cs-1-six-tools-one-platform-de"
 doc-id: "mb-b62107fd"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-b62107fd"]
 ---
 # Script — CS-1 Six Tools, One Platform (German)
 

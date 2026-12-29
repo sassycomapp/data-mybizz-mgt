@@ -4,6 +4,8 @@ description: Assess OpenCode, Anvil agent or Gemini output against intent and so
 argument-hint: <what was asked, or paste the output>
 doc-id: "mb-4da217b7"
 updated: "2026-11-30"
+type: record
+aliases: ["mb-4da217b7"]
 ---
 # Review output
 

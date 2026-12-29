@@ -2,6 +2,9 @@
 title: "mybizz-ecom-business-plan"
 updated: "2026-12-28"
 doc-id: "mb-ed00fcfe"
+type: business
+tags: ["business"]
+aliases: ["mb-ed00fcfe"]
 ---
 # Mybizz-Ecom — Business Plan
 

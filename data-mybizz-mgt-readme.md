@@ -2,6 +2,9 @@
 title: "README"
 doc-id: "mb-8436565e"
 updated: "2026-12-28"
+type: system
+tags: ["documents"]
+aliases: ["mb-8436565e"]
 ---
 # data-mybizz-mgt — README
 

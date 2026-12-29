@@ -2,6 +2,9 @@
 title: "mybizz-live-launch-and-banking-guide"
 updated: "2026-12-28"
 doc-id: "mb-c48c9917"
+type: business
+tags: ["business", "payments"]
+aliases: ["mb-c48c9917"]
 ---
 # Mybizz-Live — Launch and Banking Guide (Sole Proprietor to Mybizz-Live Ltd)
 

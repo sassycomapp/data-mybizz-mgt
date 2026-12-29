@@ -2,6 +2,8 @@
 title: Instagram specifications
 updated: "2026-12-08"
 doc-id: "mb-39a4b5d7"
+type: marketing
+aliases: ["mb-39a4b5d7"]
 ---
 
 # Instagram specifications

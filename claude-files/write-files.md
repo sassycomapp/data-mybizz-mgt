@@ -4,6 +4,8 @@ description: Write approved files and prepare the commit handover
 argument-hint: <approval reference, e.g. items 1-6>
 doc-id: "mb-a1c5bf66"
 updated: "2026-11-30"
+type: record
+aliases: ["mb-a1c5bf66"]
 ---
 # Write files
 

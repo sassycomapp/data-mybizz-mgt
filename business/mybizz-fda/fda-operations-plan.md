@@ -2,6 +2,9 @@
 title: "fda-operations-plan"
 updated: "2026-12-28"
 doc-id: "mb-458de800"
+type: business
+tags: ["business", "hosting"]
+aliases: ["mb-458de800"]
 ---
 # Mybizz-FDA — Operations Plan
 

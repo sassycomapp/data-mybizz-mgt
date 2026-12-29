@@ -4,6 +4,8 @@ description: Load the full working context before any reply in a new session
 argument-hint: [project or topic, e.g. mb-1-fda, mb-3-cs, pdlf]
 doc-id: "mb-9b800795"
 updated: "2026-12-16"
+type: record
+aliases: ["mb-9b800795"]
 ---
 
 # Session start

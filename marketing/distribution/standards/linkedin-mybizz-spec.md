@@ -2,6 +2,8 @@
 title: LinkedIn, Mybizz specification
 updated: "2026-12-08"
 doc-id: "mb-36219871"
+type: marketing
+aliases: ["mb-36219871"]
 ---
 
 # LinkedIn, Mybizz specification

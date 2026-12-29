@@ -2,6 +2,8 @@
 title: LinkedIn specifications
 updated: "2026-12-08"
 doc-id: "mb-e2f27f2c"
+type: marketing
+aliases: ["mb-e2f27f2c"]
 ---
 
 # LinkedIn specifications

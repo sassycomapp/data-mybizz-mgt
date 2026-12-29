@@ -2,6 +2,8 @@
 title: "cs-2-your-customers-your-data-fr"
 doc-id: "mb-9abd2bdf"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-9abd2bdf"]
 ---
 # Script — CS-2 Your Customers, Your Data (French)
 

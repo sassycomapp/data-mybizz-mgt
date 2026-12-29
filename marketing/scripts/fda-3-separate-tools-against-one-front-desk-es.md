@@ -2,6 +2,8 @@
 title: "fda-3-separate-tools-against-one-front-desk-es"
 doc-id: "mb-600d0671"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-600d0671"]
 ---
 # Script — FDA-3 Separate Tools Against One Front Desk (Spanish)
 

@@ -2,6 +2,8 @@
 title: Facebook, Mybizz specification
 updated: "2026-12-08"
 doc-id: "mb-103a2847"
+type: marketing
+aliases: ["mb-103a2847"]
 ---
 
 # Facebook, Mybizz specification

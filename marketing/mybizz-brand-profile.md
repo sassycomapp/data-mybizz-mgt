@@ -2,6 +2,9 @@
 title: "mybizz-brand-profile"
 doc-id: "mb-100d7e3c"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "business"]
+aliases: ["mb-100d7e3c"]
 ---
 # Mybizz — Brand Profile
 

@@ -2,6 +2,9 @@
 title: "social-media-config"
 doc-id: "mb-6f585d24"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-6f585d24"]
 ---
 # Social Media — Configuration
 

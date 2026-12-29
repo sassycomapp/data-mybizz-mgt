@@ -2,6 +2,9 @@
 title: "youtube-config"
 doc-id: "mb-4f904dc3"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-4f904dc3"]
 ---
 # YouTube — Configuration
 

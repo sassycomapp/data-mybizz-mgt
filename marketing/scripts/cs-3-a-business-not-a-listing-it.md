@@ -2,6 +2,8 @@
 title: "cs-3-a-business-not-a-listing-it"
 doc-id: "mb-7219a9be"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-7219a9be"]
 ---
 # Script — CS-3 A Business, Not a Listing (Italian)
 

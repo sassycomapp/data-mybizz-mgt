@@ -2,6 +2,8 @@
 title: YouTube, Mybizz specification
 updated: "2026-12-08"
 doc-id: "mb-c8ef94ab"
+type: marketing
+aliases: ["mb-c8ef94ab"]
 ---
 
 # YouTube, Mybizz specification

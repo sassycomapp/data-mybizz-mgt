@@ -2,6 +2,9 @@
 title: "mb-2-subs-feature-list"
 updated: "2026-12-28"
 doc-id: "mb-48d16e39"
+type: business
+tags: ["business"]
+aliases: ["mb-48d16e39"]
 ---
 # Mybizz-Subs — Feature List
 

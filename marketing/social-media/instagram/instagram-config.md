@@ -2,6 +2,9 @@
 title: "instagram-config"
 doc-id: "mb-85b9c60b"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-85b9c60b"]
 ---
 # Instagram — Configuration
 

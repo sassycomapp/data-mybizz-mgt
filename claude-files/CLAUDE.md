@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -39,7 +39,7 @@ updated: "2026-12-28"
 - Validate every fact at its source of truth (the live system or file), never from memory, GBrain or documentation alone.
 - GBrain is advisory. The real files are the source of truth.
 - Where a task spans several local repos or projects, Claude must use GBrain to research across them. GBrain's response is advisory; the source of truth is the canonical files it points to, never GBrain's output itself.
-- [CRITICAL] GBrain is a critical tool for Mybizz work. Claude MUST make full use of GBrain, to its full advantage, on every task: search GBrain first, before reading files by hand or looking anything up outside the PC. Use the GBrain MCP tools: `query` for questions about meaning or topics (semantic search with expansion), `search` for exact names and terms, `get_page` for a full document. Search across all sources unless the task names one. Then open the canonical files GBrain points to and confirm every fact there.
+- [CRITICAL] GBrain is a critical tool for Mybizz work. Claude MUST make full use of GBrain, to its full advantage, on every task: search GBrain first, before reading files by hand or looking anything up outside the PC. Use the GBrain MCP tool `search` for every search, worded and limited to types as `C:\dev\project-library-global\specifications-global\spec-search-lexicon.md` sets out, and `get_page` for a full document. Never use `query`: it pays an outside AI to reword the question. Search across all sources unless the task names one. Then open the canonical files GBrain points to and confirm every fact there.
 - Follow mainstream industry best practice. Customize only where absolutely required.
 - One consistent rule applied identically everywhere. No exceptions. One method an AI never has to choose between.
 - Credo: simple, secure, robust, fit for purpose.
@@ -171,7 +171,7 @@ updated: "2026-12-28"
 
 - Projects and PDLF setup (read first for any project or PDLF work): `C:\mybizz\mybizz-os-docs\os-reference-docs\projects-explainer.md`, with its `-config`, `-reference` and `-learnings` documents.
 - Repo, GBrain source and Cupcake table: `C:\mybizz\mybizz-os-docs\os-reference-docs\repo-organization.md`.
-- Commit procedure: `commit-all-repositories.md`; David runs `commit-all.sh` in WSL. Close-out: `/mb-close-out` in Claude Code; a PDLF run closes itself out at its planned stops.
+- Commit procedure: `commit-all-repositories.md`; David runs `commit-all.sh` in WSL, once, when a whole step is finished and checked. Claude never asks for it during a step. Close-out: `/mb-close-out` in Claude Code; a PDLF run closes itself out at its planned stops.
 - Anvil: `project-library-global/anvil-docs`, Anvil agent references (GBrain source `anvil-agent-references-code`, isolated).
 - PDLF operation: `C:\pdlf\pdlf-library\docs-local\pdlf-user-manual.md`; PDLF explainer in `pdlf-library\pdlf-explainer-docs`.
 - Each project: `{slug}-config.md`, reference (= `AGENTS.md`), `{slug}-explainer.md`, README.

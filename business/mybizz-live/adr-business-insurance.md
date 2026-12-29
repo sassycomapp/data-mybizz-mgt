@@ -2,6 +2,9 @@
 title: "adr-business-insurance"
 doc-id: "mb-e72ca98e"
 updated: "2026-12-28"
+type: decision
+tags: ["business", "security"]
+aliases: ["mb-e72ca98e"]
 ---
 # Business Insurance
 

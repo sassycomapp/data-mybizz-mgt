@@ -2,6 +2,9 @@
 title: "facebook-reference"
 doc-id: "mb-c61425e3"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-c61425e3"]
 ---
 # Facebook — Reference
 

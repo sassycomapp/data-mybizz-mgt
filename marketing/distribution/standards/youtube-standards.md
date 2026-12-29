@@ -2,6 +2,8 @@
 title: YouTube specifications
 updated: "2026-12-08"
 doc-id: "mb-1100fa1d"
+type: marketing
+aliases: ["mb-1100fa1d"]
 ---
 
 # YouTube specifications

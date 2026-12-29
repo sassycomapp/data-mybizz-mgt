@@ -2,6 +2,9 @@
 title: "mybizz-subs-market-position"
 updated: "2026-12-28"
 doc-id: "mb-e59419a3"
+type: business
+tags: ["business", "marketing"]
+aliases: ["mb-e59419a3"]
 ---
 # Mybizz-Subs — Market Position
 

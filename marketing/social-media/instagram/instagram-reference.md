@@ -2,6 +2,9 @@
 title: "instagram-reference"
 doc-id: "mb-017f9efe"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-017f9efe"]
 ---
 # Instagram — Reference
 

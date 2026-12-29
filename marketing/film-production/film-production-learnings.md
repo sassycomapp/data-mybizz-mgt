@@ -2,6 +2,9 @@
 title: "film-production-learnings"
 doc-id: "mb-0540b80b"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "media"]
+aliases: ["mb-0540b80b"]
 ---
 # Film Production — Learnings
 

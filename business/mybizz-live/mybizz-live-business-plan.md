@@ -2,6 +2,9 @@
 title: "mybizz-live-business-plan"
 updated: "2026-12-28"
 doc-id: "mb-4f3aa19d"
+type: business
+tags: ["business"]
+aliases: ["mb-4f3aa19d"]
 ---
 # Mybizz-Live — Business Plan
 

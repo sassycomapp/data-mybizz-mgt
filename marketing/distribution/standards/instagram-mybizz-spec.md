@@ -2,6 +2,8 @@
 title: Instagram, Mybizz specification
 updated: "2026-12-08"
 doc-id: "mb-046642be"
+type: marketing
+aliases: ["mb-046642be"]
 ---
 
 # Instagram, Mybizz specification

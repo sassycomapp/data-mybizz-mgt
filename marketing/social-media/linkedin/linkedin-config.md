@@ -2,6 +2,9 @@
 title: "linkedin-config"
 doc-id: "mb-ce3a45e0"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-ce3a45e0"]
 ---
 # LinkedIn — Configuration
 

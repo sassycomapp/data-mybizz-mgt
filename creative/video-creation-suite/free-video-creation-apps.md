@@ -2,6 +2,8 @@
 title: "free-video-creation-apps"
 doc-id: "mb-af714d49"
 updated: "2026-10-31"
+type: record
+aliases: ["mb-af714d49"]
 ---
 Is the following app or service really truly free or does it have a really meaningful free tier?:
 

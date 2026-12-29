@@ -2,6 +2,8 @@
 title: "client-service-agreement"
 doc-id: "mb-d77a1bda"
 updated: "2026-12-23"
+type: business
+aliases: ["mb-d77a1bda"]
 ---
 # Mybizz Consulting Services — Client Service Agreement
 

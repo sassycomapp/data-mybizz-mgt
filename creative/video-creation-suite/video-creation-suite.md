@@ -2,6 +2,8 @@
 title: "video-creation-suite"
 doc-id: "mb-6c4f6600"
 updated: "2026-10-31"
+type: record
+aliases: ["mb-6c4f6600"]
 ---
 # Video creation suite
 

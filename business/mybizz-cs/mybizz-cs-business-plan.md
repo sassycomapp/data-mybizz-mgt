@@ -2,6 +2,9 @@
 title: "mybizz-cs-business-plan"
 doc-id: "mb-a926628b"
 updated: "2026-12-28"
+type: business
+tags: ["business"]
+aliases: ["mb-a926628b"]
 ---
 # Mybizz-CS — Business Plan
 

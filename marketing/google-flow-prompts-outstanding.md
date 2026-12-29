@@ -2,6 +2,8 @@
 title: "google-flow-prompts-outstanding"
 doc-id: "mb-4f2a6e77"
 updated: "2026-12-08"
+type: marketing
+aliases: ["mb-4f2a6e77"]
 ---
 
 # Google Flow Prompts: Outstanding Clips, in Order of Production

@@ -3,6 +3,8 @@
 title: "developers-duties"
 doc-id: "mb-85e657ca"
 updated: "2026-12-15"
+type: record
+aliases: ["mb-85e657ca"]
 
 ---
 

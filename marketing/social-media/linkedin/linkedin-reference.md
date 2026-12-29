@@ -2,6 +2,9 @@
 title: "linkedin-reference"
 doc-id: "mb-5093b949"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-5093b949"]
 ---
 # LinkedIn — Reference
 

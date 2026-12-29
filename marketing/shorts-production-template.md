@@ -2,6 +2,9 @@
 title: "shorts-production-template"
 doc-id: "mb-c3328fc0"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "media"]
+aliases: ["mb-c3328fc0"]
 ---
 
 

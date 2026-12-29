@@ -2,6 +2,8 @@
 title: "fda-4-your-data-your-storage-de"
 doc-id: "mb-ae2f21e2"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-ae2f21e2"]
 ---
 # Script — FDA-4 Your Data, Your Storage (German)
 

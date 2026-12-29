@@ -2,6 +2,9 @@
 title: "uk-business-tax-and-vat-explainer"
 doc-id: "mb-6450d886"
 updated: "2026-12-28"
+type: business
+tags: ["business", "personal data and law"]
+aliases: ["mb-6450d886"]
 ---
 # UK Business Tax and VAT Explainer
 

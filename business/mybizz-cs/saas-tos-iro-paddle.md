@@ -2,6 +2,8 @@
 title: "saas-tos-iro-paddle"
 doc-id: "mb-653eb8fa"
 updated: "2026-12-16"
+type: business
+aliases: ["mb-653eb8fa"]
 ---
 # Mybizz Consulting Services — Terms of Service in Respect of Paddle
 

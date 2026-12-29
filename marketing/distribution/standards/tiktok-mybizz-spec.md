@@ -2,6 +2,8 @@
 title: TikTok, Mybizz specification
 updated: "2026-12-08"
 doc-id: "mb-9e717407"
+type: marketing
+aliases: ["mb-9e717407"]
 ---
 
 # TikTok, Mybizz specification

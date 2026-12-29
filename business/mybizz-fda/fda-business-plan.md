@@ -2,6 +2,9 @@
 title: "fda-business-plan"
 updated: "2026-12-28"
 doc-id: "mb-0defdbae"
+type: business
+tags: ["business", "marketing"]
+aliases: ["mb-0defdbae"]
 ---
 # Mybizz-FDA — Business Plan
 

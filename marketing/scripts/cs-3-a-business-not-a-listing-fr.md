@@ -2,6 +2,8 @@
 title: "cs-3-a-business-not-a-listing-fr"
 doc-id: "mb-f0adcefd"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-f0adcefd"]
 ---
 # Script — CS-3 A Business, Not a Listing (French)
 

@@ -2,6 +2,9 @@
 title: "film-production-config"
 doc-id: "mb-567b82db"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "media"]
+aliases: ["mb-567b82db"]
 ---
 # Film Production — Configuration
 

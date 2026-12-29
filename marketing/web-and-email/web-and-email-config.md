@@ -2,6 +2,9 @@
 title: "web-and-email-config"
 doc-id: "mb-cc98914f"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "outside services"]
+aliases: ["mb-cc98914f"]
 ---
 # Web and Email — Configuration
 

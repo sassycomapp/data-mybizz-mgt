@@ -2,6 +2,8 @@
 title: "presenter-brian"
 doc-id: "mb-24ec898c"
 updated: "2026-12-08"
+type: marketing
+aliases: ["mb-24ec898c"]
 ---
 # Media Description — Brian, Presenter
 

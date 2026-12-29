@@ -2,6 +2,8 @@
 title: "master-task-list"
 doc-id: "mb-3052265b"
 updated: "2026-12-26"
+type: record
+aliases: ["mb-3052265b"]
 ---
 # Master Task List
 

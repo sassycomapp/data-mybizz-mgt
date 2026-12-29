@@ -2,6 +2,9 @@
 title: "facebook-config"
 doc-id: "mb-11ace46a"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-11ace46a"]
 ---
 # Facebook — Configuration
 

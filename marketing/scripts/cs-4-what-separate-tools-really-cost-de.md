@@ -2,6 +2,8 @@
 title: "cs-4-what-separate-tools-really-cost-de"
 doc-id: "mb-f4059471"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-f4059471"]
 ---
 # Script — CS-4 What Separate Tools Really Cost (German)
 

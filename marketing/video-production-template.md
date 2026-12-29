@@ -2,6 +2,9 @@
 title: david-video-task-list-5
 updated: "2026-12-28"
 doc-id: "mb-58f306e7"
+type: marketing
+tags: ["marketing", "media"]
+aliases: ["mb-58f306e7"]
 ---
 
 # Model task list for five finished films

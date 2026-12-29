@@ -2,6 +2,9 @@
 title: "tiktok-reference"
 doc-id: "mb-2d435998"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-2d435998"]
 ---
 # TikTok — Reference
 

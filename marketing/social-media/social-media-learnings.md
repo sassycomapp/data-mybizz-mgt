@@ -2,6 +2,9 @@
 title: "social-media-learnings"
 doc-id: "mb-56314ba6"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-56314ba6"]
 ---
 # Social Media — Learnings
 

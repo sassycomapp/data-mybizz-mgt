@@ -2,6 +2,9 @@
 title: "mybizz-ecom-market-position"
 updated: "2026-12-28"
 doc-id: "mb-6d238d39"
+type: business
+tags: ["business", "marketing"]
+aliases: ["mb-6d238d39"]
 ---
 # Mybizz-Ecom — Market Position
 

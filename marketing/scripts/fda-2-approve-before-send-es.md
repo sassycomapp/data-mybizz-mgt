@@ -2,6 +2,8 @@
 title: "fda-2-approve-before-send-es"
 doc-id: "mb-b0d5f944"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-b0d5f944"]
 ---
 # Script — FDA-2 Approve Before Send (Spanish)
 

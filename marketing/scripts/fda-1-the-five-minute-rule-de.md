@@ -2,6 +2,8 @@
 title: "fda-1-the-five-minute-rule-de"
 doc-id: "mb-5ec1ca9e"
 updated: "2026-12-13"
+type: marketing
+aliases: ["mb-5ec1ca9e"]
 ---
 # Script — FDA-1 The Five-Minute Rule (German)
 

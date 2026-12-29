@@ -2,6 +2,9 @@
 title: "adr-company-compliance"
 doc-id: "mb-9475f979"
 updated: "2026-12-28"
+type: decision
+tags: ["business", "personal data and law"]
+aliases: ["mb-9475f979"]
 ---
 # Company Compliance
 

@@ -2,6 +2,9 @@
 title: "web-and-email-learnings"
 doc-id: "mb-ff30c7a8"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing", "outside services"]
+aliases: ["mb-ff30c7a8"]
 ---
 # Web and Email — Learnings
 

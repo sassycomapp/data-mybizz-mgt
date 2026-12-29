@@ -2,6 +2,9 @@
 title: "social-media-explainer"
 doc-id: "mb-821fba09"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-821fba09"]
 ---
 # Social Media — Explainer
 

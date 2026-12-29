@@ -2,6 +2,9 @@
 title: "youtube-reference"
 doc-id: "mb-b338bf1f"
 updated: "2026-12-28"
+type: marketing
+tags: ["marketing"]
+aliases: ["mb-b338bf1f"]
 ---
 # YouTube — Reference
 

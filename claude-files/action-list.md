@@ -4,6 +4,8 @@ description: Return the consolidated numbered action list for a long review
 argument-hint: [new items or decisions from the latest exchange]
 doc-id: "mb-e6d5f8b7"
 updated: "2026-11-30"
+type: record
+aliases: ["mb-e6d5f8b7"]
 ---
 # Action list
 

@@ -2,6 +2,8 @@
 title: TikTok specifications
 updated: "2026-12-08"
 doc-id: "mb-82c6a917"
+type: marketing
+aliases: ["mb-82c6a917"]
 ---
 
 # TikTok specifications
