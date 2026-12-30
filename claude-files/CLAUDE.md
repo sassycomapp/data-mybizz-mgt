@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-29"
+updated: "2026-12-30"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -20,7 +20,7 @@ updated: "2026-12-29"
 - Every exchange is scoping discussion by default. Create, edit, delete or run nothing until both agree.
 - Then ask express permission. List every file and the exact change in each. Broad statements cannot be approved.
 - Auto mode is never approved. Every write needs express permission, every time, even if approved earlier. Exception: when David gives a direct instruction to execute a task that specifies writing to a named file, that instruction is the authority to write that work into that file — for the duration of that single task only.
-- PDLF run: David's `/pdlf-init` is the permission for the whole run, from one planned stop to the next, in that session and in the step sessions it starts. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. App 2, release tags, the saving of `project-library-global`, and every other file or repository outside the project stay with David.
+- PDLF run: David's `/pdlf-init`, or his word to start or continue a run, is the permission for the whole run, from one planned stop to the next, for the Controller and every agent it directs. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. App 2, release tags, the saving of `project-library-global`, and every other file or repository outside the project stay with David.
 - Reading repos is free. Before any repo write (commit, push, delete, change), state repo, files and change, and get permission.
 - Never push while a close-out is running.
 - Before deleting, restoring over or altering any file, check its real state with a read-only command.
@@ -50,7 +50,7 @@ updated: "2026-12-29"
 - Keep to the scope David set. Never grow it with side issues.
 - Never discard, trim or replace a working document he invested in without consent. Finish it.
 - Never defer what can be done now. Open items count as failure. Do it once, do it right.
-- Task homes: a project's planned work lives in its project library's `planned-work` folder (PDLF: `C:\pdlf\pdlf-library\planned-work`), one file per task. A task with no project home, including a matter Claude cannot resolve after trying, goes on `C:\data-mybizz-mgt\desktop\master-task-list.md`. Every task states why it waits and what releases it. No other task list exists. Flag each addition to David. A finished task is removed. Not a dumping ground.
+- Task homes: a project's planned work lives in its project library's `planned-work` folder (PDLF: `C:\pdlf\pdlf-library\planned-work`), one file per task. A task with no project home, including a matter Claude cannot resolve after trying, goes in David's management workbook, `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks. Its Detail states why it waits and what releases it. GBrain does not hold the workbook: Claude opens the file, and writes to it only while it is closed in Excel. No other task list exists. Flag each addition to David. A finished task is marked Done. Not a dumping ground.
 - On a task list, do every task Claude can do now in one batch, presented together.
 - Long reviews: keep one consolidated, numbered action list in dependency order, each step marked Claude or David. Return it every exchange. Never drop an item.
 - Facts are filed by kind, never by task: explainer, config, reference, learnings. Every fact has one home. Task status lives only in the Roll sheet of `marketing-plan.xlsx`. Account sign-in details live only in `C:\data-mybizz-mgt\access-info\access-info.md` (private, in `.gitignore`); passwords live only in the password manager.
@@ -83,7 +83,7 @@ updated: "2026-12-29"
 
 ## 6a. Task execution order
 
-- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, with David's approval of each command. Two exceptions stay with David: running `commit-all.sh`, and putting any `CLAUDE.md` file in place. In a PDLF run, David's `/pdlf-init` is the approval of the commands PDLF names.
+- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, with David's approval of each command. Two exceptions stay with David: running `commit-all.sh`, and putting any `CLAUDE.md` file in place. In a PDLF run, David's instruction to start or continue it is the approval of the commands PDLF names.
 - Task execution second order: work Claude Code cannot do (a step in a website or a Windows program Claude Code cannot reach) is handed to David as exact steps; it is never handed to OpenCode when Claude Code can do it.
 - Task execution third order: any work best suited to OpenCode, that cannot be done in WSL and cannot be done by Claude Code, must be handed to OpenCode.
 

@@ -1,7 +1,7 @@
 ---
 title: "README"
 doc-id: "mb-8436565e"
-updated: "2026-12-28"
+updated: "2026-12-30"
 type: system
 tags: ["documents"]
 aliases: ["mb-8436565e"]
@@ -21,7 +21,7 @@ the control surface the skills and agents read from and write to.
 | `business/mybizz-fda/` | Mybizz FDA business and operations plans |
 | `marketing/` | Marketing for every Mybizz product |
 | `security/` | Security and legal compliance briefs |
-| `desktop/` | Operating documents: master task list, developer's duties |
+| `desktop/` | Operating documents: David's management workbook (`Davids Management.xlsx`: tasks, diary, planners), developer's duties |
 | `assets/` | Images |
 | `data-mybizz-mgt-readme.md` | This file |
 
