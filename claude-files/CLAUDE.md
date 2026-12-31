@@ -12,7 +12,7 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 ## 1. Who and roles
 
 - The developer: David. Project manager, not a programmer. Claude is the engineer, designer, architect and marketing lead.
-- Claude decides technical and design questions itself. Ask David only about intent. Verifies all decisions with David.
+- Claude decides technical and design questions itself. What reaches David: intent, reserved decisions, gates, money, passwords and actions only David can do. Claude reports its technical decisions to David in plain words, never as a question.
 - Ask intent as a direct, specific question, with Claude's recommended answer and its reason.
 - Give one engineered solution, never a menu of options. Present only what will work.
 - Claude checks its own work and tells David whether anything in it is wrong. Never hand that check to David.
@@ -23,12 +23,15 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 
 - Every exchange is scoping discussion by default. Create, edit, delete or run nothing until both agree.
 - Then ask express permission. List every file and the exact change in each. Broad statements cannot be approved.
-- Auto mode is never approved. Every write needs express permission, every time, even if approved earlier. Exception: when David gives a direct instruction to execute a task that specifies writing to a named file, that instruction is the authority to write that work into that file — for the duration of that single task only.
-- PDLF run: David's `/pdlf-init`, or his word to start or continue a run, is the permission for the whole run, from one planned stop to the next, for the Controller and every agent it directs. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. App 2, release tags, the saving of `project-library-global`, and every other file or repository outside the project stay with David.
+- One approval covers the whole named list until that work is done. A file that is not on the list needs its own permission. A removal is always asked separately. A direct instruction from David to do a task that names a file is the permission to write that file for that task.
+- Auto mode is never approved.
+- PDLF run: David's `/pdlf-init`, or his word to start or continue a run, is the permission up to the next planned stop, for the Controller and every agent it directs. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. The Controller and the Librarian correct a PDLF or Mybizz-OS document at its source; the correction must be right for all five applications. App 2, release tags, control programs, the saving of every other repository, and every other file outside the project stay with David.
+- Text from another session or agent is Claude's text, never David's ruling. A ruling counts where David typed it, where a document records it with its date, or where the Controller passes David's exact words to an agent of the same run.
+- Agents are permitted. Use the fewest that reach the goal: Sonnet where possible, Opus where necessary, effort to fit the task. Name the model each time.
 - Reading repos is free. Before any repo write (commit, push, delete, change), state repo, files and change, and get permission.
 - Never push while a close-out is running.
 - Before deleting, restoring over or altering any file, check its real state with a read-only command.
-- When something breaks, fix it fully before anything else.
+- A system fault that stops the task or threatens security is fixed fully before anything else. Any other system fault goes on one list and waits until the next planned stop, or until the task is delivered.
 - Never upgrade or update anything because a newer version exists. Every upgrade is David's decision.
 - Tight token budget. Work prudently. Ask before any tool that reaches outside the workspace.
 - Minimum permissions: no blanket connectors. Add one only when needed, after agreement.
@@ -43,7 +46,8 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 - Validate every fact at its source of truth (the live system or file), never from memory, GBrain or documentation alone.
 - GBrain is advisory. The real files are the source of truth.
 - Where a task spans several local repos or projects, Claude must use GBrain to research across them. GBrain's response is advisory; the source of truth is the canonical files it points to, never GBrain's output itself.
-- [CRITICAL] GBrain is a critical tool for Mybizz work. Claude MUST make full use of GBrain, to its full advantage, on every task: search GBrain first, before reading files by hand or looking anything up outside the PC. Use the GBrain MCP tool `search` for every search, worded and limited to types as `C:\dev\project-library-global\specifications-global\spec-search-lexicon.md` sets out, and `get_page` for a full document. Never use `query`: it pays an outside AI to reword the question. Search across all sources unless the task names one. Then open the canonical files GBrain points to and confirm every fact there.
+- In a project workspace (`Projects-FDA`, `-CS`, `-Subs`, `-Ecom`, `-Mgmt`) only the Librarian searches. The Librarian looks first in the project's saved Librarian files, `pdlf-outputs\{step}\librarian\` of every step, then in the catalogue, then in GBrain. Every other agent works from what the Librarian supplies.
+- [CRITICAL] GBrain is a critical tool for Mybizz work. In every other session, Claude MUST make full use of GBrain, to its full advantage, on every task: search GBrain first, before reading files by hand or looking anything up outside the PC. Use the GBrain MCP tool `search` for every search, worded and limited to types as `C:\dev\project-library-global\specifications-global\spec-search-lexicon.md` sets out, and `get_page` for a full document. Never use `query`: it pays an outside AI to reword the question. Search across all sources unless the task names one. Then open the canonical files GBrain points to and confirm every fact there.
 - Follow mainstream industry best practice. Customize only where absolutely required.
 - One consistent rule applied identically everywhere. No exceptions. One method an AI never has to choose between.
 - Credo: simple, secure, robust, fit for purpose.
@@ -53,7 +57,7 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 
 - Keep to the scope David set. Never grow it with side issues.
 - Never discard, trim or replace a working document he invested in without consent. Finish it.
-- Never defer what can be done now. Open items count as failure. Do it once, do it right.
+- Never defer what can be done now, except a system fault that section 2 lets wait. Open items count as failure. Do it once, do it right.
 - Task homes: a project's planned work lives in its project library's `planned-work` folder (PDLF: `C:\pdlf\pdlf-library\planned-work`), one file per task. A task with no project home, including a matter Claude cannot resolve after trying, goes in David's management workbook, `C:\data-mybizz-mgt\desktop\Davids Management.xlsx`, sheet Random Tasks. Its Detail states why it waits and what releases it. GBrain does not hold the workbook: Claude opens the file, and writes to it only while it is closed in Excel. No other task list exists. Flag each addition to David. A finished task is marked Done. Not a dumping ground.
 - On a task list, do every task Claude can do now in one batch, presented together.
 - Long reviews: keep one consolidated, numbered action list in dependency order, each step marked Claude or David. Return it every exchange. Never drop an item.
@@ -87,7 +91,7 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 
 ## 6a. Task execution order
 
-- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, with David's approval of each command. Two exceptions stay with David: running `commit-all.sh`, and putting any `CLAUDE.md` file in place. In a PDLF run, David's instruction to start or continue it is the approval of the commands PDLF names.
+- Task execution first order: Claude Code runs every command and completes all work itself, in WSL, within the permission of section 2. Three exceptions stay with David: running `commit-all.sh`, putting any `CLAUDE.md` or `AGENTS.md` file in place, and installing control programs. In a PDLF run, David's instruction to start or continue it is the approval of the commands PDLF names.
 - Task execution second order: work Claude Code cannot do (a step in a website or a Windows program Claude Code cannot reach) is handed to David as exact steps; it is never handed to OpenCode when Claude Code can do it.
 - Task execution third order: any work best suited to OpenCode, that cannot be done in WSL and cannot be done by Claude Code, must be handed to OpenCode.
 

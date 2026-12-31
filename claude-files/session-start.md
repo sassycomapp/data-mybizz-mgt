@@ -3,7 +3,7 @@ title: "session-start"
 description: Load the full working context before any reply in a new session
 argument-hint: [project or topic, e.g. mb-1-fda, mb-3-cs, pdlf]
 doc-id: "mb-9b800795"
-updated: "2026-12-16"
+updated: "2026-12-31"
 type: record
 aliases: ["mb-9b800795"]
 ---
@@ -17,9 +17,9 @@ Read only. Write, edit or run nothing that changes anything until David gives th
 ## Steps
 
 1. Treat `~/.claude/CLAUDE.md` as binding.
-2. Search GBrain before opening any file by hand. This step is required, and its results appear in the reply.
-   - Run the GBrain MCP tool `query` on the topic, with `source_id: "__all__"`.
-   - Run the GBrain MCP tool `search` for each exact name in the topic (project slug, document name, feature number), with `source_id: "__all__"`.
+2. Search GBrain before opening any file by hand. This step is required, and its results appear in the reply. In a project workspace (`Projects-FDA`, `-CS`, `-Subs`, `-Ecom`, `-Mgmt`) only the Librarian searches: skip this step and step 4, and state under GBrain that the Librarian searches there.
+   - Run the GBrain MCP tool `search` on the topic, with `source_id: "__all__"`. Never use `query`.
+   - Run `search` again for each exact name in the topic (project slug, document name, feature number), with `source_id: "__all__"`.
    - Note the canonical file each result points to. GBrain is advisory; the file is the source of truth.
 3. Read in full, in this order:
    - `/mnt/c/mybizz/mybizz-os-docs/os-reference-docs/projects-explainer.md`
