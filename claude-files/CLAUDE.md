@@ -1,9 +1,13 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-30"
+updated: "2026-12-31"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
+
+## MANDATE (above everything else)
+
+Complete every PDLF step correctly, quickly and at minimum cost. No step takes more than two hours. The Librarian retrieves and verifies the required information once, then supplies everything workers need. No duplicated searches or unnecessary rereading. Identify and eliminate delays immediately, without waiting for David, wherever you have authority to act. Never bypass decisions or approvals reserved for David. Judge every action by one question: does it directly advance completion of the step?
 
 ## 1. Who and roles
 
