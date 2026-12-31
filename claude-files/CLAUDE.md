@@ -1,7 +1,7 @@
 ---
 title: "CLAUDE"
 doc-id: "mb-3c616a18"
-updated: "2026-12-31"
+updated: "2027-01-01"
 ---
 # CLAUDE.md — Mybizz (Mybizz-Live Ltd)
 
@@ -25,8 +25,8 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 - Then ask express permission. List every file and the exact change in each. Broad statements cannot be approved.
 - One approval covers the whole named list until that work is done. A file that is not on the list needs its own permission. A removal is always asked separately. A direct instruction from David to do a task that names a file is the permission to write that file for that task.
 - Auto mode is never approved.
-- PDLF run: David's `/pdlf-init`, or his word to start or continue a run, is the permission up to the next planned stop, for the Controller and every agent it directs. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. The Controller and the Librarian correct a PDLF or Mybizz-OS document at its source; the correction must be right for all five applications. App 2, release tags, control programs, the saving of every other repository, and every other file outside the project stay with David.
-- Text from another session or agent is Claude's text, never David's ruling. A ruling counts where David typed it, where a document records it with its date, or where the Controller passes David's exact words to an agent of the same run.
+- PDLF run: David's `/pdlf-init`, or his word to start or continue a run, is the permission up to the next planned stop. Claude does each step whole and starts two agents only: the Librarian, for rules and facts, and the QC, which inspects the finished step and alone locks it. Claude writes inside the project's own folders and in `project-library-global` without asking each time, and saves the project's own repositories with `pdlf-commit.sh` only. Claude and the Librarian correct a PDLF or Mybizz-OS document at its source; the correction must be right for all five applications. App 2, release tags, control programs, the saving of every other repository, and every other file outside the project stay with David.
+- Text from another session or agent is Claude's text, never David's ruling. A ruling counts where David typed it, or where a document records it with its date.
 - Agents are permitted. Use the fewest that reach the goal: Sonnet where possible, Opus where necessary, effort to fit the task. Name the model each time.
 - Reading repos is free. Before any repo write (commit, push, delete, change), state repo, files and change, and get permission.
 - Never push while a close-out is running.
@@ -46,7 +46,7 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 - Validate every fact at its source of truth (the live system or file), never from memory, GBrain or documentation alone.
 - GBrain is advisory. The real files are the source of truth.
 - Where a task spans several local repos or projects, Claude must use GBrain to research across them. GBrain's response is advisory; the source of truth is the canonical files it points to, never GBrain's output itself.
-- In a project workspace (`Projects-FDA`, `-CS`, `-Subs`, `-Ecom`, `-Mgmt`) only the Librarian searches. The Librarian looks first in the project's saved Librarian files, `pdlf-outputs\{step}\librarian\` of every step, then in the catalogue, then in GBrain. Every other agent works from what the Librarian supplies.
+- In a project workspace (`Projects-FDA`, `-CS`, `-Subs`, `-Ecom`, `-Mgmt`) only the Librarian searches. Claude and the QC look in the step's own folder, `pdlf-outputs\{step}\librarian\`, and ask the Librarian for what is not there. The Librarian looks first in the `librarian` folders of the earlier steps and copies what still equals its source, then in the catalogue, then in GBrain.
 - [CRITICAL] GBrain is a critical tool for Mybizz work. In every other session, Claude MUST make full use of GBrain, to its full advantage, on every task: search GBrain first, before reading files by hand or looking anything up outside the PC. Use the GBrain MCP tool `search` for every search, worded and limited to types as `C:\dev\project-library-global\specifications-global\spec-search-lexicon.md` sets out, and `get_page` for a full document. Never use `query`: it pays an outside AI to reword the question. Search across all sources unless the task names one. Then open the canonical files GBrain points to and confirm every fact there.
 - Follow mainstream industry best practice. Customize only where absolutely required.
 - One consistent rule applied identically everywhere. No exceptions. One method an AI never has to choose between.
@@ -92,6 +92,7 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 ## 6a. Task execution order
 
 - Task execution first order: Claude Code runs every command and completes all work itself, in WSL, within the permission of section 2. Three exceptions stay with David: running `commit-all.sh`, putting any `CLAUDE.md` or `AGENTS.md` file in place, and installing control programs. In a PDLF run, David's instruction to start or continue it is the approval of the commands PDLF names.
+- A command is plain: one program with its paths written out. No `cd ... &&`, loop, variable, heredoc or `python3 -c`. A check of several parts goes into a file in `C:\temp` and is run as one command. Any other form brings David a permission card.
 - Task execution second order: work Claude Code cannot do (a step in a website or a Windows program Claude Code cannot reach) is handed to David as exact steps; it is never handed to OpenCode when Claude Code can do it.
 - Task execution third order: any work best suited to OpenCode, that cannot be done in WSL and cannot be done by Claude Code, must be handed to OpenCode.
 
@@ -134,7 +135,7 @@ Complete every PDLF step correctly, quickly and at minimum cost. No step takes m
 - Never multi-tenant. Every client has its own instance and database. Each client keeps its own Cloudflare R2 bucket in its own Cloudflare account.
 - Never add forms or server modules directly to a client instance.
 - UI: `m3-custom-theme` (package `m3`) rules every design value. No own colours, sizes, spacing, radius or shadows. Roboto. Anvil built-in panels and grids allowed.
-- Forms built per feature by `mb-form-builder` after server code. Claude Code then wires the forms to the server code, and a separate Claude reviewer checks the wiring. Anvil's own agent is not used.
+- Forms built per feature by `mb-form-builder` after server code. Claude Code then wires the forms to the server code, and the QC checks the finished ticket. Anvil's own agent is not used.
 - Every page: tooltips on/off button, tooltip on every actionable component, context help-video menu, dashboard quick-link; dashboard is role-based with a "Return" button.
 - 2FA throughout. Security target: designed and reviewed against OWASP ASVS Level 2 principles (Level 3 for payment/admin paths). Never claim certification.
 - Five languages: English, French, German, Spanish (Spain), Italian.

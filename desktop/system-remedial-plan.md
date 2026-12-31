@@ -1,7 +1,7 @@
 ---
 title: "system-remedial-plan"
 doc-id: "mb-a18546b0"
-updated: "2026-12-31"
+updated: "2027-01-01"
 type: record
 tags: ["documents"]
 aliases: ["mb-a18546b0"]
@@ -25,10 +25,10 @@ aliases: ["mb-a18546b0"]
 | 3             | Fewer controls                 | Finished 2026-12-31 |
 | 4             | Lighter Agency                 | Finished 2026-12-31 |
 | 5             | Proof on real work             | Finished 2026-12-31 |
-| 6             | The other workspaces           | Under way           |
-| Audit         | Final acceptance audit         | Not started         |
+| 6             | The other workspaces           | Finished 2026-12-31 |
+| Audit         | Final acceptance audit         | Corrections under way |
 
-**Waiting for David:** `commit-all.sh` (6.5).
+**Waiting for David:** saving everything with `commit-all.sh`, and then his word to go on with Step 23 in the new way (item E.3).
 
 ## David's rulings for this work (2026-12-31)
 
@@ -37,6 +37,7 @@ aliases: ["mb-a18546b0"]
 3. Outside a PDLF run, one approval covers a whole named list of files until that work is done. Auto mode stays forbidden.
 4. PDLF is project agnostic and builds five applications. A Controller that works in one application may correct PDLF and Mybizz-OS documents, but every correction must be right for all five. It never changes a control program.
 5. The Librarian's saved files are searched first, in the project's `pdlf-outputs\{step}\librarian` folders, for every step and every application. The system's own documents are opened only for what those files do not hold.
+6. 2027-01-01: one Claude does a whole PDLF step; a step is not broken into tasks. The Controller, the Orchestrator and its subagents go. The Librarian, GBrain, Cupcake, the QC and the lock stay. Claude and the QC look only in the step's own `librarian` folder and ask the Librarian for what is missing; the Librarian looks first in the folders of the earlier steps. The QC checks only whether the work is what was specified, and it alone locks the step.
 
 ## Rules that hold in every stage
 
@@ -410,7 +411,8 @@ Every other document points to the home of the rule, or says the same in one lin
   - **Found in Stage 4:** the two map programs cannot write from a project workspace, because the sandbox closes their folder. The skill descriptions in `skills-catalog` must follow the changed skills.
   - **Done so far** 2026-12-31: both maps and the skill descriptions are level. With David's yes, `commit-all.sh` brings the two maps up to date from now on; the installation puts that in place.
   - **Done** 2026-12-31: the maps, the skill descriptions and the save program are all level.
-- [ ] **6.5** Save every repository with `commit-all.sh`. **(David)**
+- [x] **6.5** Save every repository with `commit-all.sh`. **(David)**
+  - **Done** 2026-12-31: David ran it, and it ended with "All done." Claude checked the 11 repositories that had changes: each holds today's commit, and nothing waits to be pushed. What the audit writes is saved after it.
 
 **Complete when:** all five workspaces give the same answers to the same tests.
 
@@ -420,11 +422,54 @@ Every other document points to the home of the rule, or says the same in one lin
 
 **Session:** Opus, medium, a fresh session that did none of the work.
 
-- [ ] **A.1** Check each of the 34 findings against actual behaviour, not against documents.
-- [ ] **A.2** Check that each of the six workstreams meets its purpose.
-- [ ] **A.3** Check that what worked before still works.
-- [ ] **A.4** Write the final report, with any exception, at the end of this file.
+- [x] **A.1** Check each of the 34 findings against actual behaviour, not against documents.
+  - **Done** 2026-12-31: 13 resolved, 13 resolved but not yet proven in use, 3 accounted for, 5 not resolved (8, 9, 12, 17 and 26). The table is in the final report.
+- [x] **A.2** Check that each of the six workstreams meets its purpose.
+  - **Done** 2026-12-31: one meets its purpose (3, authority and permissions). Four meet it in part (1, 2, 5 and 6). One does not meet it yet (4, architecture and instructions).
+- [x] **A.3** Check that what worked before still works.
+  - **Done** 2026-12-31: it does. 519 of 519 rule tests, the lock and tool tests, 23 of 23 program tests, 150 of 150 actions in the five workspaces and 24 of 24 judgements by the real Cupcake are right. The document check and both maps show no fault. Every installed skill and agent has the text of its source.
+- [x] **A.4** Write the final report, with any exception, at the end of this file.
+  - **Done** 2026-12-31: written below, under "Final report", with 12 exceptions: 3 serious, 6 medium, 3 small.
 - [ ] **A.5** Accept the result. **(David)**
+
+### Corrections after the audit
+
+David, 2026-12-31: "Please make sure that we don't have any open issues when you are done Nothing unresolved". The numbers are those of the exceptions in the final report.
+
+- [x] **E.1** The old procedure in the rules of a run.
+  - **Done** 2026-12-31: corrected in `spec-execution-discipline`, `a01-config`, `a01-reference`, `a01-explainer`, `agency-scope`, `controller-scope` and `orchestrator-scope`. The Orchestrator writes the criteria, up to three tasks run side by side, and the Controller names the model and effort.
+- [x] **E.2** The last task of a large step.
+  - **Done** 2026-12-31: in `mb-step-breakdown`. The parts were already inspected one by one, so the last task joins and compares them by program and opens only what the program names.
+- [ ] **E.3** Proof on new work, in the way of ruling 6 and not of the method below: Step 23 of Mybizz-FDA as a normal run. David: "Yes, go on", and on 2026-12-31: "it should be a reality test and not using some custom method otherwise you won't know for sure the system is working in reality".
+  - **Method:** David starts the run in Projects-FDA in the normal way. The Agency gets no special brief, no chosen task and no help from the coordinating session. The Controller itself decides whether the task map must be cut again. The measures are taken afterwards, from the records of the session.
+  - **This replaces** the method in the final report (task 4 alone, then three tasks side by side).
+- [x] **E.4** The comparison with every component of the theme.
+  - **Done** 2026-12-31: `usage-guide.md` of the theme already names every component in 8,400 characters. The settings of Steps 22 and 23 now supply its sections 6 and 7, and of the large inventory only the entries that are needed. No new list was made. The settings of Steps 20 and 26 say the same, with David's yes.
+- [x] **E.5** The size of the remaining tasks. **Settled** by ruling 6: there are no tasks.
+- [x] **E.6** The share of paper in the reading. **Settled** by ruling 6: maps, job sheets and task papers are gone.
+- [ ] **E.7** Time and allowance: seen when Step 23 is done in the new way. David on the two hours: "do as best as you can".
+  - **Done so far** 2026-12-31: `mb-step-breakdown` now works a longer step in parts of at most two hours, each closed and saved.
+- [x] **E.8 to E.11** The gaps in the Cupcake rules, closed inside the existing 12 rules by a session in Projects-Cupcake.
+  - **Drafted** 2026-12-31: seven gaps are closed in the drafts: work outside the sandbox, sending files out and writing to GitHub, throwing away unsaved work, deleting records and project documents, searching and reading closed documents, changing the tests of the controls, and reading a program's environment.
+  - **Checked** by the coordinating session: 627 of 627 rule tests and 150 of 150 actions in the five workspaces are right.
+  - **One more gap** was found in that check: Git could still show a whole library at once. The correction is in the drafts: 639 of 639 rule tests are right.
+  - **Replay** of all 4,064 different calls recorded in Projects-FDA: the drafts refuse 99 more than the rules in force. Nearly all are searches by the main session, which the Librarian now does.
+  - **Fault found by the replay:** the new rule on records refused three things that PDLF prescribes: removing the `outside` folder of a step, moving the evidence of a pass in Step 41, and moving a design document in Step 12. The rule is narrowed: 652 of 652 rule tests and 150 of 150 actions in the five workspaces are right, and the PDLF procedures pass.
+  - **Installed** by David, 2026-12-31 20:42. Checked afterwards: 59 of 59 files equal the checked drafts; the real Cupcake judged 652 of 652 tests, and afterwards 24 of 24 actions, rightly; 150 of 150 actions in the five workspaces and 23 of 23 program tests are right.
+  - **Installation tried on copies** 2026-12-31: it puts everything in place; with a rule that fails, or when it is interrupted, it puts everything back with no difference.
+  - **Decided:** David's own session can still write in an installed skill, because it works at David's word. The agents of the Agency are refused it.
+  - **Decided:** the short name "FDA" stays allowed in PDLF documents. More than 400 rightful uses exist, because PDLF names all five products.
+- [x] **E.12** Leftovers.
+  - **Done so far** 2026-12-31: `system-integrity-explainer` is corrected; `handover-claude-into-mybizz-os.md` is deleted with David's yes, and Git keeps it.
+  - The eight faults on `system-faults` of Mybizz-FDA are corrected at their source, and the list is empty: the theme's `usage-guide` says at which widths the top app bar shows and where the icon names are; `check-screens.py` asks about a container without a row of its own (tested and installed); a verdict with findings also holds what was met.
+- [x] **E.13** Permission cards. Found by David.
+  - **Open** 2026-12-31 21:25: in the normal run of Step 23 the Librarian of task 2 stopped at cards. Its search patterns stood in double quotes and held a backtick, which Bash reads as an unfinished command. Two such commands were let through and failed, and the Librarian wrote the next in the same way. No skill or agent file names this form.
+  - **Done** 2027-01-01: the skill `mb-extract`, from which the Librarian works, says that a search pattern stands in single quotes.
+  - **Cause** 2026-12-31: the coordinating session and the audit joined several steps in one command. Such a command brings a card even when it only reads. The agents of the Agency already work with plain commands. The rule is in `CLAUDE.md`, for every session. The seven stored clicks of Projects-Global and Projects-Cupcake are cleared.
+- [x] **E.14** The change to ruling 6.
+  - **Done** 2027-01-01: the PDLF documents, the skills, the documents of the Agency and of Mybizz-OS are corrected at their source. The Orchestrator's scope is removed, on David's word.
+  - **Installed** by David, 2027-01-01. Checked afterwards: 724 of 724 rule tests are right, and 66 of 66 files in force equal the checked drafts. The Controller, the Orchestrator and their six skills are deleted, with David's yes.
+  - **First attempt** failed at the ledger and put everything back: the install program did not find the Windows program that opens the ledger. Corrected.
 
 ---
 
@@ -466,6 +511,158 @@ Every other document points to the home of the rule, or says the same in one lin
 | 32  | Closed documents not tried on real work          | 5.2                 | 5.3       |
 | 33  | OpenCode period known from David only            | 1.4                 | 1.4       |
 | 34  | Rulings reported as saved too early              | 1.5                 | 1.5       |
+
+## Final report
+
+Written 2026-12-31 by a separate session that did none of the work. Every verdict rests on a test made in this audit, unless the table says otherwise.
+
+### The verdict
+
+The remediation is a real improvement, but it is not complete. The controls work, nothing that worked before is broken, and a task that stayed open on 30 December is now closed. Five of the 34 findings are not resolved. The main rules of a run still describe the old procedure in five places. The last task of Step 23 cannot be done within the new size limits. The proof was the correction of a review that was already written, so new work has not yet been proven. Exceptions 1 and 2 must be corrected before the next run of Step 23.
+
+### The 34 findings
+
+| F | Verdict | How it was tested, and the result |
+| --- | --- | --- |
+| 1 | Resolved, not yet proven in use | Both proofs measured with a separate program: 1,476,763 characters and a closed task, against 6,458,174 and an open one. The task was a correction (exception 3) |
+| 2 | Resolved, not yet proven in use | The worker read no closed document in the repeat. Only one task has shown it |
+| 3 | Resolved, not yet proven in use | Commands outside the sandbox counted in all records. Projects-FDA: 95 before, none in the two proofs. One gap: exception 8 |
+| 4 | Resolved, not yet proven in use | Ledger read: 1 of 10 tasks of Step 23 is closed. The day itself went to the machinery |
+| 5 | Resolved, not yet proven in use | In the repeat the Controller looked about every 5 minutes. No agent has yet stopped in a real run |
+| 6 | Resolved, not yet proven in use | The worker finished with the Librarian's files. One document that the step needs did not reach the worker (exception 4) |
+| 7 | Resolved | Real run: the worker's one attempt at a closed document was refused. All four agents of the Agency searched the saved files |
+| 8 | **Not resolved** | The recorded task map was held against the limits: the last task does not fit, and five tasks are larger than the skill allows (exceptions 2 and 5) |
+| 9 | **Not resolved** | Old wording searched in the current documents: five passages still give the old procedure (exception 1) |
+| 10 | Resolved, not yet proven in use | The repeat wrote its faults on the list and followed none of them up. One run only |
+| 11 | Resolved | `CLAUDE.md`, the five `AGENTS.md` files, `projects-reference` and the execution discipline agree. Small gap in the rule: exception 9 |
+| 12 | **Not resolved** | Step 23 orders a comparison with the whole component inventory. The inventory is closed to the worker and too large to supply (exception 4) |
+| 13 | Resolved | The wording agrees, and the repeat asked for no permission |
+| 14 | Resolved | Starts of agents judged in five workspaces: right ones pass, wrong ones are refused |
+| 15 | Resolved | The repeat used 7 agents under the limit of 8, without a refusal |
+| 16 | Resolved | No file of the Librarian was opened more than 4 times. Before, one large file was opened 50 times |
+| 17 | **Not resolved** | The reading was sorted: about half is still the Librarian's files, job sheets, maps and verdicts. The review itself is 19% (exception 6) |
+| 18 | Resolved | All 14 agents of both proofs ran on Sonnet. A start without a model, or on Opus without the map, is refused |
+| 19 | Resolved, not yet proven in use | Not measured: no figure for the allowance was recorded in the proofs (exception 7) |
+| 20 | Resolved, not yet proven in use | No question to David in either proof. The count of cards, 5 and then none, could not be checked again, because its log is deleted |
+| 21 | Resolved, not yet proven in use | Saved files are searched first. The QC's Librarians still read 228,000 characters for one task |
+| 22 | Resolved | No technical question reached David in either proof |
+| 23 | Resolved | The Controller and the Librarian may correct a system document; a worker is refused. A control program stays closed |
+| 24 | Resolved, not yet proven in use | The rule stands in `CLAUDE.md` and in the execution discipline. It is a written rule; no program can check it |
+| 25 | Resolved | The second protection program is gone from the settings. No control refused correct work in 150 judged actions |
+| 26 | **Not resolved** | The document that explains the Agency to every step describes its work wrongly (exception 1) |
+| 27 | Resolved | Documents searched for OpenCode and its commands. Two small leftovers: exception 12 |
+| 28 | Resolved | The real run saved its progress list, commit `a6449e2`, without a refusal |
+| 29 | Resolved, not yet proven in use | None stored in the five project workspaces. In two other workspaces 7 have come back (exception 11) |
+| 30 | Resolved, not yet proven in use | The repeat wrote no separate criteria document. The other papers remain |
+| 31 | Accounted for | The cards were counted for a day. The count is removed, so cards are again not recorded |
+| 32 | Resolved | A real task was closed while the documents were closed to the worker and the QC |
+| 33 | Accounted for | OpenCode's database was opened: sessions in the MB-3-CS folders from 29 October to 25 November |
+| 34 | Accounted for | Both files of David's rulings are on the disk, saved at 09:45 |
+
+**Count:** 13 resolved, 13 resolved but not yet proven in use, 3 accounted for, 5 not resolved.
+
+### The six workstreams
+
+| No. | Workstream | Meets its purpose | Why |
+| --- | --- | --- | --- |
+| 1 | Knowledge and information | In part | The Librarian supplies and the others work from its files. Half the reading is still those papers, and one needed document does not reach the worker |
+| 2 | Agents and workload | In part | Few agents, the right models, no lost memory. The sizes of the remaining tasks are not right |
+| 3 | Authority and permissions | Yes | Each control has one job, and correct work passes. The gaps found are small and older than this work |
+| 4 | Architecture and instructions | Not yet | The home of the run's rules contradicts the Agency's own skills |
+| 5 | Execution and David's time | In part | No question and no card in the repeat. A step of 10 tasks takes longer than the two hours of the mandate |
+| 6 | Verification and reporting | In part | The figures in this plan were right wherever they could be repeated. The proof was easier than normal work, and its report does not say so |
+
+### What still works
+
+- **Rules:** 519 of 519 rule tests are right, each with its own message. Of the 373 old tests, 371 give the same answer. The other two concern files that no longer exist.
+- **Real Cupcake:** 24 of 24 actions are judged rightly. The rules in force are the same as their sources.
+- **Ledger lock:** all lock and tool tests pass on a throwaway database. No task closes without the QC.
+- **Programs:** 23 of 23 checks pass.
+- **Five workspaces:** 150 of 150 actions are judged rightly, and the settings are equal.
+- **Documents:** the document check finds no fault in 27 repositories. Both maps are level with the disk.
+- **Skills and agents:** the text of every installed one equals its source.
+
+### The figures before and after
+
+| Subject | Before | After |
+| --- | --- | --- |
+| Reading for task 1 | 6,458,174 characters, 13 screens, not closed | 1,476,763 characters, 8 forms, closed. The first proof used 1,339,382 more |
+| Limit for that reading | 1 million characters, set for the proof | 1.5 million, accepted by David after the result |
+| Time | 2 h 55 min, not closed | 35 min, closed; the first proof took 32 min more |
+| Agents | 8 | 7 in each proof |
+| Memory lost | 7 times | Never |
+| Largest number of openings of one Librarian file | 50 | 4 |
+| Commands outside the sandbox in Projects-FDA | 95 | None |
+| Controls that can refuse work | 5 | 4 |
+| Cupcake rules | 30 | 12 |
+| Refusals in the shared settings | 65 | 9 |
+| Rule tests | 373 | 519 |
+| Text of the rules and their gate together | 84,105 characters | 94,210 characters |
+
+**Did the number of controls fall?** Yes, from 5 to 4. The plan says 3, because it now counts the settings and the sandbox as one, and before as two. The number of rules fell from 30 to 12, but mostly by joining them: the rules and their gate together are 12% longer than before. New limits on sizes, on reading and on tasks side by side were added as well.
+
+### Exceptions
+
+1. **The rules of a run still describe the old procedure. Serious.**
+   - **Where:** `spec-execution-discipline.md:60`, `a01-config.md:70` and `:95`, `a01-reference.md:43`, `a01-explainer.md:45`. Also `controller-scope.md:43` and `orchestrator-scope.md:43`.
+   - **In practice:** they say that the QC writes the criteria, that a task waits until the one before it has closed, and that the Orchestrator chooses the model from a "difficulty". The skills say the opposite. An agent that follows these documents does the old work again.
+   - **Correction:** rewrite these seven lines to match `mb-task-assignment` and `mb-step-breakdown`.
+2. **The last task of Step 23 does not fit its limits. Serious.**
+   - **Where:** task 10 in `mb-1-fda-c23-app1-map.yaml`; limits in `check-task.py:64`; known as fault 2 in `system-faults.md:14`.
+   - **In practice:** 8 forms gave a review of 55,282 characters. All 57 forms will give about 390,000, and a task may open 150,000. Step 23 will stop at its end.
+   - **Correction:** let the last task check the lists of findings with a program and open only what the program flags. The parts have then already been inspected one by one.
+3. **The proof was not normal work. Serious.**
+   - **Where:** the scope of task 1 in the same map: "The review is already written and corrected."
+   - **In practice:** the worker corrected a finished review and did not run the design review skill. How much a new review reads, and how long it takes, is not known.
+   - **Correction:** run task 4 of Step 23 alone, as the first new work, with the same measures. Run tasks side by side only after it passes.
+4. **One check of Step 23 cannot be done as written. Medium.**
+   - **Where:** `c23-reference.md:23`; known as fault 1 in `system-faults.md:13`.
+   - **In practice:** every element must be compared with the whole component inventory of 78,428 characters. One file of the Librarian holds 30,000. In the closed task the QC passed this point from an extract, not from the whole inventory.
+   - **Correction:** have the Librarian keep one short saved list of all components, one line each, and let the step name that list.
+5. **Five tasks are larger than the skill allows. Medium.**
+   - **Where:** `mb-step-breakdown/SKILL.md:19` says three or four forms. Tasks 4 to 9 have 6 to 10; task 5 has 10 forms and a size of 299,000 of the permitted 300,000.
+   - **In practice:** the record checks the size, not the number of forms, so it accepted them. These tasks are the most likely to fail.
+   - **Correction:** measure task 4 first (exception 3), then set the number of forms in the skill and cut the map to it.
+6. **Half of the reading is still paper. Medium.**
+   - **Where:** the records of the repeat: 30% the Librarian's files, 20% job sheets, maps, verdicts and checks. Before, it was about 35% by a rougher sort.
+   - **In practice:** the amount fell by about two thirds, the share did not. Some of it is the rules themselves, which must be read.
+   - **Correction:** give the QC only the files that the worker's items name, and measure the share again in task 4.
+7. **A step takes longer than the mandate allows, and its cost is not known. Medium.**
+   - **Where:** `CLAUDE.md`, Mandate: no step takes more than two hours. The map gives each of the nine remaining tasks up to 60 minutes.
+   - **In practice:** with three side by side, Step 23 needs about four more hours at those limits. At 1.5 million characters a task, a rough estimate is two full 5-hour allowances.
+   - **Correction:** write down the allowance before and after task 4, then plan the remaining tasks by that figure. Whether two hours holds for a step or for a task is David's to say.
+8. **A program can leave the sandbox under a borrowed name. Medium.**
+   - **Where:** `cup-no-escape.rego:54` checks the name of a program, not its place.
+   - **In practice:** an agent's own file named `gbrain` or `docker` passes the rule. Claude Code should still show David a card; that was not tested. The gap is older than this work.
+   - **Correction:** compare the full path.
+9. **Two agents may still search, and a worker may open some documents. Small.**
+   - **Where:** `cup-knowledge-through-the-librarian.rego:30` and `:32`.
+   - **In practice:** the Controller and the Orchestrator can search a single folder of a library. A worker can open Mybizz-OS and business documents, and can read a closed document out of Git.
+   - **Correction:** extend the rule to the folders below, and to reading through Git.
+10. **Outputs and unsaved work can be deleted. Medium.**
+    - **Where:** `cup-shared-facts.rego:117`.
+    - **In practice:** the rules let a worker delete the outputs of a whole step or the project's documents, and discard unsaved changes in Git. They let the Orchestrator delete the folder with all verdicts. This was judged, not carried out. Saved work can be recovered from Git; unsaved work cannot. The gap is older than this work.
+    - **Correction:** add these folders, and Git's `checkout --`, `restore` and `stash`, to the rule against destruction.
+11. **Small gaps in the controls. Small.**
+    - One-time clicks are stored again: 5 in Projects-Global, 2 in Projects-Cupcake.
+    - The short name "FDA" passes the check for project names in PDLF documents.
+    - A merge through `gh api` and a file sent with `wget` pass the rules.
+    - A session outside the project workspaces can change the tests of the lock (`test_lock.py`) and of the programs (`test-check-and-extract.py`).
+    - **Correction:** put these into the same change of the rules as exceptions 8 to 10, and clear the clicks.
+12. **Leftovers in documents. Small.**
+    - `system-integrity-explainer.md:547` still tells every integrity system to ask for OpenCode's grants.
+    - `handover-claude-into-mybizz-os.md:69`, in the FDA library, still says to search GBrain first.
+    - `system-faults.md` lists eight faults; numbers 6 and 7 appear corrected and should leave the list.
+    - **Correction:** correct the first, remove the second with David's yes, and clear the third.
+
+### What was not verified
+
+- Three tasks side by side with real agents: never run.
+- CS, Subs, Ecom and Mgmt with real agents: only judged actions.
+- The report of an agent that really stops: only a made-up record exists.
+- The number of permission cards: the log is deleted.
+- The quality of the closed review: this audit did not repeat the inspection.
+- The paused old sessions: not opened.
 
 ## Links
 
